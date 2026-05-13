@@ -1,0 +1,4 @@
+building_id,country,latitude,longitude,altitude,time_zone,category,archetype,refurbishment,year_of_construction,number_of_floors,floor_height,building_foot_print,osm_way_id
+B001,Germany,50.789528307093704,6.0495145149672,207.0,1,non-residential,other_non-residential_buildings,standard,2000,1,5.5,733.7766816227132,82944597
+B002,Germany,50.7898575102118,6.048860066937092,207.0,1,non-residential,other_non-residential_buildings,standard,2000,1,5.5,1996.185337319524,87275917
+B003,Germany,50.78958098530514,6.048893343529763,207.0,1,residential,multi_family_house,standard,2000,1,5.5,245.6189241630383,827402074

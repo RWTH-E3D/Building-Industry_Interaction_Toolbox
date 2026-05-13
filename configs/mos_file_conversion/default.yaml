@@ -1,0 +1,23 @@
+# Configuration for mos file to csv file conversion
+paths:
+  # Directory containing the source weather data files
+  # Accepts relative or absolute paths
+  source_dir: "../data/weather"
+
+  # Directory where processed files will be saved
+  # Accepts relative or absolute paths
+  target_dir: "../data/weather"
+
+  # Name of the weather data file to process
+  # Supported formats: .mos (Meteonorm Output Standard)
+  file_name: "weather_file.mos"
+
+# Time resolution for data resampling
+# Options:
+#   "1h"  - hourly data (default)
+#   "15min" - 15-minute intervals
+#   "1d"  - daily data
+#   "1m"  - minute data
+#   "1s"  - second data
+# Note: Using frequencies < 1h may result in interpolated values
+time_resolution: "1h"

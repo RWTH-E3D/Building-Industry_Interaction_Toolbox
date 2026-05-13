@@ -1,0 +1,22 @@
+# Logging
+version: 1
+disable_existing_loggers: false
+formatters:
+  custom_formatter:
+    format: "%(asctime)s | %(levelname)-8s | %(message)s"
+    datefmt: "%Y-%m-%d %H:%M:%S"
+handlers:
+  console_handler:
+    class: logging.StreamHandler
+    formatter: custom_formatter
+    level: INFO
+    stream: ext://sys.stdout
+  file_handler:
+    class: logging.FileHandler
+    formatter: custom_formatter
+    level: INFO
+    filename: ${hydra.run.dir}/logs.log
+    encoding: utf-8
+root:
+  level: INFO
+  handlers: [console_handler, file_handler]

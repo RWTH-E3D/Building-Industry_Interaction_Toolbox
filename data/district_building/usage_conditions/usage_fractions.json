@@ -1,0 +1,82 @@
+{
+  "multi_family_house": {
+    "Living": 0.9,
+    "Traffic area": 0.1
+  },
+  "single_family_house": {
+    "Living": 1.0
+  },
+  "apartment_block": {
+    "Living": 0.9,
+    "Traffic area": 0.1
+  },
+  "terraced_house": {
+    "Living": 1.0
+  },
+  "office": {
+    "Group Office (between 2 and 6 employees)": 0.1,
+    "Open-plan Office (7 or more employees)": 0.5,
+    "Meeting, Conference, seminar": 0.1,
+    "Main Hall, Reception": 0.05,
+    "Traffic area": 0.15,
+    "Auxiliary areas (without common rooms)": 0.05,
+    "Kitchen in non-residential buildings": 0.02,
+    "WC and sanitary rooms in non-residential buildings": 0.02,
+    "Data center": 0.01
+  },
+  "education": {
+    "Group Office (between 2 and 6 employees)": 0.05,
+    "Classroom": 0.50,
+    "Further common rooms": 0.05,
+    "Library - reading room": 0.05,
+    "Lecture hall, auditorium": 0.05,
+    "Traffic area": 0.2,
+    "Auxiliary areas (without common rooms)": 0.05,
+    "WC and sanitary rooms in non-residential buildings": 0.05
+  },
+  "health": {
+    "Group Office (between 2 and 6 employees)": 0.05,
+    "Bed room": 0.5,
+    "Further common rooms": 0.05,
+    "Examination- or treatment room": 0.1,
+    "Traffic area": 0.15,
+    "Auxiliary areas (without common rooms)": 0.1,
+    "WC and sanitary rooms in non-residential buildings": 0.05
+  },
+  "hotels_and_restaurants": {
+    "Group Office (between 2 and 6 employees)": 0.05,
+    "Restaurant": 0.6,
+    "Kitchen in non-residential buildings": 0.1,
+    "Traffic area": 0.1,
+    "Auxiliary areas (without common rooms)": 0.1,
+    "WC and sanitary rooms in non-residential buildings": 0.05
+  },
+  "trade": {
+    "Group Office (between 2 and 6 employees)": 0.05,
+    "Retail with cooling": 0.2,
+    "Retail, department store": 0.4,
+    "Traffic area": 0.1,
+    "Auxiliary areas (without common rooms)": 0.15,
+    "WC and sanitary rooms in non-residential buildings": 0.1
+  },
+  "other_non_residential": {
+    "Group Office (between 2 and 6 employees)": 0.05,
+    "Storehouse, logistics building": 0.8,
+    "Traffic area": 0.05,
+    "Auxiliary areas (without common rooms)": 0.1
+  },
+  "industrial": {
+    "Group Office (between 2 and 6 employees)": 0.05,
+    "Commercial and industrial Halls - heavy work, standing activity": 0.1,
+    "Commercial and industrial Halls - light work, standing activity": 0.6,
+    "Traffic area": 0.1,
+    "Auxiliary areas (without common rooms)": 0.1,
+    "WC and sanitary rooms in non-residential buildings": 0.05
+  },
+  "warehouse": {
+    "Group Office (between 2 and 6 employees)": 0.05,
+    "Storehouse, logistics building": 0.8,
+    "Traffic area": 0.05,
+    "Auxiliary areas (without common rooms)": 0.1
+  }
+}

@@ -1,0 +1,2792 @@
+{
+  "Rooftop_[0, 1955]_tabula_no_standard_1_SFH": {
+    "building_age_group": [0, 1955],
+    "construction_data": "tabula_no_standard_1_SFH",
+    "inner_radiation": 5.0,
+    "inner_convection": 1.7,
+    "outer_radiation": 5.0,
+    "outer_convection": 20.0,
+    "layer": {
+      "0": {
+        "thickness": 0.062,
+        "material": {
+          "name": "Wood_board_DK",
+          "material_id": "9dc34e0a-cbcb-11e8-bdbb-08002700bc00"
+        }
+      },
+      "1": {
+        "thickness": 0.05,
+        "material": {
+          "name": "Insulation_036_DK",
+          "material_id": "0c8ee3a2-cbcc-11e8-8768-08002700bc00"
+        }
+      }
+    }
+  },
+  "OuterWall_[0, 1955]_tabula_no_standard_1_SFH": {
+    "building_age_group": [0, 1955],
+    "construction_data": "tabula_no_standard_1_SFH",
+    "inner_radiation": 5.0,
+    "inner_convection": 2.7,
+    "outer_radiation": 5.0,
+    "outer_convection": 20.0,
+    "layer": {
+      "0": {
+        "thickness": 0.08,
+        "material": {
+          "name": "Wood_board_DK",
+          "material_id": "9dc34e0a-cbcb-11e8-bdbb-08002700bc00"
+        }
+      }
+    }
+  },
+  "GroundFloor_[0, 1955]_tabula_no_standard_1_SFH": {
+    "building_age_group": [0, 1955],
+    "construction_data": "tabula_no_standard_1_SFH",
+    "inner_radiation": 5.0,
+    "inner_convection": 1.7000000000000002,
+    "layer": {
+      "0": {
+        "thickness": 0.41,
+        "material": {
+          "name": "Wood_board_DK",
+          "material_id": "9dc34e0a-cbcb-11e8-bdbb-08002700bc00"
+        }
+      },
+      "1": {
+        "thickness": 0.1,
+        "material": {
+          "name": "Insulation_042_DK",
+          "material_id": "1f480064-cbcc-11e8-8803-08002700bc00"
+        }
+      }
+    }
+  },
+  "Window_[0, 1955]_tabula_no_standard_1_SFH": {
+    "building_age_group": [0, 1955],
+    "construction_data": "tabula_no_standard_1_SFH",
+    "inner_radiation": 5.0,
+    "inner_convection": 2.7,
+    "outer_radiation": 5.0,
+    "outer_convection": 20.0,
+    "g_value": 0.6,
+    "a_conv": 0.02,
+    "shading_g_total": 1.0,
+    "shading_max_irr": 100.0,
+    "layer": {
+      "0": {
+        "thickness": 0.02216647058823529,
+        "material": {
+          "name": "Glas1995_2015Holzfensterzweifach",
+          "material_id": "0abbb19d-83ff-11e6-b8bb-2cd444b2e704"
+        }
+      }
+    }
+  },
+  "Rooftop_[1956, 1970]_tabula_no_standard_1_SFH": {
+    "building_age_group": [1956, 1970],
+    "construction_data": "tabula_no_standard_1_SFH",
+    "inner_radiation": 5.0,
+    "inner_convection": 1.7,
+    "outer_radiation": 5.0,
+    "outer_convection": 20.0,
+    "layer": {
+      "0": {
+        "thickness": 0.33,
+        "material": {
+          "name": "Wood_board_DK",
+          "material_id": "9dc34e0a-cbcb-11e8-bdbb-08002700bc00"
+        }
+      },
+      "1": {
+        "thickness": 0.1,
+        "material": {
+          "name": "Insulation_042_DK",
+          "material_id": "1f480064-cbcc-11e8-8803-08002700bc00"
+        }
+      }
+    }
+  },
+  "OuterWall_[1956, 1970]_tabula_no_standard_1_SFH": {
+    "building_age_group": [1956, 1970],
+    "construction_data": "tabula_no_standard_1_SFH",
+    "inner_radiation": 5.0,
+    "inner_convection": 2.7,
+    "outer_radiation": 5.0,
+    "outer_convection": 20.0,
+    "layer": {
+      "0": {
+        "thickness": 0.29,
+        "material": {
+          "name": "Wood_board_DK",
+          "material_id": "9dc34e0a-cbcb-11e8-bdbb-08002700bc00"
+        }
+      },
+      "1": {
+        "thickness": 0.1,
+        "material": {
+          "name": "rock_wool_100",
+          "material_id": "5258b18a-3a43-11e7-aed5-2cd444b2e704"
+        }
+      }
+    }
+  },
+  "OuterWall_[1956, 1970]_tabula_no_standard_2_SFH": {
+    "building_age_group": [1956, 1970],
+    "construction_data": "tabula_no_standard_2_SFH",
+    "inner_radiation": 5.0,
+    "inner_convection": 2.7,
+    "outer_radiation": 5.0,
+    "outer_convection": 20.0,
+    "layer": {
+      "0": {
+        "thickness": 0.38821759259259253,
+        "material": {
+          "name": "concrete",
+          "material_id": "2497c138-3a43-11e7-9e0f-2cd444b2e704"
+        }
+      }
+    }
+  },
+  "GroundFloor_[1956, 1970]_tabula_no_standard_1_SFH": {
+    "building_age_group": [1956, 1970],
+    "construction_data": "tabula_no_standard_1_SFH",
+    "inner_radiation": 5.0,
+    "inner_convection": 1.7000000000000002,
+    "layer": {
+      "0": {
+        "thickness": 1.01,
+        "material": {
+          "name": "concrete",
+          "material_id": "2497c138-3a43-11e7-9e0f-2cd444b2e704"
+        }
+      },
+      "1": {
+        "thickness": 0.05,
+        "material": {
+          "name": "rock_wool_60",
+          "material_id": "5304407a-3a43-11e7-bf82-2cd444b2e704"
+        }
+      }
+    }
+  },
+  "GroundFloor_[1956, 1970]_tabula_no_standard_2_SFH": {
+    "building_age_group": [1956, 1970],
+    "construction_data": "tabula_no_standard_2_SFH",
+    "inner_radiation": 5.0,
+    "inner_convection": 1.7000000000000002,
+    "layer": {
+      "0": {
+        "thickness": 1.2325480769230772,
+        "material": {
+          "name": "concrete",
+          "material_id": "2497c138-3a43-11e7-9e0f-2cd444b2e704"
+        }
+      },
+      "1": {
+        "thickness": 0.15,
+        "material": {
+          "name": "expanded_clay",
+          "material_id": "24da1736-3a43-11e7-8041-2cd444b2e704"
+        }
+      }
+    }
+  },
+  "Window_[1956, 1970]_tabula_no_standard_1_SFH": {
+    "building_age_group": [1956, 1970],
+    "construction_data": "tabula_no_standard_1_SFH",
+    "inner_radiation": 5.0,
+    "inner_convection": 2.7,
+    "outer_radiation": 5.0,
+    "outer_convection": 20.0,
+    "g_value": 0.6,
+    "a_conv": 0.02,
+    "shading_g_total": 1.0,
+    "shading_max_irr": 100.0,
+    "layer": {
+      "0": {
+        "thickness": 0.022457142857142856,
+        "material": {
+          "name": "Glas0_1978Holzfensterzweifach",
+          "material_id": "0abbb194-83ff-11e6-a326-2cd444b2e704"
+        }
+      }
+    }
+  },
+  "Window_[1956, 1970]_tabula_no_standard_2_SFH": {
+    "building_age_group": [1956, 1970],
+    "construction_data": "tabula_no_standard_2_SFH",
+    "inner_radiation": 5.0,
+    "inner_convection": 2.7,
+    "outer_radiation": 5.0,
+    "outer_convection": 20.0,
+    "g_value": 0.6,
+    "a_conv": 0.02,
+    "shading_g_total": 1.0,
+    "shading_max_irr": 100.0,
+    "layer": {
+      "0": {
+        "thickness": 0.04275789473684209,
+        "material": {
+          "name": "Glas1984_1994Holzfensterzweifach",
+          "material_id": "0abbb19a-83ff-11e6-bace-2cd444b2e704"
+        }
+      }
+    }
+  },
+  "Rooftop_[1971, 1980]_tabula_no_standard_1_SFH": {
+    "building_age_group": [1971, 1980],
+    "construction_data": "tabula_no_standard_1_SFH",
+    "inner_radiation": 5.0,
+    "inner_convection": 1.7,
+    "outer_radiation": 5.0,
+    "outer_convection": 20.0,
+    "layer": {
+      "0": {
+        "thickness": 0.087,
+        "material": {
+          "name": "Wood_board_DK",
+          "material_id": "9dc34e0a-cbcb-11e8-bdbb-08002700bc00"
+        }
+      },
+      "1": {
+        "thickness": 0.2,
+        "material": {
+          "name": "rock_wool_200",
+          "material_id": "52ca4da4-3a43-11e7-aa57-2cd444b2e704"
+        }
+      }
+    }
+  },
+  "OuterWall_[1971, 1980]_tabula_no_standard_1_SFH": {
+    "building_age_group": [1971, 1980],
+    "construction_data": "tabula_no_standard_1_SFH",
+    "inner_radiation": 5.0,
+    "inner_convection": 2.7,
+    "outer_radiation": 5.0,
+    "outer_convection": 20.0,
+    "layer": {
+      "0": {
+        "thickness": -0.007,
+        "material": {
+          "name": "Wood_board_DK",
+          "material_id": "9dc34e0a-cbcb-11e8-bdbb-08002700bc00"
+        }
+      },
+      "1": {
+        "thickness": 0.1,
+        "material": {
+          "name": "rock_wool_100",
+          "material_id": "5258b18a-3a43-11e7-aed5-2cd444b2e704"
+        }
+      }
+    }
+  },
+  "GroundFloor_[1971, 1980]_tabula_no_standard_1_SFH": {
+    "building_age_group": [1971, 1980],
+    "construction_data": "tabula_no_standard_1_SFH",
+    "inner_radiation": 5.0,
+    "inner_convection": 1.7000000000000002,
+    "layer": {
+      "0": {
+        "thickness": 0.166,
+        "material": {
+          "name": "Wood_board_DK",
+          "material_id": "9dc34e0a-cbcb-11e8-bdbb-08002700bc00"
+        }
+      },
+      "1": {
+        "thickness": 0.15,
+        "material": {
+          "name": "rock_wool_60",
+          "material_id": "5304407a-3a43-11e7-bf82-2cd444b2e704"
+        }
+      }
+    }
+  },
+  "Window_[1971, 1980]_tabula_no_standard_1_SFH": {
+    "building_age_group": [1971, 1980],
+    "construction_data": "tabula_no_standard_1_SFH",
+    "inner_radiation": 5.0,
+    "inner_convection": 2.7,
+    "outer_radiation": 5.0,
+    "outer_convection": 20.0,
+    "g_value": 0.6,
+    "a_conv": 0.02,
+    "shading_g_total": 1.0,
+    "shading_max_irr": 100.0,
+    "layer": {
+      "0": {
+        "thickness": 0.025753846153846148,
+        "material": {
+          "name": "Glas0_1978Holzfensterzweifach",
+          "material_id": "0abbb194-83ff-11e6-a326-2cd444b2e704"
+        }
+      }
+    }
+  },
+  "Rooftop_[1981, 1990]_tabula_no_standard_1_SFH": {
+    "building_age_group": [1981, 1990],
+    "construction_data": "tabula_no_standard_1_SFH",
+    "inner_radiation": 5.0,
+    "inner_convection": 1.7,
+    "outer_radiation": 5.0,
+    "outer_convection": 20.0,
+    "layer": {
+      "0": {
+        "thickness": 0.026,
+        "material": {
+          "name": "Wood_board_DK",
+          "material_id": "9dc34e0a-cbcb-11e8-bdbb-08002700bc00"
+        }
+      },
+      "1": {
+        "thickness": 0.1,
+        "material": {
+          "name": "Insulation_042_DK",
+          "material_id": "1f480064-cbcc-11e8-8803-08002700bc00"
+        }
+      }
+    }
+  },
+  "OuterWall_[1981, 1990]_tabula_no_standard_1_SFH": {
+    "building_age_group": [1981, 1990],
+    "construction_data": "tabula_no_standard_1_SFH",
+    "inner_radiation": 5.0,
+    "inner_convection": 2.7,
+    "outer_radiation": 5.0,
+    "outer_convection": 20.0,
+    "layer": {
+      "0": {
+        "thickness": -0.114,
+        "material": {
+          "name": "Wood_board_DK",
+          "material_id": "9dc34e0a-cbcb-11e8-bdbb-08002700bc00"
+        }
+      },
+      "1": {
+        "thickness": 0.1,
+        "material": {
+          "name": "rock_wool_100",
+          "material_id": "5258b18a-3a43-11e7-aed5-2cd444b2e704"
+        }
+      },
+      "2": {
+        "thickness": 0.05,
+        "material": {
+          "name": "XPS_30",
+          "material_id": "2603ea80-3a43-11e7-882b-2cd444b2e704"
+        }
+      }
+    }
+  },
+  "OuterWall_[1981, 1990]_tabula_no_standard_2_SFH": {
+    "building_age_group": [1981, 1990],
+    "construction_data": "tabula_no_standard_2_SFH",
+    "inner_radiation": 5.0,
+    "inner_convection": 2.7,
+    "outer_radiation": 5.0,
+    "outer_convection": 20.0,
+    "layer": {
+      "0": {
+        "thickness": 0.7676415505226478,
+        "material": {
+          "name": "concrete",
+          "material_id": "2497c138-3a43-11e7-9e0f-2cd444b2e704"
+        }
+      },
+      "1": {
+        "thickness": 0.05,
+        "material": {
+          "name": "XPS_30",
+          "material_id": "2603ea80-3a43-11e7-882b-2cd444b2e704"
+        }
+      }
+    }
+  },
+  "GroundFloor_[1981, 1990]_tabula_no_standard_1_SFH": {
+    "building_age_group": [1981, 1990],
+    "construction_data": "tabula_no_standard_1_SFH",
+    "inner_radiation": 5.0,
+    "inner_convection": 1.7000000000000002,
+    "layer": {
+      "0": {
+        "thickness": 0.08,
+        "material": {
+          "name": "concrete",
+          "material_id": "2497c138-3a43-11e7-9e0f-2cd444b2e704"
+        }
+      },
+      "1": {
+        "thickness": 0.05,
+        "material": {
+          "name": "rock_wool_60",
+          "material_id": "5304407a-3a43-11e7-bf82-2cd444b2e704"
+        }
+      }
+    }
+  },
+  "Window_[1981, 1990]_tabula_no_standard_1_SFH": {
+    "building_age_group": [1981, 1990],
+    "construction_data": "tabula_no_standard_1_SFH",
+    "inner_radiation": 5.0,
+    "inner_convection": 2.7,
+    "outer_radiation": 5.0,
+    "outer_convection": 20.0,
+    "g_value": 0.6,
+    "a_conv": 0.02,
+    "shading_g_total": 1.0,
+    "shading_max_irr": 100.0,
+    "layer": {
+      "0": {
+        "thickness": 0.022457142857142856,
+        "material": {
+          "name": "Glas0_1978Holzfensterzweifach",
+          "material_id": "0abbb194-83ff-11e6-a326-2cd444b2e704"
+        }
+      }
+    }
+  },
+  "Rooftop_[1991, 2000]_tabula_no_standard_1_SFH": {
+    "building_age_group": [1991, 2000],
+    "construction_data": "tabula_no_standard_1_SFH",
+    "inner_radiation": 5.0,
+    "inner_convection": 1.7,
+    "outer_radiation": 5.0,
+    "outer_convection": 20.0,
+    "layer": {
+      "0": {
+        "thickness": 0.1,
+        "material": {
+          "name": "Wood_board_DK",
+          "material_id": "9dc34e0a-cbcb-11e8-bdbb-08002700bc00"
+        }
+      },
+      "1": {
+        "thickness": 0.25,
+        "material": {
+          "name": "rock_wool_SillanHartplatte_250",
+          "material_id": "534732a2-3a43-11e7-88c6-2cd444b2e704"
+        }
+      }
+    }
+  },
+  "OuterWall_[1991, 2000]_tabula_no_standard_1_SFH": {
+    "building_age_group": [1991, 2000],
+    "construction_data": "tabula_no_standard_1_SFH",
+    "inner_radiation": 5.0,
+    "inner_convection": 2.7,
+    "outer_radiation": 5.0,
+    "outer_convection": 20.0,
+    "layer": {
+      "0": {
+        "thickness": 0.04,
+        "material": {
+          "name": "Wood_board_DK",
+          "material_id": "9dc34e0a-cbcb-11e8-bdbb-08002700bc00"
+        }
+      },
+      "1": {
+        "thickness": 0.15,
+        "material": {
+          "name": "rock_wool_160",
+          "material_id": "5291e12e-3a43-11e7-9c8f-2cd444b2e704"
+        }
+      }
+    }
+  },
+  "GroundFloor_[1991, 2000]_tabula_no_standard_1_SFH": {
+    "building_age_group": [1991, 2000],
+    "construction_data": "tabula_no_standard_1_SFH",
+    "inner_radiation": 5.0,
+    "inner_convection": 1.7000000000000002,
+    "layer": {
+      "0": {
+        "thickness": 0.4,
+        "material": {
+          "name": "reinforced_concrete_2Percent",
+          "material_id": "c21ad9d5-8859-11ee-875f-e8b1fc95108b"
+        }
+      },
+      "1": {
+        "thickness": 0.15,
+        "material": {
+          "name": "expanded_clay",
+          "material_id": "24da1736-3a43-11e7-8041-2cd444b2e704"
+        }
+      }
+    }
+  },
+  "Window_[1991, 2000]_tabula_no_standard_1_SFH": {
+    "building_age_group": [1991, 2000],
+    "construction_data": "tabula_no_standard_1_SFH",
+    "inner_radiation": 5.0,
+    "inner_convection": 2.7,
+    "outer_radiation": 5.0,
+    "outer_convection": 20.0,
+    "g_value": 0.6,
+    "a_conv": 0.02,
+    "shading_g_total": 1.0,
+    "shading_max_irr": 100.0,
+    "layer": {
+      "0": {
+        "thickness": 0.02216647058823529,
+        "material": {
+          "name": "Glas1995_2015Holzfensterzweifach",
+          "material_id": "0abbb19d-83ff-11e6-b8bb-2cd444b2e704"
+        }
+      }
+    }
+  },
+  "Rooftop_[2001, 2010]_tabula_no_standard_1_SFH": {
+    "building_age_group": [2001, 2010],
+    "construction_data": "tabula_no_standard_1_SFH",
+    "inner_radiation": 5.0,
+    "inner_convection": 1.7,
+    "outer_radiation": 5.0,
+    "outer_convection": 20.0,
+    "layer": {
+      "0": {
+        "thickness": 0.43,
+        "material": {
+          "name": "Wood_board_DK",
+          "material_id": "9dc34e0a-cbcb-11e8-bdbb-08002700bc00"
+        }
+      },
+      "1": {
+        "thickness": 4,
+        "material": {
+          "name": "Insulation_060_DK",
+          "material_id": "451d6b10-cbcc-11e8-995a-08002700bc00"
+        }
+      }
+    }
+  },
+  "OuterWall_[2001, 2010]_tabula_no_standard_1_SFH": {
+    "building_age_group": [2001, 2010],
+    "construction_data": "tabula_no_standard_1_SFH",
+    "inner_radiation": 5.0,
+    "inner_convection": 2.7,
+    "outer_radiation": 5.0,
+    "outer_convection": 20.0,
+    "layer": {
+      "0": {
+        "thickness": 0.41,
+        "material": {
+          "name": "steel",
+          "material_id": "6c6645f8-3a43-11e7-9c66-2cd444b2e704"
+        }
+      },
+      "1": {
+        "thickness": 0.36,
+        "material": {
+          "name": "cellulose_insulation",
+          "material_id": "2566d846-3a43-11e7-bf3c-2cd444b2e704"
+        }
+      },
+      "2": {
+        "thickness": 0.035,
+        "material": {
+          "name": "wood_fibreboard_1",
+          "material_id": "2a435e10-3a43-11e7-8eed-2cd444b2e704"
+        }
+      }
+    }
+  },
+  "OuterWall_[2001, 2010]_tabula_no_standard_2_SFH": {
+    "building_age_group": [2001, 2010],
+    "construction_data": "tabula_no_standard_2_SFH",
+    "inner_radiation": 5.0,
+    "inner_convection": 2.7,
+    "outer_radiation": 5.0,
+    "outer_convection": 20.0,
+    "layer": {
+      "0": {
+        "thickness": 0.3,
+        "material": {
+          "name": "lightweight_concrete_Vermiculit_500",
+          "material_id": "585791b4-3a43-11e7-8f49-2cd444b2e704"
+        }
+      },
+      "1": {
+        "thickness": 0.14,
+        "material": {
+          "name": "rock_wool_160",
+          "material_id": "5291e12e-3a43-11e7-9c8f-2cd444b2e704"
+        }
+      }
+    }
+  },
+  "GroundFloor_[2001, 2010]_tabula_no_standard_1_SFH": {
+    "building_age_group": [2001, 2010],
+    "construction_data": "tabula_no_standard_1_SFH",
+    "inner_radiation": 5.0,
+    "inner_convection": 1.7000000000000002,
+    "layer": {
+      "0": {
+        "thickness": 0.51,
+        "material": {
+          "name": "reinforced_concrete_2Percent",
+          "material_id": "c21ad9d5-8859-11ee-875f-e8b1fc95108b"
+        }
+      }
+    }
+  },
+  "Window_[2001, 2010]_tabula_no_standard_1_SFH": {
+    "building_age_group": [2001, 2010],
+    "construction_data": "tabula_no_standard_1_SFH",
+    "inner_radiation": 5.0,
+    "inner_convection": 2.7,
+    "outer_radiation": 5.0,
+    "outer_convection": 20.0,
+    "g_value": 0.6,
+    "a_conv": 0.02,
+    "shading_g_total": 1.0,
+    "shading_max_irr": 100.0,
+    "layer": {
+      "0": {
+        "thickness": 0.05117101449275364,
+        "material": {
+          "name": "Glas1995_2015EnEV",
+          "material_id": "36eb3906-855e-11e6-a498-2cd444b2e704"
+        }
+      }
+    }
+  },
+  "Window_[2001, 2010]_tabula_no_standard_2_SFH": {
+    "building_age_group": [2001, 2010],
+    "construction_data": "tabula_no_standard_2_SFH",
+    "inner_radiation": 5.0,
+    "inner_convection": 2.7,
+    "outer_radiation": 5.0,
+    "outer_convection": 20.0,
+    "g_value": 0.6,
+    "a_conv": 0.02,
+    "shading_g_total": 1.0,
+    "shading_max_irr": 100.0,
+    "layer": {
+      "0": {
+        "thickness": 0.0,
+        "material": {
+          "name": "Wood_board_DK",
+          "material_id": "9dc34e0a-cbcb-11e8-bdbb-08002700bc00"
+        }
+      },
+      "1": {
+        "thickness": 0.0,
+        "material": {
+          "name": "Insulation_060_DK",
+          "material_id": "451d6b10-cbcc-11e8-995a-08002700bc00"
+        }
+      }
+    }
+  },
+  "Rooftop_[2011, 2100]_tabula_no_standard_1_SFH": {
+    "building_age_group": [2011, 2100],
+    "construction_data": "tabula_no_standard_1_SFH",
+    "inner_radiation": 5.0,
+    "inner_convection": 1.7,
+    "outer_radiation": 5.0,
+    "outer_convection": 20.0,
+    "layer": {
+      "0": {
+        "thickness": 0.37,
+        "material": {
+          "name": "steel",
+          "material_id": "6c6645f8-3a43-11e7-9c66-2cd444b2e704"
+        }
+      },
+      "1": {
+        "thickness": 0.35,
+        "material": {
+          "name": "rock_wool_SillanHartplatte_350",
+          "material_id": "53806248-3a43-11e7-ac11-2cd444b2e704"
+        }
+      }
+    }
+  },
+  "OuterWall_[2011, 2100]_tabula_no_standard_1_SFH": {
+    "building_age_group": [2011, 2100],
+    "construction_data": "tabula_no_standard_1_SFH",
+    "inner_radiation": 5.0,
+    "inner_convection": 2.7,
+    "outer_radiation": 5.0,
+    "outer_convection": 20.0,
+    "layer": {
+      "0": {
+        "thickness": 0.36,
+        "material": {
+          "name": "Wood_board_DK",
+          "material_id": "9dc34e0a-cbcb-11e8-bdbb-08002700bc00"
+        }
+      },
+      "1": {
+        "thickness": 0.25,
+        "material": {
+          "name": "rock_wool_SillanHartplatte_250",
+          "material_id": "534732a2-3a43-11e7-88c6-2cd444b2e704"
+        }
+      }
+    }
+  },
+  "GroundFloor_[2011, 2100]_tabula_no_standard_1_SFH": {
+    "building_age_group": [2011, 2100],
+    "construction_data": "tabula_no_standard_1_SFH",
+    "inner_radiation": 5.0,
+    "inner_convection": 1.7000000000000002,
+    "layer": {
+      "0": {
+        "thickness": 0.35,
+        "material": {
+          "name": "reinforced_concrete_2Percent",
+          "material_id": "c21ad9d5-8859-11ee-875f-e8b1fc95108b"
+        }
+      }
+    }
+  },
+  "Window_[2011, 2100]_tabula_no_standard_1_SFH": {
+    "building_age_group": [2011, 2100],
+    "construction_data": "tabula_no_standard_1_SFH",
+    "inner_radiation": 5.0,
+    "inner_convection": 2.7,
+    "outer_radiation": 5.0,
+    "outer_convection": 20.0,
+    "g_value": 0.6,
+    "a_conv": 0.02,
+    "shading_g_total": 1.0,
+    "shading_max_irr": 100.0,
+    "layer": {
+      "0": {
+        "thickness": 0.0351,
+        "material": {
+          "name": "Glas1995_2015Holzfensterzweifach",
+          "material_id": "0abbb19d-83ff-11e6-b8bb-2cd444b2e704"
+        }
+      }
+    }
+  },
+  "Rooftop_[0, 1955]_tabula_no_standard_1_TH": {
+    "building_age_group": [0, 1955],
+    "construction_data": "tabula_no_standard_1_TH",
+    "inner_radiation": 5.0,
+    "inner_convection": 1.7,
+    "outer_radiation": 5.0,
+    "outer_convection": 20.0,
+    "layer": {
+      "0": {
+        "thickness": 0.26,
+        "material": {
+          "name": "Wood_board_DK",
+          "material_id": "9dc34e0a-cbcb-11e8-bdbb-08002700bc00"
+        }
+      },
+      "1": {
+        "thickness": 0.01,
+        "material": {
+          "name": "light_clay_mortar",
+          "material_id": "34668cd2-3a43-11e7-afff-2cd444b2e704"
+        }
+      }
+    }
+  },
+  "OuterWall_[0, 1955]_tabula_no_standard_1_TH": {
+    "building_age_group": [0, 1955],
+    "construction_data": "tabula_no_standard_1_TH",
+    "inner_radiation": 5.0,
+    "inner_convection": 2.7,
+    "outer_radiation": 5.0,
+    "outer_convection": 20.0,
+    "layer": {
+      "0": {
+        "thickness": 0.1,
+        "material": {
+          "name": "Wood_board_DK",
+          "material_id": "9dc34e0a-cbcb-11e8-bdbb-08002700bc00"
+        }
+      }
+    }
+  },
+  "GroundFloor_[0, 1955]_tabula_no_standard_1_TH": {
+    "building_age_group": [0, 1955],
+    "construction_data": "tabula_no_standard_1_TH",
+    "inner_radiation": 5.0,
+    "inner_convection": 1.7000000000000002,
+    "layer": {
+      "0": {
+        "thickness": 0.26,
+        "material": {
+          "name": "Wood_board_DK",
+          "material_id": "9dc34e0a-cbcb-11e8-bdbb-08002700bc00"
+        }
+      },
+      "1": {
+        "thickness": 0.01,
+        "material": {
+          "name": "light_clay_mortar",
+          "material_id": "34668cd2-3a43-11e7-afff-2cd444b2e704"
+        }
+      }
+    }
+  },
+  "Window_[0, 1955]_tabula_no_standard_1_TH": {
+    "building_age_group": [0, 1955],
+    "construction_data": "tabula_no_standard_1_TH",
+    "inner_radiation": 5.0,
+    "inner_convection": 2.7,
+    "outer_radiation": 5.0,
+    "outer_convection": 20.0,
+    "g_value": 0.6,
+    "a_conv": 0.02,
+    "shading_g_total": 1.0,
+    "shading_max_irr": 100.0,
+    "layer": {
+      "0": {
+        "thickness": 0.0276,
+        "material": {
+          "name": "Glas0_1978Holzfensterzweifach",
+          "material_id": "0abbb194-83ff-11e6-a326-2cd444b2e704"
+        }
+      }
+    }
+  },
+  "Rooftop_[1956, 1970]_tabula_no_standard_1_TH": {
+    "building_age_group": [1956, 1970],
+    "construction_data": "tabula_no_standard_1_TH",
+    "inner_radiation": 5.0,
+    "inner_convection": 1.7,
+    "outer_radiation": 5.0,
+    "outer_convection": 20.0,
+    "layer": {
+      "0": {
+        "thickness": 0.08,
+        "material": {
+          "name": "Wood_board_DK",
+          "material_id": "9dc34e0a-cbcb-11e8-bdbb-08002700bc00"
+        }
+      },
+      "1": {
+        "thickness": 0.1,
+        "material": {
+          "name": "Insulation_042_DK",
+          "material_id": "1f480064-cbcc-11e8-8803-08002700bc00"
+        }
+      }
+    }
+  },
+  "OuterWall_[1956, 1970]_tabula_no_standard_1_TH": {
+    "building_age_group": [1956, 1970],
+    "construction_data": "tabula_no_standard_1_TH",
+    "inner_radiation": 5.0,
+    "inner_convection": 2.7,
+    "outer_radiation": 5.0,
+    "outer_convection": 20.0,
+    "layer": {
+      "0": {
+        "thickness": 0.04,
+        "material": {
+          "name": "Wood_board_DK",
+          "material_id": "9dc34e0a-cbcb-11e8-bdbb-08002700bc00"
+        }
+      },
+      "1": {
+        "thickness": 0.1,
+        "material": {
+          "name": "rock_wool_100",
+          "material_id": "5258b18a-3a43-11e7-aed5-2cd444b2e704"
+        }
+      },
+      "2": {
+        "thickness": 0.05,
+        "material": {
+          "name": "XPS_30",
+          "material_id": "2603ea80-3a43-11e7-882b-2cd444b2e704"
+        }
+      }
+    }
+  },
+  "OuterWall_[1956, 1970]_tabula_no_standard_2_TH": {
+    "building_age_group": [1956, 1970],
+    "construction_data": "tabula_no_standard_2_TH",
+    "inner_radiation": 5.0,
+    "inner_convection": 2.7,
+    "outer_radiation": 5.0,
+    "outer_convection": 20.0,
+    "layer": {
+      "0": {
+        "thickness": 0.17,
+        "material": {
+          "name": "solid_brick",
+          "material_id": "c21ad9d7-8859-11ee-ab36-e8b1fc95108b"
+        }
+      },
+      "1": {
+        "thickness": 0.125,
+        "material": {
+          "name": "autoclaved_aerated_concrete_500",
+          "material_id": "3c569054-3a43-11e7-ad2a-2cd444b2e704"
+        }
+      }
+    }
+  },
+  "GroundFloor_[1956, 1970]_tabula_no_standard_1_TH": {
+    "building_age_group": [1956, 1970],
+    "construction_data": "tabula_no_standard_1_TH",
+    "inner_radiation": 5.0,
+    "inner_convection": 1.7000000000000002,
+    "layer": {
+      "0": {
+        "thickness": 0.11,
+        "material": {
+          "name": "Wood_board_DK",
+          "material_id": "9dc34e0a-cbcb-11e8-bdbb-08002700bc00"
+        }
+      },
+      "1": {
+        "thickness": 0.1,
+        "material": {
+          "name": "Insulation_042_DK",
+          "material_id": "1f480064-cbcc-11e8-8803-08002700bc00"
+        }
+      }
+    }
+  },
+  "Window_[1956, 1970]_tabula_no_standard_1_TH": {
+    "building_age_group": [1956, 1970],
+    "construction_data": "tabula_no_standard_1_TH",
+    "inner_radiation": 5.0,
+    "inner_convection": 2.7,
+    "outer_radiation": 5.0,
+    "outer_convection": 20.0,
+    "g_value": 0.6,
+    "a_conv": 0.02,
+    "shading_g_total": 1.0,
+    "shading_max_irr": 100.0,
+    "layer": {
+      "0": {
+        "thickness": 0.025753846153846148,
+        "material": {
+          "name": "Glas0_1978Holzfensterzweifach",
+          "material_id": "0abbb194-83ff-11e6-a326-2cd444b2e704"
+        }
+      }
+    }
+  },
+  "Window_[1956, 1970]_tabula_no_standard_2_TH": {
+    "building_age_group": [1956, 1970],
+    "construction_data": "tabula_no_standard_2_TH",
+    "inner_radiation": 5.0,
+    "inner_convection": 2.7,
+    "outer_radiation": 5.0,
+    "outer_convection": 20.0,
+    "g_value": 0.6,
+    "a_conv": 0.02,
+    "shading_g_total": 1.0,
+    "shading_max_irr": 100.0,
+    "layer": {
+      "0": {
+        "thickness": 0.0162,
+        "material": {
+          "name": "Wood_board_DK",
+          "material_id": "9dc34e0a-cbcb-11e8-bdbb-08002700bc00"
+        }
+      }
+    }
+  },
+  "Rooftop_[1971, 1980]_tabula_no_standard_1_TH": {
+    "building_age_group": [1971, 1980],
+    "construction_data": "tabula_no_standard_1_TH",
+    "inner_radiation": 5.0,
+    "inner_convection": 1.7,
+    "outer_radiation": 5.0,
+    "outer_convection": 20.0,
+    "layer": {
+      "0": {
+        "thickness": 0.08,
+        "material": {
+          "name": "Wood_board_DK",
+          "material_id": "9dc34e0a-cbcb-11e8-bdbb-08002700bc00"
+        }
+      },
+      "1": {
+        "thickness": 0.1,
+        "material": {
+          "name": "Insulation_042_DK",
+          "material_id": "1f480064-cbcc-11e8-8803-08002700bc00"
+        }
+      }
+    }
+  },
+  "OuterWall_[1971, 1980]_tabula_no_standard_1_TH": {
+    "building_age_group": [1971, 1980],
+    "construction_data": "tabula_no_standard_1_TH",
+    "inner_radiation": 5.0,
+    "inner_convection": 2.7,
+    "outer_radiation": 5.0,
+    "outer_convection": 20.0,
+    "layer": {
+      "0": {
+        "thickness": 0.07,
+        "material": {
+          "name": "Wood_board_DK",
+          "material_id": "9dc34e0a-cbcb-11e8-bdbb-08002700bc00"
+        }
+      },
+      "1": {
+        "thickness": 0.1,
+        "material": {
+          "name": "rock_wool_100",
+          "material_id": "5258b18a-3a43-11e7-aed5-2cd444b2e704"
+        }
+      }
+    }
+  },
+  "OuterWall_[1971, 1980]_tabula_no_standard_2_TH": {
+    "building_age_group": [1971, 1980],
+    "construction_data": "tabula_no_standard_2_TH",
+    "inner_radiation": 5.0,
+    "inner_convection": 2.7,
+    "outer_radiation": 5.0,
+    "outer_convection": 20.0,
+    "layer": {
+      "0": {
+        "thickness": 0.08,
+        "material": {
+          "name": "concrete",
+          "material_id": "2497c138-3a43-11e7-9e0f-2cd444b2e704"
+        }
+      },
+      "1": {
+        "thickness": 0.075,
+        "material": {
+          "name": "XPS_55",
+          "material_id": "26101da2-3a43-11e7-a528-2cd444b2e704"
+        }
+      }
+    }
+  },
+  "OuterWall_[1971, 1980]_tabula_no_standard_3_TH": {
+    "building_age_group": [1971, 1980],
+    "construction_data": "tabula_no_standard_3_TH",
+    "inner_radiation": 5.0,
+    "inner_convection": 2.7,
+    "outer_radiation": 5.0,
+    "outer_convection": 20.0,
+    "layer": {
+      "0": {
+        "thickness": 0.08,
+        "material": {
+          "name": "concrete",
+          "material_id": "2497c138-3a43-11e7-9e0f-2cd444b2e704"
+        }
+      },
+      "1": {
+        "thickness": 0.075,
+        "material": {
+          "name": "XPS_55",
+          "material_id": "26101da2-3a43-11e7-a528-2cd444b2e704"
+        }
+      }
+    }
+  },
+  "GroundFloor_[1971, 1980]_tabula_no_standard_1_TH": {
+    "building_age_group": [1971, 1980],
+    "construction_data": "tabula_no_standard_1_TH",
+    "inner_radiation": 5.0,
+    "inner_convection": 1.7000000000000002,
+    "layer": {
+      "0": {
+        "thickness": 0.18,
+        "material": {
+          "name": "concrete",
+          "material_id": "2497c138-3a43-11e7-9e0f-2cd444b2e704"
+        }
+      },
+      "1": {
+        "thickness": 0.2,
+        "material": {
+          "name": "lightweight_concrete_Vermiculit_500",
+          "material_id": "585791b4-3a43-11e7-8f49-2cd444b2e704"
+        }
+      }
+    }
+  },
+  "Window_[1971, 1980]_tabula_no_standard_1_TH": {
+    "building_age_group": [1971, 1980],
+    "construction_data": "tabula_no_standard_1_TH",
+    "inner_radiation": 5.0,
+    "inner_convection": 2.7,
+    "outer_radiation": 5.0,
+    "outer_convection": 20.0,
+    "g_value": 0.6,
+    "a_conv": 0.02,
+    "shading_g_total": 1.0,
+    "shading_max_irr": 100.0,
+    "layer": {
+      "0": {
+        "thickness": 0.022457142857142856,
+        "material": {
+          "name": "Glas0_1978Holzfensterzweifach",
+          "material_id": "0abbb194-83ff-11e6-a326-2cd444b2e704"
+        }
+      }
+    }
+  },
+  "Rooftop_[1981, 1990]_tabula_no_standard_1_TH": {
+    "building_age_group": [1981, 1990],
+    "construction_data": "tabula_no_standard_1_TH",
+    "inner_radiation": 5.0,
+    "inner_convection": 1.7,
+    "outer_radiation": 5.0,
+    "outer_convection": 20.0,
+    "layer": {
+      "0": {
+        "thickness": 0.16,
+        "material": {
+          "name": "Wood_board_DK",
+          "material_id": "9dc34e0a-cbcb-11e8-bdbb-08002700bc00"
+        }
+      },
+      "1": {
+        "thickness": 0.2,
+        "material": {
+          "name": "rock_wool_200",
+          "material_id": "52ca4da4-3a43-11e7-aa57-2cd444b2e704"
+        }
+      }
+    }
+  },
+  "OuterWall_[1981, 1990]_tabula_no_standard_1_TH": {
+    "building_age_group": [1981, 1990],
+    "construction_data": "tabula_no_standard_1_TH",
+    "inner_radiation": 5.0,
+    "inner_convection": 2.7,
+    "outer_radiation": 5.0,
+    "outer_convection": 20.0,
+    "layer": {
+      "0": {
+        "thickness": 0.1,
+        "material": {
+          "name": "Wood_board_DK",
+          "material_id": "9dc34e0a-cbcb-11e8-bdbb-08002700bc00"
+        }
+      },
+      "1": {
+        "thickness": 0.15,
+        "material": {
+          "name": "rock_wool_160",
+          "material_id": "5291e12e-3a43-11e7-9c8f-2cd444b2e704"
+        }
+      }
+    }
+  },
+  "GroundFloor_[1981, 1990]_tabula_no_standard_1_TH": {
+    "building_age_group": [1981, 1990],
+    "construction_data": "tabula_no_standard_1_TH",
+    "inner_radiation": 5.0,
+    "inner_convection": 1.7000000000000002,
+    "layer": {
+      "0": {
+        "thickness": 0.16,
+        "material": {
+          "name": "Wood_board_DK",
+          "material_id": "9dc34e0a-cbcb-11e8-bdbb-08002700bc00"
+        }
+      },
+      "1": {
+        "thickness": 0.2,
+        "material": {
+          "name": "rock_wool_200",
+          "material_id": "52ca4da4-3a43-11e7-aa57-2cd444b2e704"
+        }
+      }
+    }
+  },
+  "Window_[1981, 1990]_tabula_no_standard_1_TH": {
+    "building_age_group": [1981, 1990],
+    "construction_data": "tabula_no_standard_1_TH",
+    "inner_radiation": 5.0,
+    "inner_convection": 2.7,
+    "outer_radiation": 5.0,
+    "outer_convection": 20.0,
+    "g_value": 0.6,
+    "a_conv": 0.02,
+    "shading_g_total": 1.0,
+    "shading_max_irr": 100.0,
+    "layer": {
+      "0": {
+        "thickness": 0.04275789473684209,
+        "material": {
+          "name": "Glas1984_1994Holzfensterzweifach",
+          "material_id": "0abbb19a-83ff-11e6-bace-2cd444b2e704"
+        }
+      }
+    }
+  },
+  "Rooftop_[1991, 2000]_tabula_no_standard_1_TH": {
+    "building_age_group": [1991, 2000],
+    "construction_data": "tabula_no_standard_1_TH",
+    "inner_radiation": 5.0,
+    "inner_convection": 1.7,
+    "outer_radiation": 5.0,
+    "outer_convection": 20.0,
+    "layer": {
+      "0": {
+        "thickness": 0.05,
+        "material": {
+          "name": "Wood_board_DK",
+          "material_id": "9dc34e0a-cbcb-11e8-bdbb-08002700bc00"
+        }
+      },
+      "1": {
+        "thickness": 0.25,
+        "material": {
+          "name": "rock_wool_SillanHartplatte_250",
+          "material_id": "534732a2-3a43-11e7-88c6-2cd444b2e704"
+        }
+      }
+    }
+  },
+  "OuterWall_[1991, 2000]_tabula_no_standard_1_TH": {
+    "building_age_group": [1991, 2000],
+    "construction_data": "tabula_no_standard_1_TH",
+    "inner_radiation": 5.0,
+    "inner_convection": 2.7,
+    "outer_radiation": 5.0,
+    "outer_convection": 20.0,
+    "layer": {
+      "0": {
+        "thickness": 0.1,
+        "material": {
+          "name": "Wood_board_DK",
+          "material_id": "9dc34e0a-cbcb-11e8-bdbb-08002700bc00"
+        }
+      },
+      "1": {
+        "thickness": 0.15,
+        "material": {
+          "name": "rock_wool_160",
+          "material_id": "5291e12e-3a43-11e7-9c8f-2cd444b2e704"
+        }
+      }
+    }
+  },
+  "GroundFloor_[1991, 2000]_tabula_no_standard_1_TH": {
+    "building_age_group": [1991, 2000],
+    "construction_data": "tabula_no_standard_1_TH",
+    "inner_radiation": 5.0,
+    "inner_convection": 1.7000000000000002,
+    "layer": {
+      "0": {
+        "thickness": 0.23,
+        "material": {
+          "name": "reinforced_concrete_2Percent",
+          "material_id": "c21ad9d5-8859-11ee-875f-e8b1fc95108b"
+        }
+      },
+      "1": {
+        "thickness": 0.25,
+        "material": {
+          "name": "expanded_clay",
+          "material_id": "24da1736-3a43-11e7-8041-2cd444b2e704"
+        }
+      }
+    }
+  },
+  "Window_[1991, 2000]_tabula_no_standard_1_TH": {
+    "building_age_group": [1991, 2000],
+    "construction_data": "tabula_no_standard_1_TH",
+    "inner_radiation": 5.0,
+    "inner_convection": 2.7,
+    "outer_radiation": 5.0,
+    "outer_convection": 20.0,
+    "g_value": 0.6,
+    "a_conv": 0.02,
+    "shading_g_total": 1.0,
+    "shading_max_irr": 100.0,
+    "layer": {
+      "0": {
+        "thickness": 0.05,
+        "material": {
+          "name": "Glas0_1978Holzfensterzweifach",
+          "material_id": "0abbb194-83ff-11e6-a326-2cd444b2e704"
+        }
+      }
+    }
+  },
+  "Rooftop_[2001, 2010]_tabula_no_standard_1_TH": {
+    "building_age_group": [2001, 2010],
+    "construction_data": "tabula_no_standard_1_TH",
+    "inner_radiation": 5.0,
+    "inner_convection": 1.7,
+    "outer_radiation": 5.0,
+    "outer_convection": 20.0,
+    "layer": {
+      "0": {
+        "thickness": 0.34,
+        "material": {
+          "name": "steel",
+          "material_id": "6c6645f8-3a43-11e7-9c66-2cd444b2e704"
+        }
+      },
+      "1": {
+        "thickness": 0.3,
+        "material": {
+          "name": "rock_wool_200",
+          "material_id": "52ca4da4-3a43-11e7-aa57-2cd444b2e704"
+        }
+      }
+    }
+  },
+  "OuterWall_[2001, 2010]_tabula_no_standard_1_TH": {
+    "building_age_group": [2001, 2010],
+    "construction_data": "tabula_no_standard_1_TH",
+    "inner_radiation": 5.0,
+    "inner_convection": 2.7,
+    "outer_radiation": 5.0,
+    "outer_convection": 20.0,
+    "layer": {
+      "0": {
+        "thickness": 0.012,
+        "material": {
+          "name": "bituminized_felt_1",
+          "material_id": "24c8189c-3a43-11e7-8d36-2cd444b2e704"
+        }
+      },
+      "1": {
+        "thickness": 0.036,
+        "material": {
+          "name": "Wood_board_DK",
+          "material_id": "9dc34e0a-cbcb-11e8-bdbb-08002700bc00"
+        }
+      },
+      "2": {
+        "thickness": 0.2,
+        "material": {
+          "name": "rock_wool_200",
+          "material_id": "52ca4da4-3a43-11e7-aa57-2cd444b2e704"
+        }
+      }
+    }
+  },
+  "GroundFloor_[2001, 2010]_tabula_no_standard_1_TH": {
+    "building_age_group": [2001, 2010],
+    "construction_data": "tabula_no_standard_1_TH",
+    "inner_radiation": 5.0,
+    "inner_convection": 1.7000000000000002,
+    "layer": {
+      "0": {
+        "thickness": 0.35,
+        "material": {
+          "name": "reinforced_concrete_2Percent",
+          "material_id": "c21ad9d5-8859-11ee-875f-e8b1fc95108b"
+        }
+      }
+    }
+  },
+  "Window_[2001, 2010]_tabula_no_standard_1_TH": {
+    "building_age_group": [2001, 2010],
+    "construction_data": "tabula_no_standard_1_TH",
+    "inner_radiation": 5.0,
+    "inner_convection": 2.7,
+    "outer_radiation": 5.0,
+    "outer_convection": 20.0,
+    "g_value": 0.6,
+    "a_conv": 0.02,
+    "shading_g_total": 1.0,
+    "shading_max_irr": 100.0,
+    "layer": {
+      "0": {
+        "thickness": 0.0296,
+        "material": {
+          "name": "Glas1984_1994Holzfensterzweifach",
+          "material_id": "0abbb19a-83ff-11e6-bace-2cd444b2e704"
+        }
+      }
+    }
+  },
+  "Rooftop_[2011, 2100]_tabula_no_standard_1_TH": {
+    "building_age_group": [2011, 2100],
+    "construction_data": "tabula_no_standard_1_TH",
+    "inner_radiation": 5.0,
+    "inner_convection": 1.7,
+    "outer_radiation": 5.0,
+    "outer_convection": 20.0,
+    "layer": {
+      "0": {
+        "thickness": 0,
+        "material": {
+          "name": "steel",
+          "material_id": "6c6645f8-3a43-11e7-9c66-2cd444b2e704"
+        }
+      },
+      "1": {
+        "thickness": 0.35,
+        "material": {
+          "name": "rock_wool_SillanHartplatte_350",
+          "material_id": "53806248-3a43-11e7-ac11-2cd444b2e704"
+        }
+      }
+    }
+  },
+  "OuterWall_[2011, 2100]_tabula_no_standard_1_TH": {
+    "building_age_group": [2011, 2100],
+    "construction_data": "tabula_no_standard_1_TH",
+    "inner_radiation": 5.0,
+    "inner_convection": 2.7,
+    "outer_radiation": 5.0,
+    "outer_convection": 20.0,
+    "layer": {
+      "0": {
+        "thickness": 0.036,
+        "material": {
+          "name": "Wood_board_DK",
+          "material_id": "9dc34e0a-cbcb-11e8-bdbb-08002700bc00"
+        }
+      },
+      "1": {
+        "thickness": 0.25,
+        "material": {
+          "name": "rock_wool_SillanHartplatte_250",
+          "material_id": "534732a2-3a43-11e7-88c6-2cd444b2e704"
+        }
+      }
+    }
+  },
+  "GroundFloor_[2011, 2100]_tabula_no_standard_1_TH": {
+    "building_age_group": [2011, 2100],
+    "construction_data": "tabula_no_standard_1_TH",
+    "inner_radiation": 5.0,
+    "inner_convection": 1.7000000000000002,
+    "layer": {
+      "0": {
+        "thickness": 0.35,
+        "material": {
+          "name": "reinforced_concrete_2Percent",
+          "material_id": "c21ad9d5-8859-11ee-875f-e8b1fc95108b"
+        }
+      }
+    }
+  },
+  "Window_[2011, 2100]_tabula_no_standard_1_TH": {
+    "building_age_group": [2011, 2100],
+    "construction_data": "tabula_no_standard_1_TH",
+    "inner_radiation": 5.0,
+    "inner_convection": 2.7,
+    "outer_radiation": 5.0,
+    "outer_convection": 20.0,
+    "g_value": 0.6,
+    "a_conv": 0.02,
+    "shading_g_total": 1.0,
+    "shading_max_irr": 100.0,
+    "layer": {
+      "0": {
+        "thickness": 0.0351,
+        "material": {
+          "name": "Glas1995_2015Holzfensterzweifach",
+          "material_id": "0abbb19d-83ff-11e6-b8bb-2cd444b2e704"
+        }
+      }
+    }
+  },
+  "Rooftop_[0, 1955]_tabula_no_standard_1_AB": {
+    "building_age_group": [0, 1955],
+    "construction_data": "tabula_no_standard_1_AB",
+    "inner_radiation": 5.0,
+    "inner_convection": 1.7,
+    "outer_radiation": 5.0,
+    "outer_convection": 20.0,
+    "layer": {
+      "0": {
+        "thickness": 0,
+        "material": {
+          "name": "Wood_board_DK",
+          "material_id": "9dc34e0a-cbcb-11e8-bdbb-08002700bc00"
+        }
+      },
+      "1": {
+        "thickness": 0.15,
+        "material": {
+          "name": "rock_wool_160",
+          "material_id": "5291e12e-3a43-11e7-9c8f-2cd444b2e704"
+        }
+      }
+    }
+  },
+  "OuterWall_[0, 1955]_tabula_no_standard_1_AB": {
+    "building_age_group": [0, 1955],
+    "construction_data": "tabula_no_standard_1_AB",
+    "inner_radiation": 5.0,
+    "inner_convection": 2.7,
+    "outer_radiation": 5.0,
+    "outer_convection": 20.0,
+    "layer": {
+      "0": {
+        "thickness": 0,
+        "material": {
+          "name": "solid_brick",
+          "material_id": "c21ad9d7-8859-11ee-ab36-e8b1fc95108b"
+        }
+      },
+      "1": {
+        "thickness": 0.2,
+        "material": {
+          "name": "lightweight_concrete_Vermiculit_500",
+          "material_id": "585791b4-3a43-11e7-8f49-2cd444b2e704"
+        }
+      }
+    }
+  },
+  "GroundFloor_[0, 1955]_tabula_no_standard_1_AB": {
+    "building_age_group": [0, 1955],
+    "construction_data": "tabula_no_standard_1_AB",
+    "inner_radiation": 5.0,
+    "inner_convection": 1.7000000000000002,
+    "layer": {
+      "0": {
+        "thickness": 0,
+        "material": {
+          "name": "concrete",
+          "material_id": "2497c138-3a43-11e7-9e0f-2cd444b2e704"
+        }
+      },
+      "1": {
+        "thickness": 0.15,
+        "material": {
+          "name": "expanded_clay",
+          "material_id": "24da1736-3a43-11e7-8041-2cd444b2e704"
+        }
+      }
+    }
+  },
+  "Window_[0, 1955]_tabula_no_standard_1_AB": {
+    "building_age_group": [0, 1955],
+    "construction_data": "tabula_no_standard_1_AB",
+    "inner_radiation": 5.0,
+    "inner_convection": 2.7,
+    "outer_radiation": 5.0,
+    "outer_convection": 20.0,
+    "g_value": 0.6,
+    "a_conv": 0.02,
+    "shading_g_total": 1.0,
+    "shading_max_irr": 100.0,
+    "layer": {
+      "0": {
+        "thickness": 0.03414545454545454,
+        "material": {
+          "name": "Glas1984_1994Holzfensterzweifach",
+          "material_id": "0abbb19a-83ff-11e6-bace-2cd444b2e704"
+        }
+      }
+    }
+  },
+  "Rooftop_[1956, 1970]_tabula_no_standard_1_AB": {
+    "building_age_group": [1956, 1970],
+    "construction_data": "tabula_no_standard_1_AB",
+    "inner_radiation": 5.0,
+    "inner_convection": 1.7,
+    "outer_radiation": 5.0,
+    "outer_convection": 20.0,
+    "layer": {
+      "0": {
+        "thickness": 0.7005253322259134,
+        "material": {
+          "name": "concrete",
+          "material_id": "2497c138-3a43-11e7-9e0f-2cd444b2e704"
+        }
+      },
+      "1": {
+        "thickness": 0.1,
+        "material": {
+          "name": "rock_wool_100",
+          "material_id": "5258b18a-3a43-11e7-aed5-2cd444b2e704"
+        }
+      }
+    }
+  },
+  "OuterWall_[1956, 1970]_tabula_no_standard_1_AB": {
+    "building_age_group": [1956, 1970],
+    "construction_data": "tabula_no_standard_1_AB",
+    "inner_radiation": 5.0,
+    "inner_convection": 2.7,
+    "outer_radiation": 5.0,
+    "outer_convection": 20.0,
+    "layer": {
+      "0": {
+        "thickness": 0,
+        "material": {
+          "name": "Wood_board_DK",
+          "material_id": "9dc34e0a-cbcb-11e8-bdbb-08002700bc00"
+        }
+      },
+      "1": {
+        "thickness": 0.1,
+        "material": {
+          "name": "rock_wool_100",
+          "material_id": "5258b18a-3a43-11e7-aed5-2cd444b2e704"
+        }
+      }
+    }
+  },
+  "OuterWall_[1956, 1970]_tabula_no_standard_2_AB": {
+    "building_age_group": [1956, 1970],
+    "construction_data": "tabula_no_standard_2_AB",
+    "inner_radiation": 5.0,
+    "inner_convection": 2.7,
+    "outer_radiation": 5.0,
+    "outer_convection": 20.0,
+    "layer": {
+      "0": {
+        "thickness": 0,
+        "material": {
+          "name": "concrete",
+          "material_id": "2497c138-3a43-11e7-9e0f-2cd444b2e704"
+        }
+      },
+      "1": {
+        "thickness": 0.12,
+        "material": {
+          "name": "EPS_040_30",
+          "material_id": null
+        }
+      },
+      "2": {
+        "thickness": 0,
+        "material": {
+          "name": "concrete",
+          "material_id": null
+        }
+      }
+    }
+  },
+  "GroundFloor_[1956, 1970]_tabula_no_standard_1_AB": {
+    "building_age_group": [1956, 1970],
+    "construction_data": "tabula_no_standard_1_AB",
+    "inner_radiation": 5.0,
+    "inner_convection": 1.7000000000000002,
+    "layer": {
+      "0": {
+        "thickness": 0,
+        "material": {
+          "name": "concrete",
+          "material_id": "2497c138-3a43-11e7-9e0f-2cd444b2e704"
+        }
+      },
+      "1": {
+        "thickness": 0.025,
+        "material": {
+          "name": "wood_wool_board_cement_450",
+          "material_id": "2d2b65a4-3a43-11e7-bef6-2cd444b2e704"
+        }
+      }
+    }
+  },
+  "Window_[1956, 1970]_tabula_no_standard_1_AB": {
+    "building_age_group": [1956, 1970],
+    "construction_data": "tabula_no_standard_1_AB",
+    "inner_radiation": 5.0,
+    "inner_convection": 2.7,
+    "outer_radiation": 5.0,
+    "outer_convection": 20.0,
+    "g_value": 0.6,
+    "a_conv": 0.02,
+    "shading_g_total": 1.0,
+    "shading_max_irr": 100.0,
+    "layer": {
+      "0": {
+        "thickness": 0.022457142857142856,
+        "material": {
+          "name": "Glas0_1978Holzfensterzweifach",
+          "material_id": "0abbb194-83ff-11e6-a326-2cd444b2e704"
+        }
+      }
+    }
+  },
+  "Rooftop_[1971, 1980]_tabula_no_standard_1_AB": {
+    "building_age_group": [1971, 1980],
+    "construction_data": "tabula_no_standard_1_AB",
+    "inner_radiation": 5.0,
+    "inner_convection": 1.7,
+    "outer_radiation": 5.0,
+    "outer_convection": 20.0,
+    "layer": {
+      "0": {
+        "thickness": 0.3907179152148674,
+        "material": {
+          "name": "concrete",
+          "material_id": "2497c138-3a43-11e7-9e0f-2cd444b2e704"
+        }
+      },
+      "1": {
+        "thickness": 0.18,
+        "material": {
+          "name": "rock_wool_160",
+          "material_id": "5291e12e-3a43-11e7-9c8f-2cd444b2e704"
+        }
+      }
+    }
+  },
+  "OuterWall_[1971, 1980]_tabula_no_standard_1_AB": {
+    "building_age_group": [1971, 1980],
+    "construction_data": "tabula_no_standard_1_AB",
+    "inner_radiation": 5.0,
+    "inner_convection": 2.7,
+    "outer_radiation": 5.0,
+    "outer_convection": 20.0,
+    "layer": {
+      "0": {
+        "thickness": 0,
+        "material": {
+          "name": "Wood_board_DK",
+          "material_id": "9dc34e0a-cbcb-11e8-bdbb-08002700bc00"
+        }
+      },
+      "1": {
+        "thickness": 0.1,
+        "material": {
+          "name": "rock_wool_100",
+          "material_id": "5258b18a-3a43-11e7-aed5-2cd444b2e704"
+        }
+      }
+    }
+  },
+  "GroundFloor_[1971, 1980]_tabula_no_standard_1_AB": {
+    "building_age_group": [1971, 1980],
+    "construction_data": "tabula_no_standard_1_AB",
+    "inner_radiation": 5.0,
+    "inner_convection": 1.7000000000000002,
+    "layer": {
+      "0": {
+        "thickness": 1.4148110465116281,
+        "material": {
+          "name": "concrete",
+          "material_id": "2497c138-3a43-11e7-9e0f-2cd444b2e704"
+        }
+      },
+      "1": {
+        "thickness": 0.1,
+        "material": {
+          "name": "rock_wool_100",
+          "material_id": "5258b18a-3a43-11e7-aed5-2cd444b2e704"
+        }
+      }
+    }
+  },
+  "Window_[1971, 1980]_tabula_no_standard_1_AB": {
+    "building_age_group": [1971, 1980],
+    "construction_data": "tabula_no_standard_1_AB",
+    "inner_radiation": 5.0,
+    "inner_convection": 2.7,
+    "outer_radiation": 5.0,
+    "outer_convection": 20.0,
+    "g_value": 0.6,
+    "a_conv": 0.02,
+    "shading_g_total": 1.0,
+    "shading_max_irr": 100.0,
+    "layer": {
+      "0": {
+        "thickness": 0.022457142857142856,
+        "material": {
+          "name": "Glas0_1978Holzfensterzweifach",
+          "material_id": "0abbb194-83ff-11e6-a326-2cd444b2e704"
+        }
+      }
+    }
+  },
+  "Rooftop_[1981, 1990]_tabula_no_standard_1_AB": {
+    "building_age_group": [1981, 1990],
+    "construction_data": "tabula_no_standard_1_AB",
+    "inner_radiation": 5.0,
+    "inner_convection": 1.7,
+    "outer_radiation": 5.0,
+    "outer_convection": 20.0,
+    "layer": {
+      "0": {
+        "thickness": 0.7745274390243914,
+        "material": {
+          "name": "concrete",
+          "material_id": "2497c138-3a43-11e7-9e0f-2cd444b2e704"
+        }
+      },
+      "1": {
+        "thickness": 0.18,
+        "material": {
+          "name": "rock_wool_160",
+          "material_id": "5291e12e-3a43-11e7-9c8f-2cd444b2e704"
+        }
+      }
+    }
+  },
+  "OuterWall_[1981, 1990]_tabula_no_standard_1_AB": {
+    "building_age_group": [1981, 1990],
+    "construction_data": "tabula_no_standard_1_AB",
+    "inner_radiation": 5.0,
+    "inner_convection": 2.7,
+    "outer_radiation": 5.0,
+    "outer_convection": 20.0,
+    "layer": {
+      "0": {
+        "thickness": 0,
+        "material": {
+          "name": "Wood_board_DK",
+          "material_id": "9dc34e0a-cbcb-11e8-bdbb-08002700bc00"
+        }
+      },
+      "1": {
+        "thickness": 0.15,
+        "material": {
+          "name": "rock_wool_160",
+          "material_id": "5291e12e-3a43-11e7-9c8f-2cd444b2e704"
+        }
+      },
+      "2": {
+        "thickness": 0.05,
+        "material": {
+          "name": "XPS_30",
+          "material_id": "2603ea80-3a43-11e7-882b-2cd444b2e704"
+        }
+      }
+    }
+  },
+  "GroundFloor_[1981, 1990]_tabula_no_standard_1_AB": {
+    "building_age_group": [1981, 1990],
+    "construction_data": "tabula_no_standard_1_AB",
+    "inner_radiation": 5.0,
+    "inner_convection": 1.7000000000000002,
+    "layer": {
+      "0": {
+        "thickness": 1.749893292682927,
+        "material": {
+          "name": "concrete",
+          "material_id": "2497c138-3a43-11e7-9e0f-2cd444b2e704"
+        }
+      },
+      "1": {
+        "thickness": 0.12,
+        "material": {
+          "name": "rock_wool_160",
+          "material_id": "5291e12e-3a43-11e7-9c8f-2cd444b2e704"
+        }
+      }
+    }
+  },
+  "Window_[1981, 1990]_tabula_no_standard_1_AB": {
+    "building_age_group": [1981, 1990],
+    "construction_data": "tabula_no_standard_1_AB",
+    "inner_radiation": 5.0,
+    "inner_convection": 2.7,
+    "outer_radiation": 5.0,
+    "outer_convection": 20.0,
+    "g_value": 0.6,
+    "a_conv": 0.02,
+    "shading_g_total": 1.0,
+    "shading_max_irr": 100.0,
+    "layer": {
+      "0": {
+        "thickness": 0.04275789473684209,
+        "material": {
+          "name": "Glas1984_1994Holzfensterzweifach",
+          "material_id": "0abbb19a-83ff-11e6-bace-2cd444b2e704"
+        }
+      }
+    }
+  },
+  "Rooftop_[1991, 2000]_tabula_no_standard_1_AB": {
+    "building_age_group": [1991, 2000],
+    "construction_data": "tabula_no_standard_1_AB",
+    "inner_radiation": 5.0,
+    "inner_convection": 1.7,
+    "outer_radiation": 5.0,
+    "outer_convection": 20.0,
+    "layer": {
+      "0": {
+        "thickness": 0.8520274390243913,
+        "material": {
+          "name": "concrete",
+          "material_id": "2497c138-3a43-11e7-9e0f-2cd444b2e704"
+        }
+      },
+      "1": {
+        "thickness": 0.18,
+        "material": {
+          "name": "rock_wool_160",
+          "material_id": "5291e12e-3a43-11e7-9c8f-2cd444b2e704"
+        }
+      }
+    }
+  },
+  "OuterWall_[1991, 2000]_tabula_no_standard_1_AB": {
+    "building_age_group": [1991, 2000],
+    "construction_data": "tabula_no_standard_1_AB",
+    "inner_radiation": 5.0,
+    "inner_convection": 2.7,
+    "outer_radiation": 5.0,
+    "outer_convection": 20.0,
+    "layer": {
+      "0": {
+        "thickness": 0,
+        "material": {
+          "name": "Wood_board_DK",
+          "material_id": "9dc34e0a-cbcb-11e8-bdbb-08002700bc00"
+        }
+      },
+      "1": {
+        "thickness": 0.15,
+        "material": {
+          "name": "rock_wool_160",
+          "material_id": "5291e12e-3a43-11e7-9c8f-2cd444b2e704"
+        }
+      },
+      "2": {
+        "thickness": 0.05,
+        "material": {
+          "name": "XPS_30",
+          "material_id": "2603ea80-3a43-11e7-882b-2cd444b2e704"
+        }
+      }
+    }
+  },
+  "GroundFloor_[1991, 2000]_tabula_no_standard_1_AB": {
+    "building_age_group": [1991, 2000],
+    "construction_data": "tabula_no_standard_1_AB",
+    "inner_radiation": 5.0,
+    "inner_convection": 1.7000000000000002,
+    "layer": {
+      "0": {
+        "thickness": 1.749893292682927,
+        "material": {
+          "name": "concrete",
+          "material_id": "2497c138-3a43-11e7-9e0f-2cd444b2e704"
+        }
+      },
+      "1": {
+        "thickness": 0.12,
+        "material": {
+          "name": "rock_wool_160",
+          "material_id": "5291e12e-3a43-11e7-9c8f-2cd444b2e704"
+        }
+      }
+    }
+  },
+  "Window_[1991, 2000]_tabula_no_standard_1_AB": {
+    "building_age_group": [1991, 2000],
+    "construction_data": "tabula_no_standard_1_AB",
+    "inner_radiation": 5.0,
+    "inner_convection": 2.7,
+    "outer_radiation": 5.0,
+    "outer_convection": 20.0,
+    "g_value": 0.6,
+    "a_conv": 0.02,
+    "shading_g_total": 1.0,
+    "shading_max_irr": 100.0,
+    "layer": {
+      "0": {
+        "thickness": 0.0296,
+        "material": {
+          "name": "Glas0_1978Holzfensterzweifach",
+          "material_id": "0abbb194-83ff-11e6-a326-2cd444b2e704"
+        }
+      }
+    }
+  },
+  "Rooftop_[2001, 2010]_tabula_no_standard_1_AB": {
+    "building_age_group": [2001, 2010],
+    "construction_data": "tabula_no_standard_1_AB",
+    "inner_radiation": 5.0,
+    "inner_convection": 1.7,
+    "outer_radiation": 5.0,
+    "outer_convection": 20.0,
+    "layer": {
+      "0": {
+        "thickness": 0,
+        "material": {
+          "name": "steel",
+          "material_id": "6c6645f8-3a43-11e7-9c66-2cd444b2e704"
+        }
+      },
+      "1": {
+        "thickness": 0.35,
+        "material": {
+          "name": "rock_wool_SillanHartplatte_350",
+          "material_id": "53806248-3a43-11e7-ac11-2cd444b2e704"
+        }
+      }
+    }
+  },
+  "OuterWall_[2001, 2010]_tabula_no_standard_1_AB": {
+    "building_age_group": [2001, 2010],
+    "construction_data": "tabula_no_standard_1_AB",
+    "inner_radiation": 5.0,
+    "inner_convection": 2.7,
+    "outer_radiation": 5.0,
+    "outer_convection": 20.0,
+    "layer": {
+      "0": {
+        "thickness": 0,
+        "material": {
+          "name": "Wood_board_DK",
+          "material_id": "9dc34e0a-cbcb-11e8-bdbb-08002700bc00"
+        }
+      },
+      "1": {
+        "thickness": 0,
+        "material": {
+          "name": "Wood_board_DK",
+          "material_id": "9dc34e0a-cbcb-11e8-bdbb-08002700bc00"
+        }
+      },
+      "2": {
+        "thickness": 0.35,
+        "material": {
+          "name": "rock_wool_SillanHartplatte_350",
+          "material_id": "53806248-3a43-11e7-ac11-2cd444b2e704"
+        }
+      }
+    }
+  },
+  "OuterWall_[2001, 2010]_tabula_no_standard_2_AB": {
+    "building_age_group": [2001, 2010],
+    "construction_data": "tabula_no_standard_2_AB",
+    "inner_radiation": 5.0,
+    "inner_convection": 2.7,
+    "outer_radiation": 5.0,
+    "outer_convection": 20.0,
+    "layer": {
+      "0": {
+        "thickness": 0,
+        "material": {
+          "name": "steel",
+          "material_id": "6c6645f8-3a43-11e7-9c66-2cd444b2e704"
+        }
+      },
+      "1": {
+        "thickness": 0.38,
+        "material": {
+          "name": "cellulose_insulation",
+          "material_id": "2566d846-3a43-11e7-bf3c-2cd444b2e704"
+        }
+      },
+      "2": {
+        "thickness": 0.035,
+        "material": {
+          "name": "wood_fibreboard_1",
+          "material_id": "2a435e10-3a43-11e7-8eed-2cd444b2e704"
+        }
+      }
+    }
+  },
+  "GroundFloor_[2001, 2010]_tabula_no_standard_1_AB": {
+    "building_age_group": [2001, 2010],
+    "construction_data": "tabula_no_standard_1_AB",
+    "inner_radiation": 5.0,
+    "inner_convection": 1.7000000000000002,
+    "layer": {
+      "0": {
+        "thickness": 5.982178030303032,
+        "material": {
+          "name": "concrete",
+          "material_id": "2497c138-3a43-11e7-9e0f-2cd444b2e704"
+        }
+      },
+      "1": {
+        "thickness": 0.35,
+        "material": {
+          "name": "Insulation_060_DK",
+          "material_id": "451d6b10-cbcc-11e8-995a-08002700bc00"
+        }
+      }
+    }
+  },
+  "Window_[2001, 2010]_tabula_no_standard_1_AB": {
+    "building_age_group": [2001, 2010],
+    "construction_data": "tabula_no_standard_1_AB",
+    "inner_radiation": 5.0,
+    "inner_convection": 2.7,
+    "outer_radiation": 5.0,
+    "outer_convection": 20.0,
+    "g_value": 0.6,
+    "a_conv": 0.02,
+    "shading_g_total": 1.0,
+    "shading_max_irr": 100.0,
+    "layer": {
+      "0": {
+        "thickness": 0.0432,
+        "material": {
+          "name": "Glas1995_2015EnEV",
+          "material_id": "36eb3906-855e-11e6-a498-2cd444b2e704"
+        }
+      }
+    }
+  },
+  "Window_[2001, 2010]_tabula_no_standard_2_AB": {
+    "building_age_group": [2001, 2010],
+    "construction_data": "tabula_no_standard_2_AB",
+    "inner_radiation": 5.0,
+    "inner_convection": 2.7,
+    "outer_radiation": 5.0,
+    "outer_convection": 20.0,
+    "g_value": 0.6,
+    "a_conv": 0.02,
+    "shading_g_total": 1.0,
+    "shading_max_irr": 100.0,
+    "layer": {
+      "0": {
+        "thickness": 0.0,
+        "material": {
+          "name": "Wood_board_DK",
+          "material_id": "9dc34e0a-cbcb-11e8-bdbb-08002700bc00"
+        }
+      },
+      "1": {
+        "thickness": 0.0,
+        "material": {
+          "name": "Insulation_060_DK",
+          "material_id": "451d6b10-cbcc-11e8-995a-08002700bc00"
+        }
+      }
+    }
+  },
+  "Rooftop_[2011, 2100]_tabula_no_standard_1_AB": {
+    "building_age_group": [2011, 2100],
+    "construction_data": "tabula_no_standard_1_AB",
+    "inner_radiation": 5.0,
+    "inner_convection": 1.7,
+    "outer_radiation": 5.0,
+    "outer_convection": 20.0,
+    "layer": {
+      "0": {
+        "thickness": 4.629702380952381,
+        "material": {
+          "name": "concrete",
+          "material_id": "2497c138-3a43-11e7-9e0f-2cd444b2e704"
+        }
+      },
+      "1": {
+        "thickness": 0.22,
+        "material": {
+          "name": "rock_wool_200",
+          "material_id": "52ca4da4-3a43-11e7-aa57-2cd444b2e704"
+        }
+      }
+    }
+  },
+  "OuterWall_[2011, 2100]_tabula_no_standard_1_AB": {
+    "building_age_group": [2011, 2100],
+    "construction_data": "tabula_no_standard_1_AB",
+    "inner_radiation": 5.0,
+    "inner_convection": 2.7,
+    "outer_radiation": 5.0,
+    "outer_convection": 20.0,
+    "layer": {
+      "0": {
+        "thickness": 0,
+        "material": {
+          "name": "Wood_board_DK",
+          "material_id": "9dc34e0a-cbcb-11e8-bdbb-08002700bc00"
+        }
+      },
+      "1": {
+        "thickness": 0.2,
+        "material": {
+          "name": "rock_wool_200",
+          "material_id": null
+        }
+      },
+      "2": {
+        "thickness": 0.1,
+        "material": {
+          "name": "XPS_55",
+          "material_id": null
+        }
+      }
+    }
+  },
+  "GroundFloor_[2011, 2100]_tabula_no_standard_1_AB": {
+    "building_age_group": [2011, 2100],
+    "construction_data": "tabula_no_standard_1_AB",
+    "inner_radiation": 5.0,
+    "inner_convection": 1.7000000000000002,
+    "layer": {
+      "0": {
+        "thickness": 0.35,
+        "material": {
+          "name": "reinforced_concrete_2Percent",
+          "material_id": "c21ad9d5-8859-11ee-875f-e8b1fc95108b"
+        }
+      }
+    }
+  },
+  "Window_[2011, 2100]_tabula_no_standard_1_AB": {
+    "building_age_group": [2011, 2100],
+    "construction_data": "tabula_no_standard_1_AB",
+    "inner_radiation": 5.0,
+    "inner_convection": 2.7,
+    "outer_radiation": 5.0,
+    "outer_convection": 20.0,
+    "g_value": 0.6,
+    "a_conv": 0.02,
+    "shading_g_total": 1.0,
+    "shading_max_irr": 100.0,
+    "layer": {
+      "0": {
+        "thickness": 0.0351,
+        "material": {
+          "name": "Glas1995_2015Holzfensterzweifach",
+          "material_id": "0abbb19d-83ff-11e6-b8bb-2cd444b2e704"
+        }
+      }
+    }
+  },
+  "InnerWall_[0, 1955]_tabula_no_standard": {
+    "building_age_group": [0, 1955],
+    "construction_data": "tabula_no_standard",
+    "inner_radiation": 5.0,
+    "inner_convection": 2.7,
+    "layer": {
+      "0": {
+        "thickness": 0.015,
+        "material": {
+          "name": "gypsum",
+          "material_id": "26ea0874-3a43-11e7-9488-2cd444b2e704"
+        }
+      },
+      "1": {
+        "thickness": 0.15,
+        "material": {
+          "name": "solid_brick_k",
+          "material_id": "5e1eefa4-3a43-11e7-a5cf-2cd444b2e704"
+        }
+      },
+      "2": {
+        "thickness": 0.015,
+        "material": {
+          "name": "gypsum",
+          "material_id": "26ea0874-3a43-11e7-9488-2cd444b2e704"
+        }
+      }
+    }
+  },
+  "InnerWall_[1956, 1970]_tabula_no_standard": {
+    "building_age_group": [1956, 1970],
+    "construction_data": "tabula_no_standard",
+    "inner_radiation": 5.0,
+    "inner_convection": 2.7,
+    "layer": {
+      "0": {
+        "thickness": 0.015,
+        "material": {
+          "name": "gypsum",
+          "material_id": "26ea0874-3a43-11e7-9488-2cd444b2e704"
+        }
+      },
+      "1": {
+        "thickness": 0.15,
+        "material": {
+          "name": "solid_brick_k",
+          "material_id": "5e1eefa4-3a43-11e7-a5cf-2cd444b2e704"
+        }
+      },
+      "2": {
+        "thickness": 0.015,
+        "material": {
+          "name": "gypsum",
+          "material_id": "26ea0874-3a43-11e7-9488-2cd444b2e704"
+        }
+      }
+    }
+  },
+  "InnerWall_[1971, 1980]_tabula_no_standard": {
+    "building_age_group": [1971, 1980],
+    "construction_data": "tabula_no_standard",
+    "inner_radiation": 5.0,
+    "inner_convection": 2.7,
+    "layer": {
+      "0": {
+        "thickness": 0.015,
+        "material": {
+          "name": "gypsum",
+          "material_id": "26ea0874-3a43-11e7-9488-2cd444b2e704"
+        }
+      },
+      "1": {
+        "thickness": 0.15,
+        "material": {
+          "name": "hollow_CMU_Vermiculit_1200",
+          "material_id": "5751bba2-3a43-11e7-89db-2cd444b2e704"
+        }
+      },
+      "2": {
+        "thickness": 0.015,
+        "material": {
+          "name": "gypsum",
+          "material_id": "26ea0874-3a43-11e7-9488-2cd444b2e704"
+        }
+      }
+    }
+  },
+  "InnerWall_[1981, 1990]_tabula_no_standard": {
+    "building_age_group": [1981, 1990],
+    "construction_data": "tabula_no_standard",
+    "inner_radiation": 5.0,
+    "inner_convection": 2.7,
+    "layer": {
+      "0": {
+        "thickness": 0.01,
+        "material": {
+          "name": "lime_plaster",
+          "material_id": "2e2c8180-3a43-11e7-a6be-2cd444b2e704"
+        }
+      },
+      "1": {
+        "thickness": 0.1,
+        "material": {
+          "name": "concrete_wz05",
+          "material_id": "249f131a-3a43-11e7-b4e6-2cd444b2e704"
+        }
+      },
+      "2": {
+        "thickness": 0.01,
+        "material": {
+          "name": "lime_plaster",
+          "material_id": "2e2c8180-3a43-11e7-a6be-2cd444b2e704"
+        }
+      }
+    }
+  },
+  "InnerWall_[1991, 2000]_tabula_no_standard": {
+    "building_age_group": [1991, 2000],
+    "construction_data": "tabula_no_standard",
+    "inner_radiation": 5.0,
+    "inner_convection": 2.7,
+    "layer": {
+      "0": {
+        "thickness": 0.01,
+        "material": {
+          "name": "lime_plaster",
+          "material_id": "2e2c8180-3a43-11e7-a6be-2cd444b2e704"
+        }
+      },
+      "1": {
+        "thickness": 0.15,
+        "material": {
+          "name": "vertical_core_brick_700",
+          "material_id": "291e6c06-3a43-11e7-ac4a-2cd444b2e704"
+        }
+      },
+      "2": {
+        "thickness": 0.01,
+        "material": {
+          "name": "lime_plaster",
+          "material_id": "2e2c8180-3a43-11e7-a6be-2cd444b2e704"
+        }
+      }
+    }
+  },
+  "InnerWall_[2001, 2010]_tabula_no_standard": {
+    "building_age_group": [2001, 2010],
+    "construction_data": "tabula_no_standard",
+    "inner_radiation": 5.0,
+    "inner_convection": 2.7,
+    "layer": {
+      "0": {
+        "thickness": 0.01,
+        "material": {
+          "name": "lime_plaster",
+          "material_id": "2e2c8180-3a43-11e7-a6be-2cd444b2e704"
+        }
+      },
+      "1": {
+        "thickness": 0.15,
+        "material": {
+          "name": "vertical_core_brick_700",
+          "material_id": "291e6c06-3a43-11e7-ac4a-2cd444b2e704"
+        }
+      },
+      "2": {
+        "thickness": 0.01,
+        "material": {
+          "name": "lime_plaster",
+          "material_id": "2e2c8180-3a43-11e7-a6be-2cd444b2e704"
+        }
+      }
+    }
+  },
+  "InnerWall_[2011, 2100]_tabula_no_standard": {
+    "building_age_group": [2011, 2100],
+    "construction_data": "tabula_no_standard",
+    "inner_radiation": 5.0,
+    "inner_convection": 2.7,
+    "layer": {
+      "0": {
+        "thickness": 0.01,
+        "material": {
+          "name": "lime_plaster",
+          "material_id": "2e2c8180-3a43-11e7-a6be-2cd444b2e704"
+        }
+      },
+      "1": {
+        "thickness": 0.15,
+        "material": {
+          "name": "vertical_core_brick_700",
+          "material_id": "291e6c06-3a43-11e7-ac4a-2cd444b2e704"
+        }
+      },
+      "2": {
+        "thickness": 0.01,
+        "material": {
+          "name": "lime_plaster",
+          "material_id": "2e2c8180-3a43-11e7-a6be-2cd444b2e704"
+        }
+      }
+    }
+  },
+  "Ceiling_[0, 1955]_tabula_no_standard": {
+    "building_age_group": [0, 1955],
+    "construction_data": "tabula_no_standard",
+    "inner_radiation": 5.0,
+    "inner_convection": 1.7000000000000002,
+    "layer": {
+      "0": {
+        "thickness": 0.18,
+        "material": {
+          "name": "concrete_wz05",
+          "material_id": "249f131a-3a43-11e7-b4e6-2cd444b2e704"
+        }
+      },
+      "1": {
+        "thickness": 0.05,
+        "material": {
+          "name": "oak_radial",
+          "material_id": "25c7fc26-3a43-11e7-a87a-2cd444b2e704"
+        }
+      }
+    }
+  },
+  "Ceiling_[1956, 1970]_tabula_no_standard": {
+    "building_age_group": [1956, 1970],
+    "construction_data": "tabula_no_standard",
+    "inner_radiation": 5.0,
+    "inner_convection": 1.7000000000000002,
+    "layer": {
+      "0": {
+        "thickness": 0.18,
+        "material": {
+          "name": "concrete_wz05",
+          "material_id": "249f131a-3a43-11e7-b4e6-2cd444b2e704"
+        }
+      },
+      "1": {
+        "thickness": 0.05,
+        "material": {
+          "name": "oak_radial",
+          "material_id": "25c7fc26-3a43-11e7-a87a-2cd444b2e704"
+        }
+      }
+    }
+  },
+  "Ceiling_[1971, 1980]_tabula_no_standard": {
+    "building_age_group": [1971, 1980],
+    "construction_data": "tabula_no_standard",
+    "inner_radiation": 5.0,
+    "inner_convection": 1.7000000000000002,
+    "layer": {
+      "0": {
+        "thickness": 0.18,
+        "material": {
+          "name": "concrete_wz05",
+          "material_id": "249f131a-3a43-11e7-b4e6-2cd444b2e704"
+        }
+      },
+      "1": {
+        "thickness": 0.03,
+        "material": {
+          "name": "oak_radial",
+          "material_id": "25c7fc26-3a43-11e7-a87a-2cd444b2e704"
+        }
+      }
+    }
+  },
+  "Ceiling_[1981, 1990]_tabula_no_standard": {
+    "building_age_group": [1981, 1990],
+    "construction_data": "tabula_no_standard",
+    "inner_radiation": 5.0,
+    "inner_convection": 1.7000000000000002,
+    "layer": {
+      "0": {
+        "thickness": 0.15,
+        "material": {
+          "name": "concrete_CEM_II_BS325R_wz05",
+          "material_id": "253f8030-3a43-11e7-8735-2cd444b2e704"
+        }
+      },
+      "1": {
+        "thickness": 0.04,
+        "material": {
+          "name": "cement_floating_screed_2_bottom",
+          "material_id": "6755e6e6-3a43-11e7-adad-2cd444b2e704"
+        }
+      }
+    }
+  },
+  "Ceiling_[1991, 2000]_tabula_no_standard": {
+    "building_age_group": [1991, 2000],
+    "construction_data": "tabula_no_standard",
+    "inner_radiation": 5.0,
+    "inner_convection": 1.7000000000000002,
+    "layer": {
+      "0": {
+        "thickness": 0.15,
+        "material": {
+          "name": "concrete_CEM_II_BS325R_wz05",
+          "material_id": "253f8030-3a43-11e7-8735-2cd444b2e704"
+        }
+      },
+      "1": {
+        "thickness": 0.03,
+        "material": {
+          "name": "EPS_040_15",
+          "material_id": "25d281da-3a43-11e7-8191-2cd444b2e704"
+        }
+      },
+      "2": {
+        "thickness": 0.04,
+        "material": {
+          "name": "cement_floating_screed_2_bottom",
+          "material_id": "6755e6e6-3a43-11e7-adad-2cd444b2e704"
+        }
+      }
+    }
+  },
+  "Ceiling_[2001, 2010]_tabula_no_standard": {
+    "building_age_group": [2001, 2010],
+    "construction_data": "tabula_no_standard",
+    "inner_radiation": 5.0,
+    "inner_convection": 1.7000000000000002,
+    "layer": {
+      "0": {
+        "thickness": 0.15,
+        "material": {
+          "name": "concrete_CEM_II_BS325R_wz05",
+          "material_id": "253f8030-3a43-11e7-8735-2cd444b2e704"
+        }
+      },
+      "1": {
+        "thickness": 0.02,
+        "material": {
+          "name": "EPS_040_15",
+          "material_id": "25d281da-3a43-11e7-8191-2cd444b2e704"
+        }
+      },
+      "2": {
+        "thickness": 0.04,
+        "material": {
+          "name": "cement_floating_screed_2_bottom",
+          "material_id": "6755e6e6-3a43-11e7-adad-2cd444b2e704"
+        }
+      }
+    }
+  },
+  "Ceiling_[2011, 2100]_tabula_no_standard": {
+    "building_age_group": [2011, 2100],
+    "construction_data": "tabula_no_standard",
+    "inner_radiation": 5.0,
+    "inner_convection": 1.7000000000000002,
+    "layer": {
+      "0": {
+        "thickness": 0.16,
+        "material": {
+          "name": "concrete_CEM_II_BS325R_wz05",
+          "material_id": "253f8030-3a43-11e7-8735-2cd444b2e704"
+        }
+      },
+      "1": {
+        "thickness": 0.06,
+        "material": {
+          "name": "EPS_040_15",
+          "material_id": "25d281da-3a43-11e7-8191-2cd444b2e704"
+        }
+      },
+      "2": {
+        "thickness": 0.04,
+        "material": {
+          "name": "cement_floating_screed_2_bottom",
+          "material_id": "6755e6e6-3a43-11e7-adad-2cd444b2e704"
+        }
+      }
+    }
+  },
+  "Floor_[0, 1955]_tabula_no_standard": {
+    "building_age_group": [0, 1955],
+    "construction_data": "tabula_no_standard",
+    "inner_radiation": 5.0,
+    "inner_convection": 1.7000000000000002,
+    "layer": {
+      "0": {
+        "thickness": 0.05,
+        "material": {
+          "name": "hardwood",
+          "material_id": "28d22c7e-3a43-11e7-9085-2cd444b2e704"
+        }
+      },
+      "1": {
+        "thickness": 0.18,
+        "material": {
+          "name": "concrete_wz05",
+          "material_id": "249f131a-3a43-11e7-b4e6-2cd444b2e704"
+        }
+      }
+    }
+  },
+  "Floor_[1956, 1970]_tabula_no_standard": {
+    "building_age_group": [1956, 1970],
+    "construction_data": "tabula_no_standard",
+    "inner_radiation": 5.0,
+    "inner_convection": 1.7000000000000002,
+    "layer": {
+      "0": {
+        "thickness": 0.05,
+        "material": {
+          "name": "hardwood",
+          "material_id": "28d22c7e-3a43-11e7-9085-2cd444b2e704"
+        }
+      },
+      "1": {
+        "thickness": 0.18,
+        "material": {
+          "name": "concrete_wz05",
+          "material_id": "249f131a-3a43-11e7-b4e6-2cd444b2e704"
+        }
+      }
+    }
+  },
+  "Floor_[1971, 1980]_tabula_no_standard": {
+    "building_age_group": [1971, 1980],
+    "construction_data": "tabula_no_standard",
+    "inner_radiation": 5.0,
+    "inner_convection": 1.7000000000000002,
+    "layer": {
+      "0": {
+        "thickness": 0.03,
+        "material": {
+          "name": "oak_radial",
+          "material_id": "25c7fc26-3a43-11e7-a87a-2cd444b2e704"
+        }
+      },
+      "1": {
+        "thickness": 0.18,
+        "material": {
+          "name": "concrete_wz05",
+          "material_id": "249f131a-3a43-11e7-b4e6-2cd444b2e704"
+        }
+      }
+    }
+  },
+  "Floor_[1981, 1990]_tabula_no_standard": {
+    "building_age_group": [1981, 1990],
+    "construction_data": "tabula_no_standard",
+    "inner_radiation": 5.0,
+    "inner_convection": 1.7000000000000002,
+    "layer": {
+      "0": {
+        "thickness": 0.3,
+        "material": {
+          "name": "concrete_CEM_II_BS325R_wz05",
+          "material_id": "253f8030-3a43-11e7-8735-2cd444b2e704"
+        }
+      },
+      "1": {
+        "thickness": 0.05,
+        "material": {
+          "name": "foam_glass_board_130",
+          "material_id": "48037df6-3a43-11e7-bd90-2cd444b2e704"
+        }
+      }
+    }
+  },
+  "Floor_[1991, 2000]_tabula_no_standard": {
+    "building_age_group": [1991, 2000],
+    "construction_data": "tabula_no_standard",
+    "inner_radiation": 5.0,
+    "inner_convection": 1.7000000000000002,
+    "layer": {
+      "0": {
+        "thickness": 0.04,
+        "material": {
+          "name": "cement_floating_screed_2_bottom",
+          "material_id": "6755e6e6-3a43-11e7-adad-2cd444b2e704"
+        }
+      },
+      "1": {
+        "thickness": 0.03,
+        "material": {
+          "name": "EPS_040_15",
+          "material_id": "25d281da-3a43-11e7-8191-2cd444b2e704"
+        }
+      },
+      "2": {
+        "thickness": 0.15,
+        "material": {
+          "name": "concrete_CEM_II_BS325R_wz05",
+          "material_id": "253f8030-3a43-11e7-8735-2cd444b2e704"
+        }
+      }
+    }
+  },
+  "Floor_[2001, 2010]_tabula_no_standard": {
+    "building_age_group": [2001, 2010],
+    "construction_data": "tabula_no_standard",
+    "inner_radiation": 5.0,
+    "inner_convection": 1.7000000000000002,
+    "layer": {
+      "0": {
+        "thickness": 0.04,
+        "material": {
+          "name": "cement_floating_screed_2_bottom",
+          "material_id": "6755e6e6-3a43-11e7-adad-2cd444b2e704"
+        }
+      },
+      "1": {
+        "thickness": 0.02,
+        "material": {
+          "name": "EPS_040_15",
+          "material_id": "25d281da-3a43-11e7-8191-2cd444b2e704"
+        }
+      },
+      "2": {
+        "thickness": 0.15,
+        "material": {
+          "name": "concrete_CEM_II_BS325R_wz05",
+          "material_id": "253f8030-3a43-11e7-8735-2cd444b2e704"
+        }
+      }
+    }
+  },
+  "Floor_[2011, 2100]_tabula_no_standard": {
+    "building_age_group": [2011, 2100],
+    "construction_data": "tabula_no_standard",
+    "inner_radiation": 5.0,
+    "inner_convection": 1.7000000000000002,
+    "layer": {
+      "0": {
+        "thickness": 0.04,
+        "material": {
+          "name": "cement_floating_screed_2_bottom",
+          "material_id": "6755e6e6-3a43-11e7-adad-2cd444b2e704"
+        }
+      },
+      "1": {
+        "thickness": 0.06,
+        "material": {
+          "name": "EPS_040_15",
+          "material_id": "25d281da-3a43-11e7-8191-2cd444b2e704"
+        }
+      },
+      "2": {
+        "thickness": 0.16,
+        "material": {
+          "name": "concrete_CEM_II_BS325R_wz05",
+          "material_id": "253f8030-3a43-11e7-8735-2cd444b2e704"
+        }
+      }
+    }
+  }
+}

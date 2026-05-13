@@ -1,0 +1,25 @@
+experiment_id: ${now:%Y-%m-%d_%H-%M-%S}
+
+hydra:
+  run:
+    dir: ../logs/${hydra.job.name}/${experiment_id}/logs
+  sweep:
+    dir: ../logs/${hydra.job.name}/${experiment_id}/logs
+    subdir: ${hydra.job.num}_${hydra.job.override_dirname}
+
+
+directories:
+  process_source_dir: "../data"
+  process_target_dir: "../results"
+
+defaults:
+  -  _self_
+  - degree_day_calculation: default
+  - rom_calculation: default
+  - district_building_analysis: default
+  - district_building_params_initialization: default
+  - mos_file_conversion: default
+  - single_building_internal_gains_analysis: default_input
+  - single_building_waste_heat_analysis: default_input
+  - override hydra/job_logging: custom
+

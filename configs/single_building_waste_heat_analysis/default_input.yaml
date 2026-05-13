@@ -1,0 +1,49 @@
+# Configuration for EnergyPlus model, production equipment, and waste heat potential analysis for the single building waste heat analysis for the use case.
+
+eplus_model_files:
+  # Path to the EnergyPlus input data file (IDF)
+  # Accepts relative or absolute paths
+  idf_path: # Please insert here the path to the idf model in "../data/single_building/idffiles/..."
+
+  # Path to the weather data file (EPW) for EnergyPlus simulations
+  # Accepts relative or absolute paths
+  epw_path: # Please insert here the path to the epw file in "../data/weather/..."
+
+  # Path to the EnergyPlus data dictionary file (IDD)
+  # Defines available objects and attributes in the EnergyPlus simulation
+  # Accepts relative or absolute paths
+  idd_path: # Please insert here the path to the idd file in "../data/single_building/iddfiles/..."
+
+  # Path to the CSV file containing zone setpoint schedule assignments
+  # Links different zones to their respective temperature setpoint schedules
+  # Accepts relative or absolute paths
+  assignment_csv: # Please insert gere the path to the csv file in "../data/single_building/setpoint_schedules/..."
+
+target_zone:
+  # Name of the zone where the indoor air temperature is to be reported for reference
+  # Can be the zone where the production equipment is located or any other zone of interest
+  zone: # Please insert here the name of the Zone as defined in the EnergyPlus model
+
+waste_heat_potential:
+  # Path to the CSV file containing waste heat potential data
+  # This file includes a timeseries on available waste heat from sources such as cooling water and exhaust gases
+  # Accepts relative or absolute paths
+  waste_heat_heating_csv: # Please insert gere the path to the csv file in "../data/waste_heat_heating/..."
+  waste_heat_cooling_csv: # Please insert gere the path to the csv file in "../data/waste_heat_cooling/..."
+
+thermal_energy_storage:
+  # Optional parameters for existing thermal energy storage (TES) in LP optimization scenarios
+  # If not specified, the LP will auto-size the storage capacity
+  heating:
+    storage_capacity_kWh: null    # Maximum storage capacity in kWh (omit or set to null for auto-sizing)
+    charge_power_max: null           # Maximum charging power in kW (omit or set to null for unbounded)
+    discharge_power_max: null        # Maximum discharging power in kW (omit or set to null for unbounded)
+    storage_loss_frac_per_h: 0.0006    # Storage loss fraction per hour (default: 0.0006 = 0.06%/h)
+    delta_T_K: 20.0                    # Temperature difference in K (default: 20.0 K)
+#  cooling:
+#    storage_capacity_kWh: null       # Maximum storage capacity in kWh (omit or set to null for auto-sizing)
+#    charge_power_max: null           # Maximum charging power in kW (omit or set to null for unbounded)
+#    discharge_power_max: null        # Maximum discharging power in kW (omit or set to null for unbounded)
+#    storage_loss_frac_per_h: 0.02    # Storage loss fraction per hour (default: 0.02 = 2%/h)
+#    alpha_th_to_cool: 0.7            # Conversion factor thermal to cooling (e.g., COP of absorption chiller)
+

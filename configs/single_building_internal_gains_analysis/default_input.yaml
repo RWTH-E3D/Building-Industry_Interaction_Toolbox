@@ -1,0 +1,32 @@
+# Configuration for EnergyPlus model and production equipment for the single building internal gains analysis of the use sase.
+
+eplus_model_files:
+  # Path to the EnergyPlus input data file (IDF)
+  # Accepts relative or absolute paths
+  idf_path: # Please insert here the path to the idf model in "../data/single_building/idffiles/..."
+
+  # Path to the weather data file (EPW) for EnergyPlus simulations
+  # Accepts relative or absolute paths
+  epw_path: # Please insert here the path to the epw file in "../data/weather/..."
+
+  # Path to the EnergyPlus data dictionary file (IDD)
+  # Defines available objects and attributes in the EnergyPlus simulation
+  # Accepts relative or absolute paths
+  idd_path: # Please insert here the path to the idd file in "../data/single_building/iddfiles/..."
+
+  # Path to the CSV file containing zone setpoint schedule assignments
+  # Links different zones to their respective temperature setpoint schedules
+  # Accepts relative or absolute paths
+  assignment_csv: # Please insert gere the path to the csv file in "../data/single_building/setpoint_schedules/..."
+
+production_equipment:
+  # List of production equipment present in the building
+  # Each item in the list contains the type and description of the equipment how it is indicated in the EnergyPlus idf file
+
+  - type: "Electric Equipment"  # Type of production equipment (e.g., Electric Equipment, Gas Equipment, etc.)
+    description: "EXTRUSION_1" # Description of the equipment as defined in the EnergyPlus model
+    zone: "TZ Production" # Name of the zone where the equipment is located
+
+  - type: "Electric Equipment"  # Type of production equipment (e.g., Electric Equipment, Gas Equipment, etc.)
+    description: "EXTRUSION_2" # Description of the equipment
+    zone: "TZ Production" # Name of the zone where the equipment is located

@@ -1,0 +1,86 @@
+# Configuration for degree day calculation
+
+paths:
+  # Directory containing the source directories
+  # Accepts relative or absolute paths
+  source_dir: "../data"
+  # Directory where processed files will be saved
+  # Accepts relative or absolute paths
+  target_dir: "../results/district_results/rom_calculation"
+
+subpaths:
+  # Directory containing the weather data file
+  # Accepts relative or absolute paths
+  weather: "weather/weather_file.csv"
+  # Directory containing the archetype component definition file
+  # Accepts relative or absolute paths
+  archetype_component_definitions: "district_building/archetypes/archetype_component_definitions_TABULA_DE.json"
+  # Directory containing the archetype component fractions referring to net leased area
+  # Accepts relative or absolute paths
+  archetype_component_fractions: "district_building/archetypes/archetype_component_fractions_TABULA_DE.json"
+  # Directory containing the material template data file
+  # Accepts relative or absolute paths
+  materials: "district_building/materials/material_templates.json"
+  # Directory containing the usage zone condition data file
+  # Accepts relative or absolute paths
+  usage_zone_conditions: "district_building/usage_conditions/usage_conditions.json"
+  # Directory containing the usage zone area fractions data file
+  # Accepts relative or absolute paths
+  usage_zone_fractions: "district_building/usage_conditions/usage_fractions.json"
+
+  # Directory containing the building stock file
+  # Accepts relative or absolute paths
+  building_stock: "district_building/building_stock/tabula_building_stock.csv"
+  # Directory containing the building parameters
+  # Accepts relative or absolute paths
+  building_params: "district_building/building_params/building_params.csv"
+
+
+columns:
+  outdoor_temperature: "Dry_bulb_temperature_in_Celsius_at_indicated_time"
+  direct_normal_radiation: "Direct_normal_radiation_in_Wh/m2"
+  diffuse_horizontal_radiation: "Diffuse_horizontal_radiation_in_Wh/m2"
+
+calculation:
+  # Enable/disable the simplified thermal capacity calculation method
+  # If enabled (True), uses a simplified approach based on building weight class (see 'building_class')
+  # If disabled (False), uses the detailed calculation based on material layers (ISO 13786)
+  use_simplified_capacity: False
+
+  # Building weight class for simplified thermal capacity calculation (only used if use_simplified_capacity is True)
+  # Typically represents light (1), medium (2), or heavy (3) construction based on standards like EN ISO 52016-1
+  # Example: 2 represents a medium-weight building
+  building_class: 2
+
+  # Initial temperature of the thermal mass elements (T_m) in the 5R1C model (°C)
+  # This sets the starting temperature for the simulation's thermal inertia
+  # Example: 20 means the building's thermal masses are initialized at 20 °C at the first timestep
+  initial_mass_temperature: 20
+
+  # Parametrization of the fallback degree day based calculation in cases where rom calculation is not possible
+  degree_day_calculation:
+    # Enable/disable the peak load optimization feature
+    # If enabled, room temperature setpoint will be adjusted to match target peak load
+    # If disabled, standard degree day calculation will be used
+    use_peak_optimization: True
+    # Maximum allowed deviation from target peak load (as fraction)
+    # Example: 0.10 means the calculated peak can deviate by ±10% from the target
+    peak_tolerance: 0.10
+    # Maximum number of iterations for the optimization process
+    # Prevents infinite loops if convergence cannot be achieved
+    max_iterations: 100
+    # Temperature adjustment step size in degrees Celsius
+    # Smaller values provide more precise results but may require more iterations
+    temperature_step: 1.0
+
+variation:
+  # Enable/disable load variation
+  use_load_variation: True
+  # Maximum time shift in hours (±)
+  max_shift_hours: 3
+
+aggregation:
+  # Enable/disable load aggregation
+  use_load_aggregation: True
+  # Aggregation method: "simple", "by_category", "by_archetype"
+  method: "by_archetype"

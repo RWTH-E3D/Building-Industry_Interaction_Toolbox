@@ -1,0 +1,370 @@
+{
+    "tabula_es_SFH": [
+        {
+            "year_start": 0,
+            "year_end": 1900,
+            "fractions": {
+                "Door1": 0.0,
+                "GroundFloor1": 0.9090909090909091,
+                "GroundFloor2": 0.0,
+                "OuterWall1": 1.1963636363636363,
+                "OuterWall2": 0.0,
+                "Rooftop1": 0.9090909090909091,
+                "Rooftop2": 0.0,
+                "Window1": 0.08,
+                "Window2": 0.0
+            }
+        },
+        {
+            "year_start": 1901,
+            "year_end": 1936,
+            "fractions": {
+                "Door1": 0.0,
+                "GroundFloor1": 0.4282178217821782,
+                "GroundFloor2": 0.0,
+                "OuterWall1": 0.3193069306930693,
+                "OuterWall2": 0.9579207920792079,
+                "Rooftop1": 0.3183168316831683,
+                "Rooftop2": 0.10693069306930694,
+                "Window1": 0.14108910891089108,
+                "Window2": 0.0
+            }
+        },
+        {
+            "year_start": 1937,
+            "year_end": 1959,
+            "fractions": {
+                "Door1": 0.0,
+                "GroundFloor1": 0.18692307692307694,
+                "GroundFloor2": 0.0,
+                "OuterWall1": 0.5947435897435898,
+                "OuterWall2": 0.0,
+                "Rooftop1": 0.11948717948717949,
+                "Rooftop2": 0.09384615384615384,
+                "Window1": 0.05576923076923077,
+                "Window2": 0.0
+            }
+        },
+        {
+            "year_start": 1960,
+            "year_end": 1979,
+            "fractions": {
+                "Door1": 0.0,
+                "GroundFloor1": 0.5263157894736842,
+                "GroundFloor2": 0.0,
+                "OuterWall1": 1.8245614035087718,
+                "OuterWall2": 0.0,
+                "Rooftop1": 0.3730994152046783,
+                "Rooftop2": 0.0,
+                "Window1": 0.07368421052631578,
+                "Window2": 0.0
+            }
+        },
+        {
+            "year_start": 1980,
+            "year_end": 2006,
+            "fractions": {
+                "Door1": 0.0,
+                "GroundFloor1": 0.6576687116564417,
+                "GroundFloor2": 0.0,
+                "OuterWall1": 1.4361963190184048,
+                "OuterWall2": 0.0,
+                "Rooftop1": 0.8098159509202454,
+                "Rooftop2": 0.0,
+                "Window1": 0.403680981595092,
+                "Window2": 0.0
+            }
+        },
+        {
+            "year_start": 2007,
+            "year_end": 2100,
+            "fractions": {
+                "Door1": 0.0,
+                "GroundFloor1": 0.5689075630252101,
+                "GroundFloor2": 0.0,
+                "OuterWall1": 1.4823529411764707,
+                "OuterWall2": 0.0,
+                "Rooftop1": 0.5689075630252101,
+                "Rooftop2": 0.0,
+                "Window1": 0.1672268907563025,
+                "Window2": 0.0
+            }
+        }
+    ],
+    "tabula_es_TH": [
+        {
+            "year_start": 0,
+            "year_end": 1900,
+            "fractions": {
+                "Door1": 0.0,
+                "GroundFloor1": 0.4025157232704403,
+                "GroundFloor2": 0.0,
+                "OuterWall1": 0.479874213836478,
+                "OuterWall2": 0.0,
+                "Rooftop1": 0.22641509433962265,
+                "Rooftop2": 0.11257861635220125,
+                "Window1": 0.0729559748427673,
+                "Window2": 0.0
+            }
+        },
+        {
+            "year_start": 1901,
+            "year_end": 1936,
+            "fractions": {
+                "Door1": 0.0,
+                "GroundFloor1": 0.4846153846153846,
+                "GroundFloor2": 0.0,
+                "OuterWall1": 1.426153846153846,
+                "OuterWall2": 0.0,
+                "Rooftop1": 0.6376923076923078,
+                "Rooftop2": 0.0,
+                "Window1": 0.2323076923076923,
+                "Window2": 0.0
+            }
+        },
+        {
+            "year_start": 1937,
+            "year_end": 1950,
+            "fractions": {
+                "Door1": 0.0,
+                "GroundFloor1": 0.8898305084745762,
+                "GroundFloor2": 0.0,
+                "OuterWall1": 1.5254237288135593,
+                "OuterWall2": 0.0,
+                "Rooftop1": 0.8898305084745762,
+                "Rooftop2": 0.0,
+                "Window1": 0.2847457627118644,
+                "Window2": 0.0
+            }
+        },
+        {
+            "year_start": 1960,
+            "year_end": 1979,
+            "fractions": {
+                "Door1": 0.0,
+                "GroundFloor1": 0.46215139442231074,
+                "GroundFloor2": 0.0,
+                "OuterWall1": 0.7410358565737052,
+                "OuterWall2": 0.0,
+                "Rooftop1": 0.46215139442231074,
+                "Rooftop2": 0.0,
+                "Window1": 0.23904382470119523,
+                "Window2": 0.0
+            }
+        },
+        {
+            "year_start": 1980,
+            "year_end": 2006,
+            "fractions": {
+                "Door1": 0.0,
+                "GroundFloor1": 0.5061728395061729,
+                "GroundFloor2": 0.0,
+                "OuterWall1": 0.6049382716049383,
+                "OuterWall2": 0.0,
+                "Rooftop1": 0.5061728395061729,
+                "Rooftop2": 0.0,
+                "Window1": 0.14814814814814814,
+                "Window2": 0.0
+            }
+        },
+        {
+            "year_start": 2007,
+            "year_end": 2100,
+            "fractions": {
+                "Door1": 0.0,
+                "GroundFloor1": 0.38951048951048955,
+                "GroundFloor2": 0.0,
+                "OuterWall1": 0.4811188811188811,
+                "OuterWall2": 0.0,
+                "Rooftop1": 0.43496503496503497,
+                "Rooftop2": 0.0,
+                "Window1": 0.220979020979021,
+                "Window2": 0.0
+            }
+        }
+    ],
+    "tabula_es_MFH": [
+        {
+            "year_start": 0,
+            "year_end": 1900,
+            "fractions": {
+                "Door1": 0.0,
+                "GroundFloor1": 0.19964028776978418,
+                "GroundFloor2": 0.0,
+                "OuterWall1": 0.07266187050359713,
+                "OuterWall2": 0.1712230215827338,
+                "Rooftop1": 0.0975609756097561,
+                "Rooftop2": 0.08579136690647482,
+                "Window1": 0.22428057553956834,
+                "Window2": 0.0
+            }
+        },
+        {
+            "year_start": 1901,
+            "year_end": 1936,
+            "fractions": {
+                "Door1": 0.0,
+                "GroundFloor1": 0.2540106951871658,
+                "GroundFloor2": 0.0,
+                "OuterWall1": 0.3684491978609626,
+                "OuterWall2": 0.2280748663101604,
+                "Rooftop1": 0.2540106951871658,
+                "Rooftop2": 0.0,
+                "Window1": 0.1053475935828877,
+                "Window2": 0.0
+            }
+        },
+        {
+            "year_start": 1937,
+            "year_end": 1959,
+            "fractions": {
+                "Door1": 0.0,
+                "GroundFloor1": 0.28407460545193686,
+                "GroundFloor2": 0.0,
+                "OuterWall1": 0.9463414634146342,
+                "OuterWall2": 0.0,
+                "Rooftop1": 0.28407460545193686,
+                "Rooftop2": 0.0,
+                "Window1": 0.12883787661406026,
+                "Window2": 0.0
+            }
+        },
+        {
+            "year_start": 1960,
+            "year_end": 1979,
+            "fractions": {
+                "Door1": 0.0,
+                "GroundFloor1": 0.2841357537490134,
+                "GroundFloor2": 0.0,
+                "OuterWall1": 1.2880820836621942,
+                "OuterWall2": 0.0,
+                "Rooftop1": 0.2841357537490134,
+                "Rooftop2": 0.0,
+                "Window1": 0.09194948697711129,
+                "Window2": 0.0
+            }
+        },
+        {
+            "year_start": 1980,
+            "year_end": 2006,
+            "fractions": {
+                "Door1": 0.0,
+                "GroundFloor1": 0.07513368983957219,
+                "GroundFloor2": 0.0,
+                "OuterWall1": 1.1089572192513368,
+                "OuterWall2": 0.0,
+                "Rooftop1": 0.3877005347593583,
+                "Rooftop2": 0.0,
+                "Window1": 0.0,
+                "Window2": 0.0
+            }
+        },
+        {
+            "year_start": 2007,
+            "year_end": 2100,
+            "fractions": {
+                "Door1": 0.0,
+                "GroundFloor1": 0.30303030303030304,
+                "GroundFloor2": 0.0,
+                "OuterWall1": 0.5277660324171952,
+                "OuterWall2": 0.0,
+                "Rooftop1": 0.30303030303030304,
+                "Rooftop2": 0.0,
+                "Window1": 0.13227625088090203,
+                "Window2": 0.0
+            }
+        }
+    ],
+    "tabula_es_AB": [
+        {
+            "year_start": 0,
+            "year_end": 1910,
+            "fractions": {
+                "Door1": 0.0,
+                "GroundFloor1": 0.1298869143780291,
+                "GroundFloor2": 0.0,
+                "OuterWall1": 0.2972536348949919,
+                "OuterWall2": 0.7415185783521809,
+                "Rooftop1": 0.2597738287560582,
+                "Rooftop2": 0.0,
+                "Window1": 0.06865912762520193,
+                "Window2": 0.0
+            }
+        },
+        {
+            "year_start": 1901,
+            "year_end": 1936,
+            "fractions": {
+                "Door1": 0.0,
+                "GroundFloor1": 0.15517241379310345,
+                "GroundFloor2": 0.0,
+                "OuterWall1": 0.49744572158365263,
+                "OuterWall2": 0.0,
+                "Rooftop1": 0.15517241379310345,
+                "Rooftop2": 0.0,
+                "Window1": 0.19604086845466157,
+                "Window2": 0.0
+            }
+        },
+        {
+            "year_start": 1937,
+            "year_end": 1959,
+            "fractions": {
+                "Door1": 0.0,
+                "GroundFloor1": 0.1912568306010929,
+                "GroundFloor2": 0.0,
+                "OuterWall1": 0.6296174863387979,
+                "OuterWall2": 0.0,
+                "Rooftop1": 0.14426229508196722,
+                "Rooftop2": 0.05027322404371585,
+                "Window1": 0.07770491803278688,
+                "Window2": 0.0
+            }
+        },
+        {
+            "year_start": 1960,
+            "year_end": 1979,
+            "fractions": {
+                "Door1": 0.0,
+                "GroundFloor1": 0.08326467559217302,
+                "GroundFloor2": 0.0,
+                "OuterWall1": 0.2681771369721936,
+                "OuterWall2": 0.1456745623069001,
+                "Rooftop1": 0.08326467559217302,
+                "Rooftop2": 0.0,
+                "Window1": 0.05303810504634397,
+                "Window2": 0.0
+            }
+        },
+        {
+            "year_start": 1980,
+            "year_end": 2006,
+            "fractions": {
+                "Door1": 0.0,
+                "GroundFloor1": 0.14498493327593628,
+                "GroundFloor2": 0.0,
+                "OuterWall1": 0.14735256134309083,
+                "OuterWall2": 0.0,
+                "Rooftop1": 0.06487300904003443,
+                "Rooftop2": 0.0,
+                "Window1": 0.1608695652173913,
+                "Window2": 0.0
+            }
+        },
+        {
+            "year_start": 2007,
+            "year_end": 2100,
+            "fractions": {
+                "Door1": 0.0,
+                "GroundFloor1": 0.14322056473095365,
+                "GroundFloor2": 0.0,
+                "OuterWall1": 0.6036094832179009,
+                "OuterWall2": 0.0,
+                "Rooftop1": 0.1344033031433138,
+                "Rooftop2": 0.0,
+                "Window1": 0.14350026638252533,
+                "Window2": 0.0
+            }
+        }
+    ]
+}

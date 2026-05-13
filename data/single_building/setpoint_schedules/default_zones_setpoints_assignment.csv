@@ -1,0 +1,10 @@
+Zone,Heating_Setpoint_CSV,Cooling_Setpoint_CSV
+TZ Basement,..\data\single_building\setpoint_schedules\default_production_heating_setpoint_schedule.csv,..\data\single_building\setpoint_schedules\default_production_cooling_setpoint_schedule.csv
+TZ Breakroom,..\data\single_building\setpoint_schedules\default_standard_heating_setpoint_schedule.csv,..\data\single_building\setpoint_schedules\default_standard_cooling_setpoint_schedule.csv
+TZ Breakroom 1,..\data\single_building\setpoint_schedules\default_standard_heating_setpoint_schedule.csv,..\data\single_building\setpoint_schedules\default_standard_cooling_setpoint_schedule.csv
+TZ Hall,..\data\single_building\setpoint_schedules\default_production_heating_setpoint_schedule.csv,..\data\single_building\setpoint_schedules\default_production_cooling_setpoint_schedule.csv
+TZ Lab Room,..\data\single_building\setpoint_schedules\default_standard_heating_setpoint_schedule.csv,..\data\single_building\setpoint_schedules\default_standard_cooling_setpoint_schedule.csv
+TZ Office,..\data\single_building\setpoint_schedules\default_standard_heating_setpoint_schedule.csv,..\data\single_building\setpoint_schedules\default_standard_cooling_setpoint_schedule.csv
+TZ Office 1,..\data\single_building\setpoint_schedules\default_standard_heating_setpoint_schedule.csv,..\data\single_building\setpoint_schedules\default_standard_cooling_setpoint_schedule.csv
+TZ Technical Room,..\data\single_building\setpoint_schedules\default_standard_heating_setpoint_schedule.csv,..\data\single_building\setpoint_schedules\default_standard_cooling_setpoint_schedule.csv
+TZ WC,..\data\single_building\setpoint_schedules\default_standard_heating_setpoint_schedule.csv,..\data\single_building\setpoint_schedules\default_standard_cooling_setpoint_schedule.csv

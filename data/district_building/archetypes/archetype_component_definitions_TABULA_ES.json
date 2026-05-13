@@ -1,0 +1,2623 @@
+{
+  "Rooftop_[0, 1900]_tabula_es_standard_1_SFH": {
+    "building_age_group": [0, 1900],
+    "construction_data": "tabula_es_standard_1_SFH",
+    "inner_radiation": 5.0,
+    "inner_convection": 1.7,
+    "outer_radiation": 5.0,
+    "outer_convection": 20.0,
+    "layer": {
+      "0": {
+        "thickness": 0.03790769230769231,
+        "material": {
+          "name": "Wood_board_DK",
+          "material_id": "9dc34e0a-cbcb-11e8-bdbb-08002700bc00"
+        }
+      }
+    }
+  },
+  "OuterWall_[0, 1900]_tabula_es_standard_1_SFH": {
+    "building_age_group": [0, 1900],
+    "construction_data": "tabula_es_standard_1_SFH",
+    "inner_radiation": 5.0,
+    "inner_convection": 2.7,
+    "outer_radiation": 5.0,
+    "outer_convection": 20.0,
+    "layer": {
+      "0": {
+        "thickness": 6.864275000000001,
+        "material": {
+          "name": "sandstone",
+          "material_id": "44383e2c-3a43-11e7-8c66-2cd444b2e704"
+        }
+      }
+    }
+  },
+  "GroundFloor_[0, 1900]_tabula_es_standard_1_SFH": {
+    "building_age_group": [0, 1900],
+    "construction_data": "tabula_es_standard_1_SFH",
+    "inner_radiation": 5.0,
+    "inner_convection": 1.7000000000000002,
+    "layer": {
+      "0": {
+        "thickness": 0.03502352941176471,
+        "material": {
+          "name": "Wood_board_DK",
+          "material_id": "9dc34e0a-cbcb-11e8-bdbb-08002700bc00"
+        }
+      }
+    }
+  },
+  "Window_[0, 1900]_tabula_es_standard_1_SFH": {
+    "building_age_group": [0, 1900],
+    "construction_data": "tabula_es_standard_1_SFH",
+    "inner_radiation": 5.0,
+    "inner_convection": 2.7,
+    "outer_radiation": 5.0,
+    "outer_convection": 20.0,
+    "g_value": 0.6,
+    "a_conv": 0.02,
+    "shading_g_total": 1.0,
+    "shading_max_irr": 100.0,
+    "layer": {
+      "0": {
+        "thickness": 0.024,
+        "material": {
+          "name": "Glas0_1978Holzfenstereinfach",
+          "material_id": "0abb8aa3-83ff-11e6-bfa4-2cd444b2e704"
+        }
+      }
+    }
+  },
+  "Rooftop_[1901, 1936]_tabula_es_standard_1_SFH": {
+    "building_age_group": [1901, 1936],
+    "construction_data": "tabula_es_standard_1_SFH",
+    "inner_radiation": 5.0,
+    "inner_convection": 1.7,
+    "outer_radiation": 5.0,
+    "outer_convection": 20.0,
+    "layer": {
+      "0": {
+        "thickness": 0.006,
+        "material": {
+          "name": "Steel",
+          "material_id": "6c6645f8-3a43-11e7-9c66-2cd444b2e704"
+        }
+      },
+      "1": {
+        "thickness": 0.04,
+        "material": {
+          "name": "air_layer",
+          "material_id": "b362502c-3f99-11e7-b117-2cd444b2e704"
+        }
+      }
+    }
+  },
+  "Rooftop_[1901, 1936]_tabula_es_standard_2_SFH": {
+    "building_age_group": [1901, 1936],
+    "construction_data": "tabula_es_standard_2_SFH",
+    "inner_radiation": 5.0,
+    "inner_convection": 1.7,
+    "outer_radiation": 5.0,
+    "outer_convection": 20.0,
+    "layer": {
+      "0": {
+        "thickness": 0.0,
+        "material": {
+          "name": "Wood_board_DK",
+          "material_id": "9dc34e0a-cbcb-11e8-bdbb-08002700bc00"
+        }
+      },
+      "1": {
+        "thickness": 0.04,
+        "material": {
+          "name": "air_layer",
+          "material_id": "b362502c-3f99-11e7-b117-2cd444b2e704"
+        }
+      }
+    }
+  },
+  "OuterWall_[1901, 1936]_tabula_es_standard_1_SFH": {
+    "building_age_group": [1901, 1936],
+    "construction_data": "tabula_es_standard_1_SFH",
+    "inner_radiation": 5.0,
+    "inner_convection": 2.7,
+    "outer_radiation": 5.0,
+    "outer_convection": 20.0,
+    "layer": {
+      "0": {
+        "thickness": 0.2118,
+        "material": {
+          "name": "solid_brick",
+          "material_id": "c21ad9d7-8859-11ee-ab36-e8b1fc95108b"
+        }
+      }
+    }
+  },
+  "OuterWall_[1901, 1936]_tabula_es_standard_2_SFH": {
+    "building_age_group": [1901, 1936],
+    "construction_data": "tabula_es_standard_2_SFH",
+    "inner_radiation": 5.0,
+    "inner_convection": 2.7,
+    "outer_radiation": 5.0,
+    "outer_convection": 20.0,
+    "layer": {
+      "0": {
+        "thickness": 0.16333061224489792,
+        "material": {
+          "name": "solid_brick",
+          "material_id": "c21ad9d7-8859-11ee-ab36-e8b1fc95108b"
+        }
+      }
+    }
+  },
+  "GroundFloor_[1901, 1936]_tabula_es_standard_1_SFH": {
+    "building_age_group": [1901, 1936],
+    "construction_data": "tabula_es_standard_1_SFH",
+    "inner_radiation": 5.0,
+    "inner_convection": 1.7000000000000002,
+    "layer": {
+      "0": {
+        "thickness": 0.05,
+        "material": {
+          "name": "concrete",
+          "material_id": "2497c138-3a43-11e7-9e0f-2cd444b2e704"
+        }
+      },
+      "1": {
+        "thickness": 0.0,
+        "material": {
+          "name": "Soil_DK",
+          "material_id": "a1e50e4a-cc6c-11e8-a679-08002700bc00"
+        }
+      }
+    }
+  },
+  "Window_[1901, 1936]_tabula_es_standard_1_SFH": {
+    "building_age_group": [1901, 1936],
+    "construction_data": "tabula_es_standard_1_SFH",
+    "inner_radiation": 5.0,
+    "inner_convection": 2.7,
+    "outer_radiation": 5.0,
+    "outer_convection": 20.0,
+    "g_value": 0.6,
+    "a_conv": 0.02,
+    "shading_g_total": 1.0,
+    "shading_max_irr": 100.0,
+    "layer": {
+      "0": {
+        "thickness": 0.01838013071895425,
+        "material": {
+          "name": "Glas0_1978AluoderStahlfensterIsolierverglasung",
+          "material_id": "0abbb196-83ff-11e6-8079-2cd444b2e704"
+        }
+      }
+    }
+  },
+  "Rooftop_[1937, 1959]_tabula_es_standard_1_SFH": {
+    "building_age_group": [1937, 1959],
+    "construction_data": "tabula_es_standard_1_SFH",
+    "inner_radiation": 5.0,
+    "inner_convection": 1.7,
+    "outer_radiation": 5.0,
+    "outer_convection": 20.0,
+    "layer": {
+      "0": {
+        "thickness": 0.842,
+        "material": {
+          "name": "reinforced_concrete_2Percent",
+          "material_id": "c21ad9d5-8859-11ee-875f-e8b1fc95108b"
+        }
+      },
+      "1": {
+        "thickness": 0.04,
+        "material": {
+          "name": "air_layer",
+          "material_id": "b362502c-3f99-11e7-b117-2cd444b2e704"
+        }
+      }
+    }
+  },
+  "Rooftop_[1937, 1959]_tabula_es_standard_2_SFH": {
+    "building_age_group": [1937, 1959],
+    "construction_data": "tabula_es_standard_2_SFH",
+    "inner_radiation": 5.0,
+    "inner_convection": 1.7,
+    "outer_radiation": 5.0,
+    "outer_convection": 20.0,
+    "layer": {
+      "0": {
+        "thickness": 0.0,
+        "material": {
+          "name": "Wood_board_DK",
+          "material_id": "9dc34e0a-cbcb-11e8-bdbb-08002700bc00"
+        }
+      },
+      "1": {
+        "thickness": 0.04,
+        "material": {
+          "name": "air_layer",
+          "material_id": "b362502c-3f99-11e7-b117-2cd444b2e704"
+        }
+      }
+    }
+  },
+  "OuterWall_[1937, 1959]_tabula_es_standard_1_SFH": {
+    "building_age_group": [1937, 1959],
+    "construction_data": "tabula_es_standard_1_SFH",
+    "inner_radiation": 5.0,
+    "inner_convection": 2.7,
+    "outer_radiation": 5.0,
+    "outer_convection": 20.0,
+    "layer": {
+      "0": {
+        "thickness": 0.2118,
+        "material": {
+          "name": "solid_brick",
+          "material_id": "c21ad9d7-8859-11ee-ab36-e8b1fc95108b"
+        }
+      }
+    }
+  },
+  "GroundFloor_[1937, 1959]_tabula_es_standard_1_SFH": {
+    "building_age_group": [1937, 1959],
+    "construction_data": "tabula_es_standard_1_SFH",
+    "inner_radiation": 5.0,
+    "inner_convection": 1.7000000000000002,
+    "layer": {
+      "0": {
+        "thickness": 18.06950819672131,
+        "material": {
+          "name": "Steel",
+          "material_id": "6c6645f8-3a43-11e7-9c66-2cd444b2e704"
+        }
+      }
+    }
+  },
+  "Window_[1937, 1959]_tabula_es_standard_1_SFH": {
+    "building_age_group": [1937, 1959],
+    "construction_data": "tabula_es_standard_1_SFH",
+    "inner_radiation": 5.0,
+    "inner_convection": 2.7,
+    "outer_radiation": 5.0,
+    "outer_convection": 20.0,
+    "g_value": 0.6,
+    "a_conv": 0.02,
+    "shading_g_total": 1.0,
+    "shading_max_irr": 100.0,
+    "layer": {
+      "0": {
+        "thickness": 0.01838013071895425,
+        "material": {
+          "name": "Glas0_1978AluoderStahlfensterIsolierverglasung",
+          "material_id": "0abbb196-83ff-11e6-8079-2cd444b2e704"
+        }
+      }
+    }
+  },
+  "Rooftop_[1960, 1979]_tabula_es_standard_1_SFH": {
+    "building_age_group": [1960, 1979],
+    "construction_data": "tabula_es_standard_1_SFH",
+    "inner_radiation": 5.0,
+    "inner_convection": 1.7,
+    "outer_radiation": 5.0,
+    "outer_convection": 20.0,
+    "layer": {
+      "0": {
+        "thickness": 0.0,
+        "material": {
+          "name": "Wood_board_DK",
+          "material_id": "9dc34e0a-cbcb-11e8-bdbb-08002700bc00"
+        }
+      },
+      "1": {
+        "thickness": 0.04,
+        "material": {
+          "name": "air_layer",
+          "material_id": "b362502c-3f99-11e7-b117-2cd444b2e704"
+        }
+      }
+    }
+  },
+  "OuterWall_[1960, 1979]_tabula_es_standard_1_SFH": {
+    "building_age_group": [1960, 1979],
+    "construction_data": "tabula_es_standard_1_SFH",
+    "inner_radiation": 5.0,
+    "inner_convection": 2.7,
+    "outer_radiation": 5.0,
+    "outer_convection": 20.0,
+    "layer": {
+      "0": {
+        "thickness": 0.24,
+        "material": {
+          "name": "solid_brick",
+          "material_id": "c21ad9d7-8859-11ee-ab36-e8b1fc95108b"
+        }
+      },
+      "1": {
+        "thickness": 0.04,
+        "material": {
+          "name": "air_layer",
+          "material_id": "b362502c-3f99-11e7-b117-2cd444b2e704"
+        }
+      }
+    }
+  },
+  "GroundFloor_[1960, 1979]_tabula_es_standard_1_SFH": {
+    "building_age_group": [1960, 1979],
+    "construction_data": "tabula_es_standard_1_SFH",
+    "inner_radiation": 5.0,
+    "inner_convection": 1.7000000000000002,
+    "layer": {
+      "0": {
+        "thickness": 0.05,
+        "material": {
+          "name": "concrete",
+          "material_id": "2497c138-3a43-11e7-9e0f-2cd444b2e704"
+        }
+      },
+      "1": {
+        "thickness": 0.0,
+        "material": {
+          "name": "Soil_DK",
+          "material_id": "a1e50e4a-cc6c-11e8-a679-08002700bc00"
+        }
+      }
+    }
+  },
+  "Window_[1960, 1979]_tabula_es_standard_1_SFH": {
+    "building_age_group": [1960, 1979],
+    "construction_data": "tabula_es_standard_1_SFH",
+    "inner_radiation": 5.0,
+    "inner_convection": 2.7,
+    "outer_radiation": 5.0,
+    "outer_convection": 20.0,
+    "g_value": 0.6,
+    "a_conv": 0.02,
+    "shading_g_total": 1.0,
+    "shading_max_irr": 100.0,
+    "layer": {
+      "0": {
+        "thickness": 0.01838013071895425,
+        "material": {
+          "name": "Glas0_1978AluoderStahlfensterIsolierverglasung",
+          "material_id": "0abbb196-83ff-11e6-8079-2cd444b2e704"
+        }
+      }
+    }
+  },
+  "Rooftop_[1980, 2006]_tabula_es_standard_1_SFH": {
+    "building_age_group": [1980, 2006],
+    "construction_data": "tabula_es_standard_1_SFH",
+    "inner_radiation": 5.0,
+    "inner_convection": 1.7,
+    "outer_radiation": 5.0,
+    "outer_convection": 20.0,
+    "layer": {
+      "0": {
+        "thickness": 3.673360655737705,
+        "material": {
+          "name": "reinforced_concrete_2Percent",
+          "material_id": "c21ad9d5-8859-11ee-875f-e8b1fc95108b"
+        }
+      }
+    }
+  },
+  "OuterWall_[1980, 2006]_tabula_es_standard_1_SFH": {
+    "building_age_group": [1980, 2006],
+    "construction_data": "tabula_es_standard_1_SFH",
+    "inner_radiation": 5.0,
+    "inner_convection": 2.7,
+    "outer_radiation": 5.0,
+    "outer_convection": 20.0,
+    "layer": {
+      "0": {
+        "thickness": 0.24,
+        "material": {
+          "name": "solid_brick",
+          "material_id": "c21ad9d7-8859-11ee-ab36-e8b1fc95108b"
+        }
+      },
+      "1": {
+        "thickness": 0.04,
+        "material": {
+          "name": "air_layer",
+          "material_id": "b362502c-3f99-11e7-b117-2cd444b2e704"
+        }
+      },
+      "2": {
+        "thickness": 0.0,
+        "material": {
+          "name": "Insulation_042_DK",
+          "material_id": "1f480064-cbcc-11e8-8803-08002700bc00"
+        }
+      }
+    }
+  },
+  "GroundFloor_[1980, 2006]_tabula_es_standard_1_SFH": {
+    "building_age_group": [1980, 2006],
+    "construction_data": "tabula_es_standard_1_SFH",
+    "inner_radiation": 5.0,
+    "inner_convection": 1.7000000000000002,
+    "layer": {
+      "0": {
+        "thickness": 0.05,
+        "material": {
+          "name": "concrete",
+          "material_id": "2497c138-3a43-11e7-9e0f-2cd444b2e704"
+        }
+      },
+      "1": {
+        "thickness": 0.0,
+        "material": {
+          "name": "Soil_DK",
+          "material_id": "a1e50e4a-cc6c-11e8-a679-08002700bc00"
+        }
+      }
+    }
+  },
+  "Window_[1980, 2006]_tabula_es_standard_1_SFH": {
+    "building_age_group": [1980, 2006],
+    "construction_data": "tabula_es_standard_1_SFH",
+    "inner_radiation": 5.0,
+    "inner_convection": 2.7,
+    "outer_radiation": 5.0,
+    "outer_convection": 20.0,
+    "g_value": 0.6,
+    "a_conv": 0.02,
+    "shading_g_total": 1.0,
+    "shading_max_irr": 100.0,
+    "layer": {
+      "0": {
+        "thickness": 0.022582815533980585,
+        "material": {
+          "name": "Glas0_1978KunststofffensterIsolierverglasung",
+          "material_id": "0abbb195-83ff-11e6-9ec6-2cd444b2e704"
+        }
+      }
+    }
+  },
+  "Rooftop_[2007, 2100]_tabula_es_standard_1_SFH": {
+    "building_age_group": [2007, 2100],
+    "construction_data": "tabula_es_standard_1_SFH",
+    "inner_radiation": 5.0,
+    "inner_convection": 1.7,
+    "outer_radiation": 5.0,
+    "outer_convection": 20.0,
+    "layer": {
+      "0": {
+        "thickness": 4.783333333333334,
+        "material": {
+          "name": "reinforced_concrete_2Percent",
+          "material_id": "c21ad9d5-8859-11ee-875f-e8b1fc95108b"
+        }
+      }
+    }
+  },
+  "OuterWall_[2007, 2100]_tabula_es_standard_1_SFH": {
+    "building_age_group": [2007, 2100],
+    "construction_data": "tabula_es_standard_1_SFH",
+    "inner_radiation": 5.0,
+    "inner_convection": 2.7,
+    "outer_radiation": 5.0,
+    "outer_convection": 20.0,
+    "layer": {
+      "0": {
+        "thickness": 0.0,
+        "material": {
+          "name": "Brick_ext_DK",
+          "material_id": "d8890f4a-cbcb-11e8-97f1-08002700bc00"
+        }
+      },
+      "1": {
+        "thickness": 0.12,
+        "material": {
+          "name": "EPS_040_30",
+          "material_id": "25dd2e94-3a43-11e7-96fa-2cd444b2e704"
+        }
+      },
+      "2": {
+        "thickness": 0.0,
+        "material": {
+          "name": "Gypsum_board_DK",
+          "material_id": "562e4b34-cbcc-11e8-93dc-08002700bc00"
+        }
+      }
+    }
+  },
+  "GroundFloor_[2007, 2100]_tabula_es_standard_1_SFH": {
+    "building_age_group": [2007, 2100],
+    "construction_data": "tabula_es_standard_1_SFH",
+    "inner_radiation": 5.0,
+    "inner_convection": 1.7000000000000002,
+    "layer": {
+      "0": {
+        "thickness": 0.2,
+        "material": {
+          "name": "concrete_CEM_I_425R_wz05",
+          "material_id": "2551f3ec-3a43-11e7-88ac-2cd444b2e704"
+        }
+      },
+      "1": {
+        "thickness": 0.006,
+        "material": {
+          "name": "Steel",
+          "material_id": "6c6645f8-3a43-11e7-9c66-2cd444b2e704"
+        }
+      },
+      "2": {
+        "thickness": 0.05,
+        "material": {
+          "name": "cement_screed",
+          "material_id": "c21ad9c1-8859-11ee-ae80-e8b1fc95108b"
+        }
+      }
+    }
+  },
+  "Window_[2007, 2100]_tabula_es_standard_1_SFH": {
+    "building_age_group": [2007, 2100],
+    "construction_data": "tabula_es_standard_1_SFH",
+    "inner_radiation": 5.0,
+    "inner_convection": 2.7,
+    "outer_radiation": 5.0,
+    "outer_convection": 20.0,
+    "g_value": 0.6,
+    "a_conv": 0.02,
+    "shading_g_total": 1.0,
+    "shading_max_irr": 100.0,
+    "layer": {
+      "0": {
+        "thickness": 0.022582815533980585,
+        "material": {
+          "name": "Glas0_1978KunststofffensterIsolierverglasung",
+          "material_id": "0abbb195-83ff-11e6-9ec6-2cd444b2e704"
+        }
+      }
+    }
+  },
+  "Rooftop_[0, 1900]_tabula_es_standard_1_TH": {
+    "building_age_group": [0, 1900],
+    "construction_data": "tabula_es_standard_1_TH",
+    "inner_radiation": 5.0,
+    "inner_convection": 1.7,
+    "outer_radiation": 5.0,
+    "outer_convection": 20.0,
+    "layer": {
+      "0": {
+        "thickness": 0.2,
+        "material": {
+          "name": "reinforced_concrete_2Percent",
+          "material_id": "c21ad9d5-8859-11ee-875f-e8b1fc95108b"
+        }
+      },
+      "1": {
+        "thickness": 0.04,
+        "material": {
+          "name": "air_layer",
+          "material_id": "b362502c-3f99-11e7-b117-2cd444b2e704"
+        }
+      }
+    }
+  },
+  "Rooftop_[0, 1900]_tabula_es_standard_2_TH": {
+    "building_age_group": [0, 1900],
+    "construction_data": "tabula_es_standard_2_TH",
+    "inner_radiation": 5.0,
+    "inner_convection": 1.7,
+    "outer_radiation": 5.0,
+    "outer_convection": 20.0,
+    "layer": {
+      "0": {
+        "thickness": 0.0013798561151079148,
+        "material": {
+          "name": "Wood_board_DK",
+          "material_id": "9dc34e0a-cbcb-11e8-bdbb-08002700bc00"
+        }
+      }
+    }
+  },
+  "OuterWall_[0, 1900]_tabula_es_standard_1_TH": {
+    "building_age_group": [0, 1900],
+    "construction_data": "tabula_es_standard_1_TH",
+    "inner_radiation": 5.0,
+    "inner_convection": 2.7,
+    "outer_radiation": 5.0,
+    "outer_convection": 20.0,
+    "layer": {
+      "0": {
+        "thickness": 0.49886896551724136,
+        "material": {
+          "name": "solid_brick",
+          "material_id": "c21ad9d7-8859-11ee-ab36-e8b1fc95108b"
+        }
+      }
+    }
+  },
+  "GroundFloor_[0, 1900]_tabula_es_standard_1_TH": {
+    "building_age_group": [0, 1900],
+    "construction_data": "tabula_es_standard_1_TH",
+    "inner_radiation": 5.0,
+    "inner_convection": 1.7000000000000002,
+    "layer": {
+      "0": {
+        "thickness": 0.05,
+        "material": {
+          "name": "concrete",
+          "material_id": "2497c138-3a43-11e7-9e0f-2cd444b2e704"
+        }
+      },
+      "1": {
+        "thickness": 0.0,
+        "material": {
+          "name": "Soil_DK",
+          "material_id": "a1e50e4a-cc6c-11e8-a679-08002700bc00"
+        }
+      }
+    }
+  },
+  "Window_[0, 1900]_tabula_es_standard_1_TH": {
+    "building_age_group": [0, 1900],
+    "construction_data": "tabula_es_standard_1_TH",
+    "inner_radiation": 5.0,
+    "inner_convection": 2.7,
+    "outer_radiation": 5.0,
+    "outer_convection": 20.0,
+    "g_value": 0.6,
+    "a_conv": 0.02,
+    "shading_g_total": 1.0,
+    "shading_max_irr": 100.0,
+    "layer": {
+      "0": {
+        "thickness": 0.024,
+        "material": {
+          "name": "Glas0_1978Holzfenstereinfach",
+          "material_id": "0abb8aa3-83ff-11e6-bfa4-2cd444b2e704"
+        }
+      }
+    }
+  },
+  "Rooftop_[1901, 1936]_tabula_es_standard_1_TH": {
+    "building_age_group": [1901, 1936],
+    "construction_data": "tabula_es_standard_1_TH",
+    "inner_radiation": 5.0,
+    "inner_convection": 1.7,
+    "outer_radiation": 5.0,
+    "outer_convection": 20.0,
+    "layer": {
+      "0": {
+        "thickness": 0.0,
+        "material": {
+          "name": "Wood_board_DK",
+          "material_id": "9dc34e0a-cbcb-11e8-bdbb-08002700bc00"
+        }
+      },
+      "1": {
+        "thickness": 0.04,
+        "material": {
+          "name": "air_layer",
+          "material_id": "b362502c-3f99-11e7-b117-2cd444b2e704"
+        }
+      }
+    }
+  },
+  "OuterWall_[1901, 1936]_tabula_es_standard_1_TH": {
+    "building_age_group": [1901, 1936],
+    "construction_data": "tabula_es_standard_1_TH",
+    "inner_radiation": 5.0,
+    "inner_convection": 2.7,
+    "outer_radiation": 5.0,
+    "outer_convection": 20.0,
+    "layer": {
+      "0": {
+        "thickness": 0.2118,
+        "material": {
+          "name": "solid_brick",
+          "material_id": "c21ad9d7-8859-11ee-ab36-e8b1fc95108b"
+        }
+      }
+    }
+  },
+  "GroundFloor_[1901, 1936]_tabula_es_standard_1_TH": {
+    "building_age_group": [1901, 1936],
+    "construction_data": "tabula_es_standard_1_TH",
+    "inner_radiation": 5.0,
+    "inner_convection": 1.7000000000000002,
+    "layer": {
+      "0": {
+        "thickness": 18.06950819672131,
+        "material": {
+          "name": "Steel",
+          "material_id": "6c6645f8-3a43-11e7-9c66-2cd444b2e704"
+        }
+      }
+    }
+  },
+  "Window_[1901, 1936]_tabula_es_standard_1_TH": {
+    "building_age_group": [1901, 1936],
+    "construction_data": "tabula_es_standard_1_TH",
+    "inner_radiation": 5.0,
+    "inner_convection": 2.7,
+    "outer_radiation": 5.0,
+    "outer_convection": 20.0,
+    "g_value": 0.6,
+    "a_conv": 0.02,
+    "shading_g_total": 1.0,
+    "shading_max_irr": 100.0,
+    "layer": {
+      "0": {
+        "thickness": 0.01838013071895425,
+        "material": {
+          "name": "Glas0_1978AluoderStahlfensterIsolierverglasung",
+          "material_id": "0abbb196-83ff-11e6-8079-2cd444b2e704"
+        }
+      }
+    }
+  },
+  "Rooftop_[1937, 1950]_tabula_es_standard_1_TH": {
+    "building_age_group": [1937, 1950],
+    "construction_data": "tabula_es_standard_1_TH",
+    "inner_radiation": 5.0,
+    "inner_convection": 1.7,
+    "outer_radiation": 5.0,
+    "outer_convection": 20.0,
+    "layer": {
+      "0": {
+        "thickness": 0.0,
+        "material": {
+          "name": "Wood_board_DK",
+          "material_id": "9dc34e0a-cbcb-11e8-bdbb-08002700bc00"
+        }
+      },
+      "1": {
+        "thickness": 0.04,
+        "material": {
+          "name": "air_layer",
+          "material_id": "b362502c-3f99-11e7-b117-2cd444b2e704"
+        }
+      }
+    }
+  },
+  "OuterWall_[1937, 1950]_tabula_es_standard_1_TH": {
+    "building_age_group": [1937, 1950],
+    "construction_data": "tabula_es_standard_1_TH",
+    "inner_radiation": 5.0,
+    "inner_convection": 2.7,
+    "outer_radiation": 5.0,
+    "outer_convection": 20.0,
+    "layer": {
+      "0": {
+        "thickness": 0.2118,
+        "material": {
+          "name": "solid_brick",
+          "material_id": "c21ad9d7-8859-11ee-ab36-e8b1fc95108b"
+        }
+      }
+    }
+  },
+  "GroundFloor_[1937, 1950]_tabula_es_standard_1_TH": {
+    "building_age_group": [1937, 1950],
+    "construction_data": "tabula_es_standard_1_TH",
+    "inner_radiation": 5.0,
+    "inner_convection": 1.7000000000000002,
+    "layer": {
+      "0": {
+        "thickness": 0.05,
+        "material": {
+          "name": "concrete",
+          "material_id": "2497c138-3a43-11e7-9e0f-2cd444b2e704"
+        }
+      },
+      "1": {
+        "thickness": 0.0,
+        "material": {
+          "name": "Soil_DK",
+          "material_id": "a1e50e4a-cc6c-11e8-a679-08002700bc00"
+        }
+      }
+    }
+  },
+  "Window_[1937, 1950]_tabula_es_standard_1_TH": {
+    "building_age_group": [1937, 1950],
+    "construction_data": "tabula_es_standard_1_TH",
+    "inner_radiation": 5.0,
+    "inner_convection": 2.7,
+    "outer_radiation": 5.0,
+    "outer_convection": 20.0,
+    "g_value": 0.6,
+    "a_conv": 0.02,
+    "shading_g_total": 1.0,
+    "shading_max_irr": 100.0,
+    "layer": {
+      "0": {
+        "thickness": 0.01838013071895425,
+        "material": {
+          "name": "Glas0_1978AluoderStahlfensterIsolierverglasung",
+          "material_id": "0abbb196-83ff-11e6-8079-2cd444b2e704"
+        }
+      }
+    }
+  },
+  "Rooftop_[1960, 1979]_tabula_es_standard_1_TH": {
+    "building_age_group": [1960, 1979],
+    "construction_data": "tabula_es_standard_1_TH",
+    "inner_radiation": 5.0,
+    "inner_convection": 1.7,
+    "outer_radiation": 5.0,
+    "outer_convection": 20.0,
+    "layer": {
+      "0": {
+        "thickness": 0.2,
+        "material": {
+          "name": "reinforced_concrete_2Percent",
+          "material_id": "c21ad9d5-8859-11ee-875f-e8b1fc95108b"
+        }
+      },
+      "1": {
+        "thickness": 0.04,
+        "material": {
+          "name": "air_layer",
+          "material_id": "b362502c-3f99-11e7-b117-2cd444b2e704"
+        }
+      }
+    }
+  },
+  "OuterWall_[1960, 1979]_tabula_es_standard_1_TH": {
+    "building_age_group": [1960, 1979],
+    "construction_data": "tabula_es_standard_1_TH",
+    "inner_radiation": 5.0,
+    "inner_convection": 2.7,
+    "outer_radiation": 5.0,
+    "outer_convection": 20.0,
+    "layer": {
+      "0": {
+        "thickness": 0.24,
+        "material": {
+          "name": "solid_brick",
+          "material_id": "c21ad9d7-8859-11ee-ab36-e8b1fc95108b"
+        }
+      },
+      "1": {
+        "thickness": 0.04,
+        "material": {
+          "name": "air_layer",
+          "material_id": "b362502c-3f99-11e7-b117-2cd444b2e704"
+        }
+      }
+    }
+  },
+  "GroundFloor_[1960, 1979]_tabula_es_standard_1_TH": {
+    "building_age_group": [1960, 1979],
+    "construction_data": "tabula_es_standard_1_TH",
+    "inner_radiation": 5.0,
+    "inner_convection": 1.7000000000000002,
+    "layer": {
+      "0": {
+        "thickness": 0.05,
+        "material": {
+          "name": "concrete",
+          "material_id": "2497c138-3a43-11e7-9e0f-2cd444b2e704"
+        }
+      },
+      "1": {
+        "thickness": 0.0,
+        "material": {
+          "name": "Soil_DK",
+          "material_id": "a1e50e4a-cc6c-11e8-a679-08002700bc00"
+        }
+      }
+    }
+  },
+  "Window_[1960, 1979]_tabula_es_standard_1_TH": {
+    "building_age_group": [1960, 1979],
+    "construction_data": "tabula_es_standard_1_TH",
+    "inner_radiation": 5.0,
+    "inner_convection": 2.7,
+    "outer_radiation": 5.0,
+    "outer_convection": 20.0,
+    "g_value": 0.6,
+    "a_conv": 0.02,
+    "shading_g_total": 1.0,
+    "shading_max_irr": 100.0,
+    "layer": {
+      "0": {
+        "thickness": 0.0020884210526315706,
+        "material": {
+          "name": "Glas0_1978AluoderStahlfensterIsolierverglasung",
+          "material_id": "0abbb196-83ff-11e6-8079-2cd444b2e704"
+        }
+      }
+    }
+  },
+  "Rooftop_[1980, 2006]_tabula_es_standard_1_TH": {
+    "building_age_group": [1980, 2006],
+    "construction_data": "tabula_es_standard_1_TH",
+    "inner_radiation": 5.0,
+    "inner_convection": 1.7,
+    "outer_radiation": 5.0,
+    "outer_convection": 20.0,
+    "layer": {
+      "0": {
+        "thickness": 0.7770833333333336,
+        "material": {
+          "name": "reinforced_concrete_2Percent",
+          "material_id": "c21ad9d5-8859-11ee-875f-e8b1fc95108b"
+        }
+      }
+    }
+  },
+  "OuterWall_[1980, 2006]_tabula_es_standard_1_TH": {
+    "building_age_group": [1980, 2006],
+    "construction_data": "tabula_es_standard_1_TH",
+    "inner_radiation": 5.0,
+    "inner_convection": 2.7,
+    "outer_radiation": 5.0,
+    "outer_convection": 20.0,
+    "layer": {
+      "0": {
+        "thickness": 0.24,
+        "material": {
+          "name": "solid_brick",
+          "material_id": "c21ad9d7-8859-11ee-ab36-e8b1fc95108b"
+        }
+      },
+      "1": {
+        "thickness": 0.04,
+        "material": {
+          "name": "air_layer",
+          "material_id": "b362502c-3f99-11e7-b117-2cd444b2e704"
+        }
+      },
+      "2": {
+        "thickness": 0.0,
+        "material": {
+          "name": "Insulation_042_DK",
+          "material_id": "1f480064-cbcc-11e8-8803-08002700bc00"
+        }
+      }
+    }
+  },
+  "GroundFloor_[1980, 2006]_tabula_es_standard_1_TH": {
+    "building_age_group": [1980, 2006],
+    "construction_data": "tabula_es_standard_1_TH",
+    "inner_radiation": 5.0,
+    "inner_convection": 1.7000000000000002,
+    "layer": {
+      "0": {
+        "thickness": 1.4833969465648853,
+        "material": {
+          "name": "reinforced_concrete_2Percent",
+          "material_id": "c21ad9d5-8859-11ee-875f-e8b1fc95108b"
+        }
+      }
+    }
+  },
+  "Window_[1980, 2006]_tabula_es_standard_1_TH": {
+    "building_age_group": [1980, 2006],
+    "construction_data": "tabula_es_standard_1_TH",
+    "inner_radiation": 5.0,
+    "inner_convection": 2.7,
+    "outer_radiation": 5.0,
+    "outer_convection": 20.0,
+    "g_value": 0.6,
+    "a_conv": 0.02,
+    "shading_g_total": 1.0,
+    "shading_max_irr": 100.0,
+    "layer": {
+      "0": {
+        "thickness": 0.022582815533980585,
+        "material": {
+          "name": "Glas0_1978KunststofffensterIsolierverglasung",
+          "material_id": "0abbb195-83ff-11e6-9ec6-2cd444b2e704"
+        }
+      }
+    }
+  },
+  "Rooftop_[2007, 2100]_tabula_es_standard_1_TH": {
+    "building_age_group": [2007, 2100],
+    "construction_data": "tabula_es_standard_1_TH",
+    "inner_radiation": 5.0,
+    "inner_convection": 1.7,
+    "outer_radiation": 5.0,
+    "outer_convection": 20.0,
+    "layer": {
+      "0": {
+        "thickness": 5.527380952380953,
+        "material": {
+          "name": "reinforced_concrete_2Percent",
+          "material_id": "c21ad9d5-8859-11ee-875f-e8b1fc95108b"
+        }
+      }
+    }
+  },
+  "OuterWall_[2007, 2100]_tabula_es_standard_1_TH": {
+    "building_age_group": [2007, 2100],
+    "construction_data": "tabula_es_standard_1_TH",
+    "inner_radiation": 5.0,
+    "inner_convection": 2.7,
+    "outer_radiation": 5.0,
+    "outer_convection": 20.0,
+    "layer": {
+      "0": {
+        "thickness": 0.24,
+        "material": {
+          "name": "solid_brick",
+          "material_id": "c21ad9d7-8859-11ee-ab36-e8b1fc95108b"
+        }
+      },
+      "1": {
+        "thickness": 0.04,
+        "material": {
+          "name": "air_layer",
+          "material_id": "b362502c-3f99-11e7-b117-2cd444b2e704"
+        }
+      }
+    }
+  },
+  "GroundFloor_[2007, 2100]_tabula_es_standard_1_TH": {
+    "building_age_group": [2007, 2100],
+    "construction_data": "tabula_es_standard_1_TH",
+    "inner_radiation": 5.0,
+    "inner_convection": 1.7000000000000002,
+    "layer": {
+      "0": {
+        "thickness": 0.2,
+        "material": {
+          "name": "reinforced_concrete_2Percent",
+          "material_id": "c21ad9d5-8859-11ee-875f-e8b1fc95108b"
+        }
+      },
+      "1": {
+        "thickness": 0.0,
+        "material": {
+          "name": "Insulation_042_DK",
+          "material_id": "1f480064-cbcc-11e8-8803-08002700bc00"
+        }
+      }
+    }
+  },
+  "Window_[2007, 2100]_tabula_es_standard_1_TH": {
+    "building_age_group": [2007, 2100],
+    "construction_data": "tabula_es_standard_1_TH",
+    "inner_radiation": 5.0,
+    "inner_convection": 2.7,
+    "outer_radiation": 5.0,
+    "outer_convection": 20.0,
+    "g_value": 0.6,
+    "a_conv": 0.02,
+    "shading_g_total": 1.0,
+    "shading_max_irr": 100.0,
+    "layer": {
+      "0": {
+        "thickness": 0.028974246575342463,
+        "material": {
+          "name": "Glas1984_1994AluoderStahlfensterIsolierverglasung",
+          "material_id": "0abbb19c-83ff-11e6-a925-2cd444b2e704"
+        }
+      }
+    }
+  },
+  "Rooftop_[0, 1900]_tabula_es_standard_1_MFH": {
+    "building_age_group": [0, 1900],
+    "construction_data": "tabula_es_standard_1_MFH",
+    "inner_radiation": 5.0,
+    "inner_convection": 1.7,
+    "outer_radiation": 5.0,
+    "outer_convection": 20.0,
+    "layer": {
+      "0": {
+        "thickness": 0.0,
+        "material": {
+          "name": "Wood_board_DK",
+          "material_id": "9dc34e0a-cbcb-11e8-bdbb-08002700bc00"
+        }
+      },
+      "1": {
+        "thickness": 0.04,
+        "material": {
+          "name": "air_layer",
+          "material_id": "b362502c-3f99-11e7-b117-2cd444b2e704"
+        }
+      }
+    }
+  },
+  "Rooftop_[0, 1900]_tabula_es_standard_2_MFH": {
+    "building_age_group": [0, 1900],
+    "construction_data": "tabula_es_standard_2_MFH",
+    "inner_radiation": 5.0,
+    "inner_convection": 1.7,
+    "outer_radiation": 5.0,
+    "outer_convection": 20.0,
+    "layer": {
+      "0": {
+        "thickness": 0.2,
+        "material": {
+          "name": "reinforced_concrete_2Percent",
+          "material_id": "c21ad9d5-8859-11ee-875f-e8b1fc95108b"
+        }
+      },
+      "1": {
+        "thickness": 0.04,
+        "material": {
+          "name": "air_layer",
+          "material_id": "b362502c-3f99-11e7-b117-2cd444b2e704"
+        }
+      }
+    }
+  },
+  "OuterWall_[0, 1900]_tabula_es_standard_1_MFH": {
+    "building_age_group": [0, 1900],
+    "construction_data": "tabula_es_standard_1_MFH",
+    "inner_radiation": 5.0,
+    "inner_convection": 2.7,
+    "outer_radiation": 5.0,
+    "outer_convection": 20.0,
+    "layer": {
+      "0": {
+        "thickness": 0.2118,
+        "material": {
+          "name": "solid_brick",
+          "material_id": "c21ad9d7-8859-11ee-ab36-e8b1fc95108b"
+        }
+      }
+    }
+  },
+  "OuterWall_[0, 1900]_tabula_es_standard_2_MFH": {
+    "building_age_group": [0, 1900],
+    "construction_data": "tabula_es_standard_2_MFH",
+    "inner_radiation": 5.0,
+    "inner_convection": 2.7,
+    "outer_radiation": 5.0,
+    "outer_convection": 20.0,
+    "layer": {
+      "0": {
+        "thickness": 0.24705641025641023,
+        "material": {
+          "name": "solid_brick",
+          "material_id": "c21ad9d7-8859-11ee-ab36-e8b1fc95108b"
+        }
+      }
+    }
+  },
+  "GroundFloor_[0, 1900]_tabula_es_standard_1_MFH": {
+    "building_age_group": [0, 1900],
+    "construction_data": "tabula_es_standard_1_MFH",
+    "inner_radiation": 5.0,
+    "inner_convection": 1.7000000000000002,
+    "layer": {
+      "0": {
+        "thickness": 0.006,
+        "material": {
+          "name": "Steel",
+          "material_id": "6c6645f8-3a43-11e7-9c66-2cd444b2e704"
+        }
+      },
+      "1": {
+        "thickness": 0.013,
+        "material": {
+          "name": "OSB3_oriented_strand_board",
+          "material_id": "39085c92-3a43-11e7-b4ea-2cd444b2e704"
+        }
+      }
+    }
+  },
+  "Window_[0, 1900]_tabula_es_standard_1_MFH": {
+    "building_age_group": [0, 1900],
+    "construction_data": "tabula_es_standard_1_MFH",
+    "inner_radiation": 5.0,
+    "inner_convection": 2.7,
+    "outer_radiation": 5.0,
+    "outer_convection": 20.0,
+    "g_value": 0.6,
+    "a_conv": 0.02,
+    "shading_g_total": 1.0,
+    "shading_max_irr": 100.0,
+    "layer": {
+      "0": {
+        "thickness": 0.013532710280373839,
+        "material": {
+          "name": "Glas0_1978Holzfenstereinfach",
+          "material_id": "0abb8aa3-83ff-11e6-bfa4-2cd444b2e704"
+        }
+      }
+    }
+  },
+  "Rooftop_[1901, 1936]_tabula_es_standard_1_MFH": {
+    "building_age_group": [1901, 1936],
+    "construction_data": "tabula_es_standard_1_MFH",
+    "inner_radiation": 5.0,
+    "inner_convection": 1.7,
+    "outer_radiation": 5.0,
+    "outer_convection": 20.0,
+    "layer": {
+      "0": {
+        "thickness": 0.006,
+        "material": {
+          "name": "Steel",
+          "material_id": "6c6645f8-3a43-11e7-9c66-2cd444b2e704"
+        }
+      },
+      "1": {
+        "thickness": 0.04,
+        "material": {
+          "name": "air_layer",
+          "material_id": "b362502c-3f99-11e7-b117-2cd444b2e704"
+        }
+      }
+    }
+  },
+  "OuterWall_[1901, 1936]_tabula_es_standard_1_MFH": {
+    "building_age_group": [1901, 1936],
+    "construction_data": "tabula_es_standard_1_MFH",
+    "inner_radiation": 5.0,
+    "inner_convection": 2.7,
+    "outer_radiation": 5.0,
+    "outer_convection": 20.0,
+    "layer": {
+      "0": {
+        "thickness": 0.2118,
+        "material": {
+          "name": "solid_brick",
+          "material_id": "c21ad9d7-8859-11ee-ab36-e8b1fc95108b"
+        }
+      }
+    }
+  },
+  "OuterWall_[1901, 1936]_tabula_es_standard_2_MFH": {
+    "building_age_group": [1901, 1936],
+    "construction_data": "tabula_es_standard_2_MFH",
+    "inner_radiation": 5.0,
+    "inner_convection": 2.7,
+    "outer_radiation": 5.0,
+    "outer_convection": 20.0,
+    "layer": {
+      "0": {
+        "thickness": "U value is zero",
+        "material": {
+          "name": "solid_brick",
+          "material_id": "c21ad9d7-8859-11ee-ab36-e8b1fc95108b"
+        }
+      }
+    }
+  },
+  "GroundFloor_[1901, 1936]_tabula_es_standard_1_MFH": {
+    "building_age_group": [1901, 1936],
+    "construction_data": "tabula_es_standard_1_MFH",
+    "inner_radiation": 5.0,
+    "inner_convection": 1.7000000000000002,
+    "layer": {
+      "0": {
+        "thickness": 1.7873893805309735,
+        "material": {
+          "name": "reinforced_concrete_2Percent",
+          "material_id": "c21ad9d5-8859-11ee-875f-e8b1fc95108b"
+        }
+      }
+    }
+  },
+  "Window_[1901, 1936]_tabula_es_standard_1_MFH": {
+    "building_age_group": [1901, 1936],
+    "construction_data": "tabula_es_standard_1_MFH",
+    "inner_radiation": 5.0,
+    "inner_convection": 2.7,
+    "outer_radiation": 5.0,
+    "outer_convection": 20.0,
+    "g_value": 0.6,
+    "a_conv": 0.02,
+    "shading_g_total": 1.0,
+    "shading_max_irr": 100.0,
+    "layer": {
+      "0": {
+        "thickness": 0.013532710280373839,
+        "material": {
+          "name": "Glas0_1978Holzfenstereinfach",
+          "material_id": "0abb8aa3-83ff-11e6-bfa4-2cd444b2e704"
+        }
+      }
+    }
+  },
+  "Rooftop_[1937, 1959]_tabula_es_standard_1_MFH": {
+    "building_age_group": [1937, 1959],
+    "construction_data": "tabula_es_standard_1_MFH",
+    "inner_radiation": 5.0,
+    "inner_convection": 1.7,
+    "outer_radiation": 5.0,
+    "outer_convection": 20.0,
+    "layer": {
+      "0": {
+        "thickness": 0.2,
+        "material": {
+          "name": "reinforced_concrete_2Percent",
+          "material_id": "c21ad9d5-8859-11ee-875f-e8b1fc95108b"
+        }
+      },
+      "1": {
+        "thickness": 0.04,
+        "material": {
+          "name": "air_layer",
+          "material_id": "b362502c-3f99-11e7-b117-2cd444b2e704"
+        }
+      }
+    }
+  },
+  "OuterWall_[1937, 1959]_tabula_es_standard_1_MFH": {
+    "building_age_group": [1937, 1959],
+    "construction_data": "tabula_es_standard_1_MFH",
+    "inner_radiation": 5.0,
+    "inner_convection": 2.7,
+    "outer_radiation": 5.0,
+    "outer_convection": 20.0,
+    "layer": {
+      "0": {
+        "thickness": 0.16333061224489792,
+        "material": {
+          "name": "solid_brick",
+          "material_id": "c21ad9d7-8859-11ee-ab36-e8b1fc95108b"
+        }
+      }
+    }
+  },
+  "GroundFloor_[1937, 1959]_tabula_es_standard_1_MFH": {
+    "building_age_group": [1937, 1959],
+    "construction_data": "tabula_es_standard_1_MFH",
+    "inner_radiation": 5.0,
+    "inner_convection": 1.7000000000000002,
+    "layer": {
+      "0": {
+        "thickness": 1.559126984126984,
+        "material": {
+          "name": "reinforced_concrete_2Percent",
+          "material_id": "c21ad9d5-8859-11ee-875f-e8b1fc95108b"
+        }
+      }
+    }
+  },
+  "Window_[1937, 1959]_tabula_es_standard_1_MFH": {
+    "building_age_group": [1937, 1959],
+    "construction_data": "tabula_es_standard_1_MFH",
+    "inner_radiation": 5.0,
+    "inner_convection": 2.7,
+    "outer_radiation": 5.0,
+    "outer_convection": 20.0,
+    "g_value": 0.6,
+    "a_conv": 0.02,
+    "shading_g_total": 1.0,
+    "shading_max_irr": 100.0,
+    "layer": {
+      "0": {
+        "thickness": 0.0020884210526315706,
+        "material": {
+          "name": "Glas0_1978AluoderStahlfensterIsolierverglasung",
+          "material_id": "0abbb196-83ff-11e6-8079-2cd444b2e704"
+        }
+      }
+    }
+  },
+  "Rooftop_[1960, 1979]_tabula_es_standard_1_MFH": {
+    "building_age_group": [1960, 1979],
+    "construction_data": "tabula_es_standard_1_MFH",
+    "inner_radiation": 5.0,
+    "inner_convection": 1.7,
+    "outer_radiation": 5.0,
+    "outer_convection": 20.0,
+    "layer": {
+      "0": {
+        "thickness": 0.2,
+        "material": {
+          "name": "reinforced_concrete_2Percent",
+          "material_id": "c21ad9d5-8859-11ee-875f-e8b1fc95108b"
+        }
+      },
+      "1": {
+        "thickness": 0.04,
+        "material": {
+          "name": "air_layer",
+          "material_id": "b362502c-3f99-11e7-b117-2cd444b2e704"
+        }
+      }
+    }
+  },
+  "OuterWall_[1960, 1979]_tabula_es_standard_1_MFH": {
+    "building_age_group": [1960, 1979],
+    "construction_data": "tabula_es_standard_1_MFH",
+    "inner_radiation": 5.0,
+    "inner_convection": 2.7,
+    "outer_radiation": 5.0,
+    "outer_convection": 20.0,
+    "layer": {
+      "0": {
+        "thickness": 0.24,
+        "material": {
+          "name": "solid_brick",
+          "material_id": "c21ad9d7-8859-11ee-ab36-e8b1fc95108b"
+        }
+      },
+      "1": {
+        "thickness": 0.04,
+        "material": {
+          "name": "air_layer",
+          "material_id": "b362502c-3f99-11e7-b117-2cd444b2e704"
+        }
+      }
+    }
+  },
+  "GroundFloor_[1960, 1979]_tabula_es_standard_1_MFH": {
+    "building_age_group": [1960, 1979],
+    "construction_data": "tabula_es_standard_1_MFH",
+    "inner_radiation": 5.0,
+    "inner_convection": 1.7000000000000002,
+    "layer": {
+      "0": {
+        "thickness": 3.0961267605633807,
+        "material": {
+          "name": "reinforced_concrete_2Percent",
+          "material_id": "c21ad9d5-8859-11ee-875f-e8b1fc95108b"
+        }
+      }
+    }
+  },
+  "Window_[1960, 1979]_tabula_es_standard_1_MFH": {
+    "building_age_group": [1960, 1979],
+    "construction_data": "tabula_es_standard_1_MFH",
+    "inner_radiation": 5.0,
+    "inner_convection": 2.7,
+    "outer_radiation": 5.0,
+    "outer_convection": 20.0,
+    "g_value": 0.6,
+    "a_conv": 0.02,
+    "shading_g_total": 1.0,
+    "shading_max_irr": 100.0,
+    "layer": {
+      "0": {
+        "thickness": 0.0020884210526315706,
+        "material": {
+          "name": "Glas0_1978AluoderStahlfensterIsolierverglasung",
+          "material_id": "0abbb196-83ff-11e6-8079-2cd444b2e704"
+        }
+      }
+    }
+  },
+  "Rooftop_[1980, 2006]_tabula_es_standard_1_MFH": {
+    "building_age_group": [1980, 2006],
+    "construction_data": "tabula_es_standard_1_MFH",
+    "inner_radiation": 5.0,
+    "inner_convection": 1.7,
+    "outer_radiation": 5.0,
+    "outer_convection": 20.0,
+    "layer": {
+      "0": {
+        "thickness": 0.2,
+        "material": {
+          "name": "reinforced_concrete_2Percent",
+          "material_id": "c21ad9d5-8859-11ee-875f-e8b1fc95108b"
+        }
+      },
+      "1": {
+        "thickness": 0.04,
+        "material": {
+          "name": "air_layer",
+          "material_id": "b362502c-3f99-11e7-b117-2cd444b2e704"
+        }
+      }
+    }
+  },
+  "OuterWall_[1980, 2006]_tabula_es_standard_1_MFH": {
+    "building_age_group": [1980, 2006],
+    "construction_data": "tabula_es_standard_1_MFH",
+    "inner_radiation": 5.0,
+    "inner_convection": 2.7,
+    "outer_radiation": 5.0,
+    "outer_convection": 20.0,
+    "layer": {
+      "0": {
+        "thickness": 0.24,
+        "material": {
+          "name": "solid_brick",
+          "material_id": "c21ad9d7-8859-11ee-ab36-e8b1fc95108b"
+        }
+      },
+      "1": {
+        "thickness": 0.04,
+        "material": {
+          "name": "air_layer",
+          "material_id": "b362502c-3f99-11e7-b117-2cd444b2e704"
+        }
+      },
+      "2": {
+        "thickness": 0.0,
+        "material": {
+          "name": "Insulation_042_DK",
+          "material_id": "1f480064-cbcc-11e8-8803-08002700bc00"
+        }
+      }
+    }
+  },
+  "GroundFloor_[1980, 2006]_tabula_es_standard_1_MFH": {
+    "building_age_group": [1980, 2006],
+    "construction_data": "tabula_es_standard_1_MFH",
+    "inner_radiation": 5.0,
+    "inner_convection": 1.7000000000000002,
+    "layer": {
+      "0": {
+        "thickness": 0.07691942446043167,
+        "material": {
+          "name": "Wood_board_DK",
+          "material_id": "9dc34e0a-cbcb-11e8-bdbb-08002700bc00"
+        }
+      }
+    }
+  },
+  "Rooftop_[2007, 2100]_tabula_es_standard_1_MFH": {
+    "building_age_group": [2007, 2100],
+    "construction_data": "tabula_es_standard_1_MFH",
+    "inner_radiation": 5.0,
+    "inner_convection": 1.7,
+    "outer_radiation": 5.0,
+    "outer_convection": 20.0,
+    "layer": {
+      "0": {
+        "thickness": 5.130555555555556,
+        "material": {
+          "name": "reinforced_concrete_2Percent",
+          "material_id": "c21ad9d5-8859-11ee-875f-e8b1fc95108b"
+        }
+      }
+    }
+  },
+  "OuterWall_[2007, 2100]_tabula_es_standard_1_MFH": {
+    "building_age_group": [2007, 2100],
+    "construction_data": "tabula_es_standard_1_MFH",
+    "inner_radiation": 5.0,
+    "inner_convection": 2.7,
+    "outer_radiation": 5.0,
+    "outer_convection": 20.0,
+    "layer": {
+      "0": {
+        "thickness": 1.682953846153846,
+        "material": {
+          "name": "solid_brick",
+          "material_id": "c21ad9d7-8859-11ee-ab36-e8b1fc95108b"
+        }
+      }
+    }
+  },
+  "GroundFloor_[2007, 2100]_tabula_es_standard_1_MFH": {
+    "building_age_group": [2007, 2100],
+    "construction_data": "tabula_es_standard_1_MFH",
+    "inner_radiation": 5.0,
+    "inner_convection": 1.7000000000000002,
+    "layer": {
+      "0": {
+        "thickness": 0.2,
+        "material": {
+          "name": "reinforced_concrete_2Percent",
+          "material_id": "c21ad9d5-8859-11ee-875f-e8b1fc95108b"
+        }
+      },
+      "1": {
+        "thickness": 0.0,
+        "material": {
+          "name": "Insulation_042_DK",
+          "material_id": "1f480064-cbcc-11e8-8803-08002700bc00"
+        }
+      }
+    }
+  },
+  "Window_[2007, 2100]_tabula_es_standard_1_MFH": {
+    "building_age_group": [2007, 2100],
+    "construction_data": "tabula_es_standard_1_MFH",
+    "inner_radiation": 5.0,
+    "inner_convection": 2.7,
+    "outer_radiation": 5.0,
+    "outer_convection": 20.0,
+    "g_value": 0.6,
+    "a_conv": 0.02,
+    "shading_g_total": 1.0,
+    "shading_max_irr": 100.0,
+    "layer": {
+      "0": {
+        "thickness": 0.04866658753709197,
+        "material": {
+          "name": "Glas0_1978AluoderStahlfensterIsolierverglasung",
+          "material_id": "0abbb196-83ff-11e6-8079-2cd444b2e704"
+        }
+      }
+    }
+  },
+  "Rooftop_[0, 1910]_tabula_es_standard_1_AB": {
+    "building_age_group": [0, 1910],
+    "construction_data": "tabula_es_standard_1_AB",
+    "inner_radiation": 5.0,
+    "inner_convection": 1.7,
+    "outer_radiation": 5.0,
+    "outer_convection": 20.0,
+    "layer": {
+      "0": {
+        "thickness": 0.0,
+        "material": {
+          "name": "Wood_board_DK",
+          "material_id": "9dc34e0a-cbcb-11e8-bdbb-08002700bc00"
+        }
+      },
+      "1": {
+        "thickness": 0.04,
+        "material": {
+          "name": "air_layer",
+          "material_id": "b362502c-3f99-11e7-b117-2cd444b2e704"
+        }
+      }
+    }
+  },
+  "OuterWall_[0, 1910]_tabula_es_standard_1_AB": {
+    "building_age_group": [0, 1910],
+    "construction_data": "tabula_es_standard_1_AB",
+    "inner_radiation": 5.0,
+    "inner_convection": 2.7,
+    "outer_radiation": 5.0,
+    "outer_convection": 20.0,
+    "layer": {
+      "0": {
+        "thickness": 0.2118,
+        "material": {
+          "name": "solid_brick",
+          "material_id": "c21ad9d7-8859-11ee-ab36-e8b1fc95108b"
+        }
+      }
+    }
+  },
+  "GroundFloor_[0, 1910]_tabula_es_standard_1_AB": {
+    "building_age_group": [0, 1910],
+    "construction_data": "tabula_es_standard_1_AB",
+    "inner_radiation": 5.0,
+    "inner_convection": 1.7000000000000002,
+    "layer": {
+      "0": {
+        "thickness": "U value is zero",
+        "material": {
+          "name": "Steel",
+          "material_id": "6c6645f8-3a43-11e7-9c66-2cd444b2e704"
+        }
+      }
+    }
+  },
+  "Window_[0, 1910]_tabula_es_standard_1_AB": {
+    "building_age_group": [0, 1910],
+    "construction_data": "tabula_es_standard_1_AB",
+    "inner_radiation": 5.0,
+    "inner_convection": 2.7,
+    "outer_radiation": 5.0,
+    "outer_convection": 20.0,
+    "g_value": 0.6,
+    "a_conv": 0.02,
+    "shading_g_total": 1.0,
+    "shading_max_irr": 100.0,
+    "layer": {
+      "0": {
+        "thickness": 0.5419661016949153,
+        "material": {
+          "name": "Glas0_1978Holzfenstereinfach",
+          "material_id": "0abb8aa3-83ff-11e6-bfa4-2cd444b2e704"
+        }
+      }
+    }
+  },
+  "Rooftop_[1901, 1936]_tabula_es_standard_1_AB": {
+    "building_age_group": [1901, 1936],
+    "construction_data": "tabula_es_standard_1_AB",
+    "inner_radiation": 5.0,
+    "inner_convection": 1.7,
+    "outer_radiation": 5.0,
+    "outer_convection": 20.0,
+    "layer": {
+      "0": {
+        "thickness": 0.006,
+        "material": {
+          "name": "Steel",
+          "material_id": "6c6645f8-3a43-11e7-9c66-2cd444b2e704"
+        }
+      },
+      "1": {
+        "thickness": 0.04,
+        "material": {
+          "name": "air_layer",
+          "material_id": "b362502c-3f99-11e7-b117-2cd444b2e704"
+        }
+      }
+    }
+  },
+  "OuterWall_[1901, 1936]_tabula_es_standard_1_AB": {
+    "building_age_group": [1901, 1936],
+    "construction_data": "tabula_es_standard_1_AB",
+    "inner_radiation": 5.0,
+    "inner_convection": 2.7,
+    "outer_radiation": 5.0,
+    "outer_convection": 20.0,
+    "layer": {
+      "0": {
+        "thickness": 0.14848831168831167,
+        "material": {
+          "name": "solid_brick",
+          "material_id": "c21ad9d7-8859-11ee-ab36-e8b1fc95108b"
+        }
+      }
+    }
+  },
+  "GroundFloor_[1901, 1936]_tabula_es_standard_1_AB": {
+    "building_age_group": [1901, 1936],
+    "construction_data": "tabula_es_standard_1_AB",
+    "inner_radiation": 5.0,
+    "inner_convection": 1.7000000000000002,
+    "layer": {
+      "0": {
+        "thickness": 0.5515625,
+        "material": {
+          "name": "reinforced_concrete_2Percent",
+          "material_id": "c21ad9d5-8859-11ee-875f-e8b1fc95108b"
+        }
+      }
+    }
+  },
+  "Window_[1901, 1936]_tabula_es_standard_1_AB": {
+    "building_age_group": [1901, 1936],
+    "construction_data": "tabula_es_standard_1_AB",
+    "inner_radiation": 5.0,
+    "inner_convection": 2.7,
+    "outer_radiation": 5.0,
+    "outer_convection": 20.0,
+    "g_value": 0.6,
+    "a_conv": 0.02,
+    "shading_g_total": 1.0,
+    "shading_max_irr": 100.0,
+    "layer": {
+      "0": {
+        "thickness": 0.5719646017699115,
+        "material": {
+          "name": "Glas0_1978Holzfenstereinfach",
+          "material_id": "0abb8aa3-83ff-11e6-bfa4-2cd444b2e704"
+        }
+      }
+    }
+  },
+  "Rooftop_[1937, 1959]_tabula_es_standard_1_AB": {
+    "building_age_group": [1937, 1959],
+    "construction_data": "tabula_es_standard_1_AB",
+    "inner_radiation": 5.0,
+    "inner_convection": 1.7,
+    "outer_radiation": 5.0,
+    "outer_convection": 20.0,
+    "layer": {
+      "0": {
+        "thickness": 0.2,
+        "material": {
+          "name": "concrete_CEM_I_425R_wz05",
+          "material_id": "2551f3ec-3a43-11e7-88ac-2cd444b2e704"
+        }
+      },
+      "1": {
+        "thickness": 0.12,
+        "material": {
+          "name": "XPS_Roofmate_FR_40_20deg",
+          "material_id": "261c50c0-3a43-11e7-926c-2cd444b2e704"
+        }
+      },
+      "2": {
+        "thickness": 0.01,
+        "material": {
+          "name": "bituminized_felt_1",
+          "material_id": "24c8189c-3a43-11e7-8d36-2cd444b2e704"
+        }
+      }
+    }
+  },
+  "Rooftop_[1937, 1959]_tabula_es_standard_2_AB": {
+    "building_age_group": [1937, 1959],
+    "construction_data": "tabula_es_standard_2_AB",
+    "inner_radiation": 5.0,
+    "inner_convection": 1.7,
+    "outer_radiation": 5.0,
+    "outer_convection": 20.0,
+    "layer": {
+      "0": {
+        "thickness": 0.0,
+        "material": {
+          "name": "Wood_board_DK",
+          "material_id": "9dc34e0a-cbcb-11e8-bdbb-08002700bc00"
+        }
+      },
+      "1": {
+        "thickness": 0.04,
+        "material": {
+          "name": "air_layer",
+          "material_id": "b362502c-3f99-11e7-b117-2cd444b2e704"
+        }
+      }
+    }
+  },
+  "OuterWall_[1937, 1959]_tabula_es_standard_1_AB": {
+    "building_age_group": [1937, 1959],
+    "construction_data": "tabula_es_standard_1_AB",
+    "inner_radiation": 5.0,
+    "inner_convection": 2.7,
+    "outer_radiation": 5.0,
+    "outer_convection": 20.0,
+    "layer": {
+      "0": {
+        "thickness": 0.0670158273381295,
+        "material": {
+          "name": "solid_brick",
+          "material_id": "c21ad9d7-8859-11ee-ab36-e8b1fc95108b"
+        }
+      }
+    }
+  },
+  "GroundFloor_[1937, 1959]_tabula_es_standard_1_AB": {
+    "building_age_group": [1937, 1959],
+    "construction_data": "tabula_es_standard_1_AB",
+    "inner_radiation": 5.0,
+    "inner_convection": 1.7000000000000002,
+    "layer": {
+      "0": {
+        "thickness": 0.6763215859030836,
+        "material": {
+          "name": "reinforced_concrete_2Percent",
+          "material_id": "c21ad9d5-8859-11ee-875f-e8b1fc95108b"
+        }
+      }
+    }
+  },
+  "Window_[1937, 1959]_tabula_es_standard_1_AB": {
+    "building_age_group": [1937, 1959],
+    "construction_data": "tabula_es_standard_1_AB",
+    "inner_radiation": 5.0,
+    "inner_convection": 2.7,
+    "outer_radiation": 5.0,
+    "outer_convection": 20.0,
+    "g_value": 0.6,
+    "a_conv": 0.02,
+    "shading_g_total": 1.0,
+    "shading_max_irr": 100.0,
+    "layer": {
+      "0": {
+        "thickness": 0.3566980219780219,
+        "material": {
+          "name": "Glas0_1978AluoderStahlfensterIsolierverglasung",
+          "material_id": "0abbb196-83ff-11e6-8079-2cd444b2e704"
+        }
+      }
+    }
+  },
+  "Rooftop_[1960, 1979]_tabula_es_standard_1_AB": {
+    "building_age_group": [1960, 1979],
+    "construction_data": "tabula_es_standard_1_AB",
+    "inner_radiation": 5.0,
+    "inner_convection": 1.7,
+    "outer_radiation": 5.0,
+    "outer_convection": 20.0,
+    "layer": {
+      "0": {
+        "thickness": 0.11966230936819172,
+        "material": {
+          "name": "reinforced_concrete_2Percent",
+          "material_id": "c21ad9d5-8859-11ee-875f-e8b1fc95108b"
+        }
+      }
+    }
+  },
+  "OuterWall_[1960, 1979]_tabula_es_standard_1_AB": {
+    "building_age_group": [1960, 1979],
+    "construction_data": "tabula_es_standard_1_AB",
+    "inner_radiation": 5.0,
+    "inner_convection": 2.7,
+    "outer_radiation": 5.0,
+    "outer_convection": 20.0,
+    "layer": {
+      "0": {
+        "thickness": 0.24,
+        "material": {
+          "name": "solid_brick",
+          "material_id": "c21ad9d7-8859-11ee-ab36-e8b1fc95108b"
+        }
+      },
+      "1": {
+        "thickness": 0.04,
+        "material": {
+          "name": "air_layer",
+          "material_id": "b362502c-3f99-11e7-b117-2cd444b2e704"
+        }
+      }
+    }
+  },
+  "OuterWall_[1960, 1979]_tabula_es_standard_2_AB": {
+    "building_age_group": [1960, 1979],
+    "construction_data": "tabula_es_standard_2_AB",
+    "inner_radiation": 5.0,
+    "inner_convection": 2.7,
+    "outer_radiation": 5.0,
+    "outer_convection": 20.0,
+    "layer": {
+      "0": {
+        "thickness": 0.5586045112781954,
+        "material": {
+          "name": "solid_brick",
+          "material_id": "c21ad9d7-8859-11ee-ab36-e8b1fc95108b"
+        }
+      }
+    }
+  },
+  "GroundFloor_[1960, 1979]_tabula_es_standard_1_AB": {
+    "building_age_group": [1960, 1979],
+    "construction_data": "tabula_es_standard_1_AB",
+    "inner_radiation": 5.0,
+    "inner_convection": 1.7000000000000002,
+    "layer": {
+      "0": {
+        "thickness": 0.7769230769230767,
+        "material": {
+          "name": "reinforced_concrete_2Percent",
+          "material_id": "c21ad9d5-8859-11ee-875f-e8b1fc95108b"
+        }
+      }
+    }
+  },
+  "Window_[1960, 1979]_tabula_es_standard_1_AB": {
+    "building_age_group": [1960, 1979],
+    "construction_data": "tabula_es_standard_1_AB",
+    "inner_radiation": 5.0,
+    "inner_convection": 2.7,
+    "outer_radiation": 5.0,
+    "outer_convection": 20.0,
+    "g_value": 0.6,
+    "a_conv": 0.02,
+    "shading_g_total": 1.0,
+    "shading_max_irr": 100.0,
+    "layer": {
+      "0": {
+        "thickness": 0.2745430088495575,
+        "material": {
+          "name": "Glas0_1978AluoderStahlfensterIsolierverglasung",
+          "material_id": "0abbb196-83ff-11e6-8079-2cd444b2e704"
+        }
+      }
+    }
+  },
+  "Rooftop_[1980, 2006]_tabula_es_standard_1_AB": {
+    "building_age_group": [1980, 2006],
+    "construction_data": "tabula_es_standard_1_AB",
+    "inner_radiation": 5.0,
+    "inner_convection": 1.7,
+    "outer_radiation": 5.0,
+    "outer_convection": 20.0,
+    "layer": {
+      "0": {
+        "thickness": 0.01359649122807012,
+        "material": {
+          "name": "reinforced_concrete_2Percent",
+          "material_id": "c21ad9d5-8859-11ee-875f-e8b1fc95108b"
+        }
+      }
+    }
+  },
+  "OuterWall_[1980, 2006]_tabula_es_standard_1_AB": {
+    "building_age_group": [1980, 2006],
+    "construction_data": "tabula_es_standard_1_AB",
+    "inner_radiation": 5.0,
+    "inner_convection": 2.7,
+    "outer_radiation": 5.0,
+    "outer_convection": 20.0,
+    "layer": {
+      "0": {
+        "thickness": 0.24,
+        "material": {
+          "name": "solid_brick",
+          "material_id": "c21ad9d7-8859-11ee-ab36-e8b1fc95108b"
+        }
+      },
+      "1": {
+        "thickness": 0.04,
+        "material": {
+          "name": "air_layer",
+          "material_id": "b362502c-3f99-11e7-b117-2cd444b2e704"
+        }
+      },
+      "2": {
+        "thickness": 0.0,
+        "material": {
+          "name": "Insulation_042_DK",
+          "material_id": "1f480064-cbcc-11e8-8803-08002700bc00"
+        }
+      }
+    }
+  },
+  "GroundFloor_[1980, 2006]_tabula_es_standard_1_AB": {
+    "building_age_group": [1980, 2006],
+    "construction_data": "tabula_es_standard_1_AB",
+    "inner_radiation": 5.0,
+    "inner_convection": 1.7000000000000002,
+    "layer": {
+      "0": {
+        "thickness": 3.741666666666667,
+        "material": {
+          "name": "reinforced_concrete_2Percent",
+          "material_id": "c21ad9d5-8859-11ee-875f-e8b1fc95108b"
+        }
+      }
+    }
+  },
+  "Window_[1980, 2006]_tabula_es_standard_1_AB": {
+    "building_age_group": [1980, 2006],
+    "construction_data": "tabula_es_standard_1_AB",
+    "inner_radiation": 5.0,
+    "inner_convection": 2.7,
+    "outer_radiation": 5.0,
+    "outer_convection": 20.0,
+    "g_value": 0.6,
+    "a_conv": 0.02,
+    "shading_g_total": 1.0,
+    "shading_max_irr": 100.0,
+    "layer": {
+      "0": {
+        "thickness": 0.2278497709923664,
+        "material": {
+          "name": "Glas0_1978AluoderStahlfensterIsolierverglasung",
+          "material_id": "0abbb196-83ff-11e6-8079-2cd444b2e704"
+        }
+      }
+    }
+  },
+  "Rooftop_[2007, 2100]_tabula_es_standard_1_AB": {
+    "building_age_group": [2007, 2100],
+    "construction_data": "tabula_es_standard_1_AB",
+    "inner_radiation": 5.0,
+    "inner_convection": 1.7,
+    "outer_radiation": 5.0,
+    "outer_convection": 20.0,
+    "layer": {
+      "0": {
+        "thickness": 0.2,
+        "material": {
+          "name": "concrete_CEM_I_425R_wz05",
+          "material_id": "2551f3ec-3a43-11e7-88ac-2cd444b2e704"
+        }
+      },
+      "1": {
+        "thickness": 0.12,
+        "material": {
+          "name": "XPS_Roofmate_FR_40_20deg",
+          "material_id": "261c50c0-3a43-11e7-926c-2cd444b2e704"
+        }
+      },
+      "2": {
+        "thickness": 0.01,
+        "material": {
+          "name": "bituminized_felt_1",
+          "material_id": "24c8189c-3a43-11e7-8d36-2cd444b2e704"
+        }
+      }
+    }
+  },
+  "OuterWall_[2007, 2100]_tabula_es_standard_1_AB": {
+    "building_age_group": [2007, 2100],
+    "construction_data": "tabula_es_standard_1_AB",
+    "inner_radiation": 5.0,
+    "inner_convection": 2.7,
+    "outer_radiation": 5.0,
+    "outer_convection": 20.0,
+    "layer": {
+      "0": {
+        "thickness": 0.24,
+        "material": {
+          "name": "solid_brick",
+          "material_id": "c21ad9d7-8859-11ee-ab36-e8b1fc95108b"
+        }
+      },
+      "1": {
+        "thickness": 0.04,
+        "material": {
+          "name": "air_layer",
+          "material_id": "b362502c-3f99-11e7-b117-2cd444b2e704"
+        }
+      }
+    }
+  },
+  "GroundFloor_[2007, 2100]_tabula_es_standard_1_AB": {
+    "building_age_group": [2007, 2100],
+    "construction_data": "tabula_es_standard_1_AB",
+    "inner_radiation": 5.0,
+    "inner_convection": 1.7000000000000002,
+    "layer": {
+      "0": {
+        "thickness": 4.783333333333334,
+        "material": {
+          "name": "reinforced_concrete_2Percent",
+          "material_id": "c21ad9d5-8859-11ee-875f-e8b1fc95108b"
+        }
+      }
+    }
+  },
+  "Window_[2007, 2100]_tabula_es_standard_1_AB": {
+    "building_age_group": [2007, 2100],
+    "construction_data": "tabula_es_standard_1_AB",
+    "inner_radiation": 5.0,
+    "inner_convection": 2.7,
+    "outer_radiation": 5.0,
+    "outer_convection": 20.0,
+    "g_value": 0.6,
+    "a_conv": 0.02,
+    "shading_g_total": 1.0,
+    "shading_max_irr": 100.0,
+    "layer": {
+      "0": {
+        "thickness": 0.4755650704225353,
+        "material": {
+          "name": "Glas0_1978AluoderStahlfensterIsolierverglasung",
+          "material_id": "0abbb196-83ff-11e6-8079-2cd444b2e704"
+        }
+      }
+    }
+  },
+  "InnerWall_[0, 1900]_tabula_es_standard": {
+    "building_age_group": [0, 1900],
+    "construction_data": "tabula_es_standard",
+    "inner_radiation": 5.0,
+    "inner_convection": 2.7,
+    "layer": {
+      "0": {
+        "thickness": 0.015,
+        "material": {
+          "name": "gypsum",
+          "material_id": "26ea0874-3a43-11e7-9488-2cd444b2e704"
+        }
+      },
+      "1": {
+        "thickness": 0.15,
+        "material": {
+          "name": "solid_brick_k",
+          "material_id": "5e1eefa4-3a43-11e7-a5cf-2cd444b2e704"
+        }
+      },
+      "2": {
+        "thickness": 0.015,
+        "material": {
+          "name": "gypsum",
+          "material_id": "26ea0874-3a43-11e7-9488-2cd444b2e704"
+        }
+      }
+    }
+  },
+  "InnerWall_[1901, 1936]_tabula_es_standard": {
+    "building_age_group": [1901, 1936],
+    "construction_data": "tabula_es_standard",
+    "inner_radiation": 5.0,
+    "inner_convection": 2.7,
+    "layer": {
+      "0": {
+        "thickness": 0.015,
+        "material": {
+          "name": "gypsum",
+          "material_id": "26ea0874-3a43-11e7-9488-2cd444b2e704"
+        }
+      },
+      "1": {
+        "thickness": 0.15,
+        "material": {
+          "name": "solid_brick_k",
+          "material_id": "5e1eefa4-3a43-11e7-a5cf-2cd444b2e704"
+        }
+      },
+      "2": {
+        "thickness": 0.015,
+        "material": {
+          "name": "gypsum",
+          "material_id": "26ea0874-3a43-11e7-9488-2cd444b2e704"
+        }
+      }
+    }
+  },
+  "InnerWall_[1937, 1959]_tabula_es_standard": {
+    "building_age_group": [1937, 1959],
+    "construction_data": "tabula_es_standard",
+    "inner_radiation": 5.0,
+    "inner_convection": 2.7,
+    "layer": {
+      "0": {
+        "thickness": 0.015,
+        "material": {
+          "name": "gypsum",
+          "material_id": "26ea0874-3a43-11e7-9488-2cd444b2e704"
+        }
+      },
+      "1": {
+        "thickness": 0.15,
+        "material": {
+          "name": "hollow_CMU_Vermiculit_1200",
+          "material_id": "5751bba2-3a43-11e7-89db-2cd444b2e704"
+        }
+      },
+      "2": {
+        "thickness": 0.015,
+        "material": {
+          "name": "gypsum",
+          "material_id": "26ea0874-3a43-11e7-9488-2cd444b2e704"
+        }
+      }
+    }
+  },
+  "InnerWall_[1960, 1979]_tabula_es_standard": {
+    "building_age_group": [1960, 1979],
+    "construction_data": "tabula_es_standard",
+    "inner_radiation": 5.0,
+    "inner_convection": 2.7,
+    "layer": {
+      "0": {
+        "thickness": 0.01,
+        "material": {
+          "name": "lime_plaster",
+          "material_id": "2e2c8180-3a43-11e7-a6be-2cd444b2e704"
+        }
+      },
+      "1": {
+        "thickness": 0.1,
+        "material": {
+          "name": "concrete_wz05",
+          "material_id": "249f131a-3a43-11e7-b4e6-2cd444b2e704"
+        }
+      },
+      "2": {
+        "thickness": 0.01,
+        "material": {
+          "name": "lime_plaster",
+          "material_id": "2e2c8180-3a43-11e7-a6be-2cd444b2e704"
+        }
+      }
+    }
+  },
+  "InnerWall_[1980, 2006]_tabula_es_standard": {
+    "building_age_group": [1980, 2006],
+    "construction_data": "tabula_es_standard",
+    "inner_radiation": 5.0,
+    "inner_convection": 2.7,
+    "layer": {
+      "0": {
+        "thickness": 0.01,
+        "material": {
+          "name": "lime_plaster",
+          "material_id": "2e2c8180-3a43-11e7-a6be-2cd444b2e704"
+        }
+      },
+      "1": {
+        "thickness": 0.15,
+        "material": {
+          "name": "vertical_core_brick_700",
+          "material_id": "291e6c06-3a43-11e7-ac4a-2cd444b2e704"
+        }
+      },
+      "2": {
+        "thickness": 0.01,
+        "material": {
+          "name": "lime_plaster",
+          "material_id": "2e2c8180-3a43-11e7-a6be-2cd444b2e704"
+        }
+      }
+    }
+  },
+  "InnerWall_[2007, 2100]_tabula_es_standard": {
+    "building_age_group": [2007, 2100],
+    "construction_data": "tabula_es_standard",
+    "inner_radiation": 5.0,
+    "inner_convection": 2.7,
+    "layer": {
+      "0": {
+        "thickness": 0.01,
+        "material": {
+          "name": "lime_plaster",
+          "material_id": "2e2c8180-3a43-11e7-a6be-2cd444b2e704"
+        }
+      },
+      "1": {
+        "thickness": 0.15,
+        "material": {
+          "name": "vertical_core_brick_700",
+          "material_id": "291e6c06-3a43-11e7-ac4a-2cd444b2e704"
+        }
+      },
+      "2": {
+        "thickness": 0.01,
+        "material": {
+          "name": "lime_plaster",
+          "material_id": "2e2c8180-3a43-11e7-a6be-2cd444b2e704"
+        }
+      }
+    }
+  },
+  "Floor_[0, 1900]_tabula_es_standard": {
+    "building_age_group": [0, 1900],
+    "construction_data": "tabula_es_standard",
+    "inner_radiation": 5.0,
+    "inner_convection": 1.7000000000000002,
+    "layer": {
+      "0": {
+        "thickness": 0.05,
+        "material": {
+          "name": "hardwood",
+          "material_id": "28d22c7e-3a43-11e7-9085-2cd444b2e704"
+        }
+      },
+      "1": {
+        "thickness": 0.18,
+        "material": {
+          "name": "concrete_wz05",
+          "material_id": "249f131a-3a43-11e7-b4e6-2cd444b2e704"
+        }
+      }
+    }
+  },
+  "Floor_[1900, 1936]_tabula_es_standard": {
+    "building_age_group": [1901, 1936],
+    "construction_data": "tabula_es_standard",
+    "inner_radiation": 5.0,
+    "inner_convection": 1.7000000000000002,
+    "layer": {
+      "0": {
+        "thickness": 0.05,
+        "material": {
+          "name": "hardwood",
+          "material_id": "28d22c7e-3a43-11e7-9085-2cd444b2e704"
+        }
+      },
+      "1": {
+        "thickness": 0.18,
+        "material": {
+          "name": "concrete_wz05",
+          "material_id": "249f131a-3a43-11e7-b4e6-2cd444b2e704"
+        }
+      }
+    }
+  },
+  "Floor_[1937, 1959]_tabula_es_standard": {
+    "building_age_group": [1937, 1959],
+    "construction_data": "tabula_es_standard",
+    "inner_radiation": 5.0,
+    "inner_convection": 1.7000000000000002,
+    "layer": {
+      "0": {
+        "thickness": 0.03,
+        "material": {
+          "name": "oak_radial",
+          "material_id": "25c7fc26-3a43-11e7-a87a-2cd444b2e704"
+        }
+      },
+      "1": {
+        "thickness": 0.18,
+        "material": {
+          "name": "concrete_wz05",
+          "material_id": "249f131a-3a43-11e7-b4e6-2cd444b2e704"
+        }
+      }
+    }
+  },
+  "Floor_[1960, 1979]_tabula_es_standard": {
+    "building_age_group": [1960, 1979],
+    "construction_data": "tabula_es_standard",
+    "inner_radiation": 5.0,
+    "inner_convection": 1.7000000000000002,
+    "layer": {
+      "0": {
+        "thickness": 0.3,
+        "material": {
+          "name": "concrete_CEM_II_BS325R_wz05",
+          "material_id": "253f8030-3a43-11e7-8735-2cd444b2e704"
+        }
+      },
+      "1": {
+        "thickness": 0.05,
+        "material": {
+          "name": "foam_glass_board_130",
+          "material_id": "48037df6-3a43-11e7-bd90-2cd444b2e704"
+        }
+      }
+    }
+  },
+  "Floor_[1980, 2006]_tabula_es_standard": {
+    "building_age_group": [1980, 2006],
+    "construction_data": "tabula_es_standard",
+    "inner_radiation": 5.0,
+    "inner_convection": 1.7000000000000002,
+    "layer": {
+      "0": {
+        "thickness": 0.04,
+        "material": {
+          "name": "cement_floating_screed_2_bottom",
+          "material_id": "6755e6e6-3a43-11e7-adad-2cd444b2e704"
+        }
+      },
+      "1": {
+        "thickness": 0.03,
+        "material": {
+          "name": "EPS_040_15",
+          "material_id": "25d281da-3a43-11e7-8191-2cd444b2e704"
+        }
+      },
+      "2": {
+        "thickness": 0.15,
+        "material": {
+          "name": "concrete_CEM_II_BS325R_wz05",
+          "material_id": "253f8030-3a43-11e7-8735-2cd444b2e704"
+        }
+      }
+    }
+  },
+  "Floor_[2007, 2100]_tabula_es_standard": {
+    "building_age_group": [2007, 2100],
+    "construction_data": "tabula_es_standard",
+    "inner_radiation": 5.0,
+    "inner_convection": 1.7000000000000002,
+    "layer": {
+      "0": {
+        "thickness": 0.04,
+        "material": {
+          "name": "cement_floating_screed_2_bottom",
+          "material_id": "6755e6e6-3a43-11e7-adad-2cd444b2e704"
+        }
+      },
+      "1": {
+        "thickness": 0.02,
+        "material": {
+          "name": "EPS_040_15",
+          "material_id": "25d281da-3a43-11e7-8191-2cd444b2e704"
+        }
+      },
+      "2": {
+        "thickness": 0.15,
+        "material": {
+          "name": "concrete_CEM_II_BS325R_wz05",
+          "material_id": "253f8030-3a43-11e7-8735-2cd444b2e704"
+        }
+      }
+    }
+  },
+  "Ceiling_[0, 1900]_tabula_es_standard": {
+    "building_age_group": [0, 1900],
+    "construction_data": "tabula_es_standard",
+    "inner_radiation": 5.0,
+    "inner_convection": 1.7000000000000002,
+    "layer": {
+      "0": {
+        "thickness": 0.18,
+        "material": {
+          "name": "concrete_wz05",
+          "material_id": "249f131a-3a43-11e7-b4e6-2cd444b2e704"
+        }
+      },
+      "1": {
+        "thickness": 0.05,
+        "material": {
+          "name": "oak_radial",
+          "material_id": "25c7fc26-3a43-11e7-a87a-2cd444b2e704"
+        }
+      }
+    }
+  },
+  "Ceiling_[1901, 1936]_tabula_es_standard": {
+    "building_age_group": [1901, 1936],
+    "construction_data": "tabula_es_standard",
+    "inner_radiation": 5.0,
+    "inner_convection": 1.7000000000000002,
+    "layer": {
+      "0": {
+        "thickness": 0.18,
+        "material": {
+          "name": "concrete_wz05",
+          "material_id": "249f131a-3a43-11e7-b4e6-2cd444b2e704"
+        }
+      },
+      "1": {
+        "thickness": 0.05,
+        "material": {
+          "name": "oak_radial",
+          "material_id": "25c7fc26-3a43-11e7-a87a-2cd444b2e704"
+        }
+      }
+    }
+  },
+  "Ceiling_[1937, 1959]_tabula_es_standard": {
+    "building_age_group": [1937, 1959],
+    "construction_data": "tabula_es_standard",
+    "inner_radiation": 5.0,
+    "inner_convection": 1.7000000000000002,
+    "layer": {
+      "0": {
+        "thickness": 0.18,
+        "material": {
+          "name": "concrete_wz05",
+          "material_id": "249f131a-3a43-11e7-b4e6-2cd444b2e704"
+        }
+      },
+      "1": {
+        "thickness": 0.03,
+        "material": {
+          "name": "oak_radial",
+          "material_id": "25c7fc26-3a43-11e7-a87a-2cd444b2e704"
+        }
+      }
+    }
+  },
+  "Ceiling_[1960, 1979]_tabula_es_standard": {
+    "building_age_group": [1960, 1979],
+    "construction_data": "tabula_es_standard",
+    "inner_radiation": 5.0,
+    "inner_convection": 1.7000000000000002,
+    "layer": {
+      "0": {
+        "thickness": 0.15,
+        "material": {
+          "name": "concrete_CEM_II_BS325R_wz05",
+          "material_id": "253f8030-3a43-11e7-8735-2cd444b2e704"
+        }
+      },
+      "1": {
+        "thickness": 0.04,
+        "material": {
+          "name": "cement_floating_screed_2_bottom",
+          "material_id": "6755e6e6-3a43-11e7-adad-2cd444b2e704"
+        }
+      }
+    }
+  },
+  "Ceiling_[1980, 2006]_tabula_es_standard": {
+    "building_age_group": [1980, 2006],
+    "construction_data": "tabula_es_standard",
+    "inner_radiation": 5.0,
+    "inner_convection": 1.7000000000000002,
+    "layer": {
+      "0": {
+        "thickness": 0.15,
+        "material": {
+          "name": "concrete_CEM_II_BS325R_wz05",
+          "material_id": "253f8030-3a43-11e7-8735-2cd444b2e704"
+        }
+      },
+      "1": {
+        "thickness": 0.03,
+        "material": {
+          "name": "EPS_040_15",
+          "material_id": "25d281da-3a43-11e7-8191-2cd444b2e704"
+        }
+      },
+      "2": {
+        "thickness": 0.04,
+        "material": {
+          "name": "cement_floating_screed_2_bottom",
+          "material_id": "6755e6e6-3a43-11e7-adad-2cd444b2e704"
+        }
+      }
+    }
+  },
+  "Ceiling_[2007, 2100]_tabula_es_standard": {
+    "building_age_group": [2007, 2100],
+    "construction_data": "tabula_es_standard",
+    "inner_radiation": 5.0,
+    "inner_convection": 1.7000000000000002,
+    "layer": {
+      "0": {
+        "thickness": 0.15,
+        "material": {
+          "name": "concrete_CEM_II_BS325R_wz05",
+          "material_id": "253f8030-3a43-11e7-8735-2cd444b2e704"
+        }
+      },
+      "1": {
+        "thickness": 0.02,
+        "material": {
+          "name": "EPS_040_15",
+          "material_id": "25d281da-3a43-11e7-8191-2cd444b2e704"
+        }
+      },
+      "2": {
+        "thickness": 0.04,
+        "material": {
+          "name": "cement_floating_screed_2_bottom",
+          "material_id": "6755e6e6-3a43-11e7-adad-2cd444b2e704"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,30 @@
+# Configuration for district building parameter initialization based on open source geo-information
+paths:
+  # Directory where geo-data files will be saved
+  # Accepts relative or absolute paths
+  target_dir_geo: "../data/district_building/geodata"
+  # Directory where initialized building parameter files will be saved
+  # Accepts relative or absolute paths
+  target_dir_building_params: "../data/district_building/building_params"
+
+location:
+  # Latitude of the center point for the area of interest (WGS84)
+  latitude: 50.78944669497959
+  # Longitude of the center point for the area of interest (WGS84)
+  longitude: 6.049306490850203
+    # Defines the search distance around the center point for querying geo-data (e.g., OSM) in m
+  radius: 50
+
+default_values:
+  # Default building usage category (e.g., residential or non-residential)
+  category: "non-residential"
+  # Default building typology classification
+  archetype: "other_non-residential_buildings"
+  # Default assumed refurbishment status (e.g., standard, retrofit)
+  refurbishment: "standard"
+  # Default construction year if not otherwise determinable
+  year_of_construction: "2000"
+  # Default number of storeys above ground
+  number_of_floors: 1
+  # Default average height per floor in m
+  floor_height: 5.5

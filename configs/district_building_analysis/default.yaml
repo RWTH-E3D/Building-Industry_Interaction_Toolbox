@@ -1,0 +1,27 @@
+# Configuration for district building analysis
+
+paths:
+  # Directory containing the source path for aggregated district heating demand timeseries
+  # Accepts relative or absolute paths
+  source_dir: "../results/district_results/PATH"
+  # Directory where processed files will be saved
+  # Accepts relative or absolute paths
+  target_dir: "../results/district_results/analysis/PATH"
+  # Directory containing source path for industrial process heat timeseries
+  # Accepts relative or absolute paths
+  industrial_process_heat_source_dir: "../data/internal_gains"
+
+files:
+  # Single file mode: Specify a single source file
+  # Multiple file mode: Specify a source file naming pattern for each file in the source directory
+  #source_file: "aggregated_total.csv"
+  pattern: "aggregated_*.csv"  # enable for multi-file processing
+#file: ${district_building_analysis.files.source_file}
+file: ${district_building_analysis.files.source_dir}/${district_building_analysis.current_file} # enable for multi-file processing
+
+# Name of the file containing industrial process heat timeseries
+industrial_process_heat_file: "FILE_NAME.csv"
+
+columns:
+  # Column name containing industrial process heat timeseries in kWh
+  industrial_process_heat_column: "COLUMN NAME"
